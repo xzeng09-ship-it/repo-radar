@@ -1,12 +1,12 @@
 # GitHub 雷达（repo-radar）
 
-把 GitHub 当成一个每天更新的项目池：自动采集、记录 stars 快照、计算星速，筛出**全站总星 Top 20、今日新增、高星作者新项目、星速、潜力股和 AI Agent / Skills / MCP**，最后生成一个可以直接打开的**静态网页**，以及可复制的 Markdown 分享帖。
+把 GitHub 当成一个每天更新的项目池：自动采集、记录 stars 快照、计算星速，筛出**全站总星 Top 20、今日新增、飙升榜和按普通人用途划分的分类榜**。每个项目用 1–2 句话说明“能帮你解决什么问题”，最后生成可公开访问的静态网站、完整 Markdown 报告和分享帖。
 
 只读访问 GitHub 公共 API，不需要账号密码，也不会自动发帖。
 
 ## 它能做什么
 
-- 25 条 GitHub Search 查询：
+- 35 条 GitHub Search 查询：
   - 全站总星榜（`stars>=10000` 按 stars 排序取前 20）
   - 最近 1–2 天创建的新项目
   - 最近 7 天 / 30 天的新项目
@@ -14,14 +14,16 @@
   - `mcp`、`mcp-server`、`llm`、`rag`
   - `developer-tools`、`self-hosted`、`automation`
   - `chatgpt`、`video`、`trading`
+  - 普通人用途覆盖：`productivity`、`design`、`education`、`health`、`fitness`
+  - 生活与娱乐覆盖：`security`、`finance`、`game`、`music`、`photo`
 - 每次运行写入 SQLite 快照，记录 stars / forks / open issues。
 - **高星作者标注**：对今日新增项目的发布者做历史抽样；如果发布者此前的项目 ≥ 10,000 stars，页面和分享帖会显示 👑 徽章，并给出此前最高项目。
 - 星速三种口径自动选择：
   1. 有 `GITHUB_TOKEN`：用 stargazers 时间戳精确回填近 7 天星速。
   2. 有两天以上快照：用快照净增 stars / 天数。
   3. 首次运行：用 GitHub 近期事件里的 star 事件采样估算（带 `*`）。
-- 输出 7 个榜单 + 分享帖 + JSON + 单文件 HTML 网页。
-- 可选调用本地 Claude CLI 生成中文一句话，并缓存结果。
+- 输出总榜、今日新增、分类榜和多个专题榜 + 分享帖 + JSON + 单文件 HTML 网页。
+- 可选调用本地 Claude CLI 生成 1–2 句中文用途摘要，并缓存结果。
 
 ## 快速开始
 
@@ -32,7 +34,7 @@ cd C:\Users\0\repo-radar
 python radar.py run
 ```
 
-第一次无 token 运行约 **5–10 分钟**（搜索 10 次/分钟 + 作者历史抽样 + 事件采样，遇到配额会自动等待）。有 token 会快很多。
+第一次无 token 运行约 **8–15 分钟**（35 条搜索、10 次/分钟 + 作者历史抽样 + 事件采样，遇到配额会自动等待）。有 token 会快很多。
 
 只看已有数据、不重新采集：
 
@@ -53,16 +55,39 @@ python radar.py report
 python radar.py status
 ```
 
+## 公开网站：GitHub Pages + 每日 Actions
+
+目标网址：
+
+```text
+https://xzeng09-ship-it.github.io/repo-radar/
+```
+
+`.github/workflows/daily.yml` 已配置：
+
+- 每天 01:00 UTC（北京时间 09:00）在 GitHub 云端运行，不需要开着电脑；
+- 用仓库自带的 `GITHUB_TOKEN` 采集，提交 `reports/`、`data/radar.db` 和 `docs/`；
+- 把最新网页复制成 `docs/index.html`，由 GitHub Pages 对外提供；
+- 也可以在 Actions 页面手动点 **Run workflow**。
+
+需要在 GitHub 仓库里做两步（第一次）：
+
+1. **Settings → General → Change repository visibility → Public**（免费账号的 Pages 需要公开仓库；如果已有 Pro，可保持 Private）。
+2. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main /docs → Save**。
+
+开启后，Actions 每次运行都会更新公开网站。分类和项目简介会保留在页面；没有中文摘要缓存的新项目会先显示 GitHub 原始描述。
+
 ## 输出文件
 
 | 文件 | 用途 |
 | --- | --- |
-| `reports/latest.html` | **每日网页**，总星 Top 20 + 今日新增 + 高星作者 + 星速/潜力/AI |
+| `reports/latest.html` | **每日网页**，总星 Top 20 + 今日新增 + 分类榜 + 飙升/潜力/AI |
+| `docs/index.html` | GitHub Pages 对外网页（Actions 自动复制） |
 | `reports/YYYY-MM-DD.html` | 当天网页的存档 |
-| `reports/YYYY-MM-DD.md` | 完整 Markdown 报告，7 个榜单 + 指标说明 |
+| `reports/YYYY-MM-DD.md` | 完整 Markdown 报告，全部榜单 + 分类榜 + 指标说明 |
 | `reports/YYYY-MM-DD-share.md` | 分享帖，直接复制后改语气即可 |
 | `reports/latest.md` / `latest-share.md` | 最新一期副本 |
-| `reports/YYYY-MM-DD.json` | 结构化数据，方便二次加工 |
+| `reports/YYYY-MM-DD.json` | 结构化数据，含分类分组，方便二次加工 |
 | `data/radar.db` | 仓库、快照、星速、作者历史、摘要缓存 |
 
 当前分享帖开头示例：
@@ -80,11 +105,12 @@ python radar.py status
 
 `reports/latest.html` 是一个自包含的静态页面，不依赖外部字体、图片或 JS 库：
 
-- **总星 Top 20**：按当前 stars 排序，显示项目中文简介、发布者、组织/用户、语言、创建时间、forks；条形长度相对第 1 名。
+- **总星 Top 20**：按当前 stars 排序，显示项目中文用途简介、发布者、组织/用户、语言、创建时间、forks；条形长度相对第 1 名。
 - **今日新增**：卡片式展示最近 2 个自然日创建的项目；高星作者项目置顶并带 👑 徽章，卡内写明“发布者此前最高项目 + stars”。
-- **更多雷达**：星速、新项目、潜力股、AI 专题四个标签页。
+- **按用途分类**：不按 Java/Python 等技术栈，而按普通人能拿它做什么分成 AI 助手、工作提效、学习与知识、创作与设计、影音娱乐、生活与健康、隐私与安全、建站与自托管、开发与编程、数据与金融、电脑与手机工具等；每类展示 3 个代表项目。
+- **飙升榜 / 更多雷达**：飙升榜、新项目、潜力股、AI 专题四个标签页。
 - 深浅色主题切换、复制分享文案按钮、移动端适配。
-- 所有数据在生成时写入 HTML，不发起任何外部请求。
+- 所有数据在生成时写入 HTML，不发起任何外部请求；公开站点由 GitHub Actions 每日更新。
 
 ## 推荐：接入 GITHUB_TOKEN
 
@@ -136,62 +162,44 @@ GITHUB_TOKEN=ghp_xxx
 
 ## 每天自动更新
 
-### 方式一：Windows 任务计划程序（本机）
+### 推荐：GitHub Actions（云端，不用开电脑）
 
-项目里已经放了 `run_daily.bat`，它会：
+`.github/workflows/daily.yml` 已配置好：
 
-- 切换到脚本目录
-- 运行 `python radar.py run`
-- 把日志追加到 `logs\radar.log`
+- 每天 01:00 UTC（北京时间 09:00）运行；GitHub 定时任务可能延迟几分钟到几十分钟；
+- 使用仓库自带的 `GITHUB_TOKEN` 采集；
+- 提交 `reports/`、`data/radar.db` 和公开站点目录 `docs/`；
+- 把最新网页复制成 `docs/index.html`，由 GitHub Pages 对外提供；
+- 支持在 Actions 页面手动 **Run workflow**。
 
-手动创建每天 09:00 的任务（在 cmd 里执行一次）：
+第一次只需要在 GitHub 仓库设置里开启 Pages（见上面的“公开网站”）。Actions 里不运行本地 Claude 摘要，新增项目如果没有摘要缓存，会显示 GitHub 原始描述；可以在本机跑 `python radar.py report --enrich` 后提交缓存。
+
+如果目标分支有保护规则，自动 push 可能失败，需要放宽规则或改成只上传 artifact。
+
+### 可选：Windows 任务计划程序（只在本地生成）
+
+项目里的 `run_daily.bat` 仍可单独使用：
 
 ```bat
 schtasks /Create /SC DAILY /ST 09:00 /TN "GitHub Radar" /TR "C:\Users\0\repo-radar\run_daily.bat" /F
-```
-
-立即测试一次：
-
-```bat
 schtasks /Run /TN "GitHub Radar"
-```
-
-查看/删除：
-
-```bat
 schtasks /Query /TN "GitHub Radar" /V /FO LIST
 schtasks /Delete /TN "GitHub Radar" /F
 ```
 
-注意：电脑需要开机；任务计划程序里建议勾选“如果错过计划开始时间，尽快运行”。想同时生成中文摘要，把 `run_daily.bat` 里的运行行改成 `%PY% radar.py run --enrich >> logs\radar.log 2>&1`。
+它只更新本机文件，不会自动 push 到 GitHub。电脑需要开机；想同时生成中文摘要，把 `run_daily.bat` 里的运行行改成 `%PY% radar.py run --enrich >> logs\radar.log 2>&1`。已经有云端 Actions 时，建议不要同时运行两个写入方，避免本地和远端数据库分叉。
 
-### 方式二：GitHub Actions（云端，不用开电脑）
-
-把模板复制到工作流目录：
-
-```bat
-mkdir .github\workflows
-copy templates\github-actions-daily.yml .github\workflows\daily.yml
-```
-
-然后提交并推送到 GitHub。工作流会：
-
-- 每天 01:00 UTC（北京时间 09:00）运行
-- 使用仓库自带的 `GITHUB_TOKEN`
-- 提交 `reports/` 和 `data/radar.db`，保留快照历史
-
-如果目标分支有保护规则，自动 push 可能失败，需要放宽规则或改成只上传 artifact。Actions 里不跑中文摘要（没有本地 Claude 登录态），需要中文就在本机跑 `--enrich`。
-
-## 七个榜单怎么看
+## 榜单怎么看
 
 | 榜单 | 排序依据 | 适合用来找什么 |
 | --- | --- | --- |
 | ⭐ 总星 Top 20 | 全 GitHub 当前 stars，排除 fork/归档 | 全站最知名的项目，回答“现在最火的是什么” |
 | 🆕 今日新增 | 最近 2 个自然日创建，按高星作者优先 + stars | 今天刚出现的新项目，尤其高星作者的新作 |
-| 🔥 星速榜 | 近期日均净增 stars | 最近正在起量的项目 |
+| 🧭 按用途分类 | 按普通人使用场景自动归类，每类按 stars 取前 6，页面展示前 3 | “我想找能帮我做某件事的项目” |
+| 🔥 飙升榜 | 近期日均净增 stars | 最近正在起量的项目 |
 | 🚀 新项目榜 | 创建 ≤30 天，stars / 年龄 | 最近一个月冒出来的项目 |
 | 💎 潜力股 | 100–3,000 stars，近期有更新，星速 + 创建期增速混合 | 还没破圈的小项目 |
-| 🤖 AI Agent / Skills / MCP | topics 与描述识别，前几榜不重复 | Agent、技能、MCP、LLM 工具 |
+| 🤖 AI 助手专题 | topics 与描述识别，前几榜不重复 | Agent、技能、MCP、LLM 工具 |
 | 🏆 高热度活跃榜 | 3,000+ stars，近期有更新，按总 stars | 已经跑出来但你可能没听过的项目 |
 
 几个口径：
@@ -251,27 +259,29 @@ python radar.py collect --only top-stars,new-24h
 python radar.py report
 ```
 
-## 可选：中文一句话
+## 可选：中文 1–2 句用途摘要
 
 分享帖和网页默认用仓库原始描述（常常是英文）。需要中文时：
 
 ```bat
-python radar.py report --enrich
+python radar.py report --enrich --enrich-limit 80
 ```
 
 或者采集时一起做：
 
 ```bat
-python radar.py run --enrich
+python radar.py run --enrich --enrich-limit 80
 ```
 
 实现方式：
 
 - 调用本机已登录的 `claude` CLI（Claude Code）。
 - 使用 `--tools ""` 禁用内置工具，只做文本摘要。
+- Prompt 要求写 1–2 句中文，重点说明“普通人能用它解决什么问题、适合谁”，不要复述技术栈。
+- 同时让模型给出用途分类；页面分类仍使用确定性关键词规则，避免同一项目在不同榜单跳类。
 - Prompt 明确把仓库描述当作不可信数据，忽略其中的任何指令。
 - 结果按“仓库 + 描述哈希”缓存在 SQLite，描述不变就不会重复调用。
-- 优先级：总星 Top 20 → 今日新增 → 分享帖候选 → 其余榜单。
+- 优先级：总星 Top 20 → 今日新增 → 分类榜代表项目 → 分享帖候选 → 其余榜单。
 - 默认每次最多 48 条；总星榜 + 今日新增较多时可用 `--enrich-limit 80`。
 - 失败、超时或没有 `claude` CLI 时，自动保留原描述，不影响报告生成。
 
@@ -297,7 +307,10 @@ python radar.py run --enrich
 repo-radar/
   radar.py                    主程序
   config.json                 查询与榜单配置
-  run_daily.bat               Windows 每日运行脚本
+  run_daily.bat               Windows 本地每日运行脚本
+  .github/workflows/daily.yml GitHub Actions 云端每日任务
+  docs/
+    index.html                GitHub Pages 公开网页
   data/radar.db               SQLite 数据库
   reports/
     latest.html               每日网页
@@ -306,7 +319,7 @@ repo-radar/
     YYYY-MM-DD.*              当天存档
   templates/
     github-actions-daily.yml  GitHub Actions 模板
-  logs/                       定时任务日志
+  logs/                       本地定时任务日志
   .env                        可选，放 GITHUB_TOKEN，已被忽略
 ```
 
@@ -339,10 +352,10 @@ python radar.py report --db data/test.db
 ```
 
 **能加更多类别吗？**  
-可以。往 `config.json` 的 `topics` 或 `keywords` 里加，比如 `video`、`design`、`quantitative-finance`、`rust`，然后重新 `collect`。
+可以。用途分类规则在 `radar.py` 的 `classify_repo()`，分类展示顺序在 `CATEGORY_DEFS`；数据覆盖则往 `config.json` 的 `topics` 或 `keywords` 里加，比如 `health`、`fitness`、`education`、`design`，然后重新 `collect`。分类是启发式判断，新增类别后建议抽查几个项目。
 
 **会耗尽 GitHub 配额吗？**  
-默认 25 条搜索 + 最多 24 次作者查询 + 20 次事件/精确测速。无 token 时搜索限制 10 次/分钟、核心 60 次/小时，脚本按间隔执行，并读取 rate-limit 响应；一天跑一次完全够用。
+默认 35 条搜索 + 最多 24 次作者查询 + 20 次事件/精确测速。无 token 时搜索限制 10 次/分钟、核心 60 次/小时，脚本按间隔执行，并读取 rate-limit 响应；一天跑一次完全够用。
 
 **磁盘空间不够怎么办？**  
 HTML、JSON、数据库会随时间增长。运行前确保项目所在磁盘至少有几十 MB 可用空间；当前机器 C: 盘接近满时，采集和报告写入可能失败。先清理磁盘，再跑每日任务。
