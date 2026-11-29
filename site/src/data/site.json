@@ -3,11 +3,11 @@
     "site_name": "开源好物雷达",
     "short_name": "好物雷达",
     "description": "用普通人看得懂的话，发现 GitHub 上真正有用的工具。",
-    "site_url": "https://repo-radar.pages.dev",
+    "site_url": "https://repo-radar-3vj.pages.dev",
     "language": "zh-CN",
     "author": "repo-radar",
     "og_image": "/og.svg",
-    "generated_at": "2026-11-29T08:44:30+00:00",
+    "generated_at": "2026-11-29T08:47:06+00:00",
     "data_date": "2026-11-29",
     "ai_model": "heuristic-fallback",
     "cold_start": true,
@@ -494,7 +494,7 @@
       "language": "",
       "license": "CC0-1.0",
       "stars": 544612,
-      "forks": 38749,
+      "forks": 38750,
       "open_issues": 103,
       "created_at": "2014-07-11T13:42:37Z",
       "pushed_at": "2026-09-02T02:10:47Z",
@@ -610,8 +610,8 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 482571,
-      "forks": 117118,
+      "stars": 482573,
+      "forks": 117119,
       "open_issues": 1119,
       "created_at": "2026-04-14T00:51:32Z",
       "pushed_at": "2026-11-29T03:05:33Z",
@@ -637,7 +637,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 482571
+          "stars": 482573
         }
       ],
       "is_new": false
@@ -765,11 +765,11 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 395421,
-      "forks": 83026,
-      "open_issues": 9526,
+      "stars": 395422,
+      "forks": 83027,
+      "open_issues": 9525,
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2026-11-29T08:44:06Z",
+      "pushed_at": "2026-11-29T08:46:09Z",
       "html_url": "https://github.com/openclaw/openclaw",
       "is_fork": false,
       "archived": false,
@@ -789,7 +789,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 395421
+          "stars": 395422
         }
       ],
       "is_new": false
@@ -818,7 +818,7 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 379663,
+      "stars": 379665,
       "forks": 59423,
       "open_issues": 647,
       "created_at": "2017-02-26T16:15:28Z",
@@ -845,7 +845,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 379663
+          "stars": 379665
         }
       ],
       "is_new": false
@@ -935,7 +935,7 @@
       "language": "",
       "license": "CC-BY-SA-4.0",
       "stars": 365186,
-      "forks": 85294,
+      "forks": 85293,
       "open_issues": 27,
       "created_at": "2016-06-06T02:34:12Z",
       "pushed_at": "2026-11-07T16:03:02Z",
@@ -1033,7 +1033,7 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 337820,
+      "stars": 337821,
       "forks": 29160,
       "open_issues": 18,
       "created_at": "2014-06-27T21:00:06Z",
@@ -1059,7 +1059,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 337820
+          "stars": 337821
         }
       ],
       "is_new": false
@@ -1074,7 +1074,7 @@
       "topics": [],
       "language": "Shell",
       "license": "MIT",
-      "stars": 335035,
+      "stars": 335037,
       "forks": 28209,
       "open_issues": 261,
       "created_at": "2026-02-03T11:15:53Z",
@@ -1100,7 +1100,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 335035
+          "stars": 335037
         }
       ],
       "is_new": false
@@ -1175,7 +1175,7 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 312644,
+      "stars": 312646,
       "forks": 45913,
       "open_issues": 246,
       "created_at": "2026-01-18T00:51:51Z",
@@ -1202,7 +1202,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 312644
+          "stars": 312646
         }
       ],
       "is_new": false

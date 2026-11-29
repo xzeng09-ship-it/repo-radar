@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T08:44:26+00:00",
+  "generated_at": "2026-11-29T08:47:02+00:00",
   "repos": {
     "codecrafters-io/build-your-own-x": {
       "stars": 566275,
@@ -8,15 +8,15 @@
     },
     "sindresorhus/awesome": {
       "stars": 544612,
-      "forks": 38749
+      "forks": 38750
     },
     "public-apis/public-apis": {
       "stars": 501992,
       "forks": 56543
     },
     "morluto/rea": {
-      "stars": 482571,
-      "forks": 117118
+      "stars": 482573,
+      "forks": 117119
     },
     "freeCodeCamp/freeCodeCamp": {
       "stars": 459714,
@@ -27,11 +27,11 @@
       "forks": 67287
     },
     "openclaw/openclaw": {
-      "stars": 395421,
-      "forks": 83026
+      "stars": 395422,
+      "forks": 83027
     },
     "donnemartin/system-design-primer": {
-      "stars": 379663,
+      "stars": 379665,
       "forks": 59423
     },
     "nilbuild/developer-roadmap": {
@@ -40,18 +40,18 @@
     },
     "jwasham/coding-interview-university": {
       "stars": 365186,
-      "forks": 85294
+      "forks": 85293
     },
     "awesome-selfhosted/awesome-selfhosted": {
       "stars": 341517,
       "forks": 15983
     },
     "vinta/awesome-python": {
-      "stars": 337820,
+      "stars": 337821,
       "forks": 29160
     },
     "mattpocock/skills": {
-      "stars": 335035,
+      "stars": 335037,
       "forks": 28209
     },
     "obra/superpowers": {
@@ -59,7 +59,7 @@
       "forks": 29315
     },
     "affaan-m/ECC": {
-      "stars": 312644,
+      "stars": 312646,
       "forks": 45913
     },
     "practical-tutorials/project-based-learning": {

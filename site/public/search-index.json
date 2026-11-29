@@ -44,7 +44,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 482571,
+    "stars": 482573,
     "language": "TypeScript"
   },
   {
@@ -80,7 +80,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 395421,
+    "stars": 395422,
     "language": "TypeScript"
   },
   {
@@ -92,7 +92,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 379663,
+    "stars": 379665,
     "language": "Python"
   },
   {
@@ -140,7 +140,7 @@
     "difficulty": "需要简单配置",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 337820,
+    "stars": 337821,
     "language": "Python"
   },
   {
@@ -152,7 +152,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 335035,
+    "stars": 335037,
     "language": "Shell"
   },
   {
@@ -176,7 +176,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 312644,
+    "stars": 312646,
     "language": "JavaScript"
   },
   {
