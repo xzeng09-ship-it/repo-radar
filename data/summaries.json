@@ -8311,5 +8311,39 @@
     "provider": "deepseek",
     "llm_success": true,
     "updated_at": "2026-11-29T12:36:49+00:00"
+  },
+  "QuixiAI/nvdriver": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "03825a580b4a4f9f55f3f814ede2ff49356f948ca3d10cc0b8a6ce49dd2e6d64",
+    "title_cn": "nvdriver：开源的 NVIDIA 显卡 Linux 驱动",
+    "summary_cn": "一个用 Rust 写的开源 NVIDIA 显卡驱动，可替代官方闭源驱动，并解锁多卡互联、视频编码会话数等限制。",
+    "audience": "Linux 用户、AI 训练与显卡运维人员",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-29T13:04:07+00:00"
+  },
+  "shaxiu/XianyuAutoAgent": {
+    "desc_hash": "451c2aafebe0cbd61480cdb42333d4ea0a2191f0db560d315a9a7959690103c8",
+    "readme_hash": "d4b038b8dde2a96ceeaf27bc1869c0bb99efc8561245d8ec28edd2d8f43ae2e2",
+    "title_cn": "XianyuAutoAgent：闲鱼自动客服机器人",
+    "summary_cn": "接入大模型的闲鱼客服机器人，能自动回复买家、按阶梯策略议价，并切换技术或客服专家，实现 7×24 小时值守。",
+    "audience": "在闲鱼卖东西、想自动回复的卖家",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-29T13:04:07+00:00"
   }
 }

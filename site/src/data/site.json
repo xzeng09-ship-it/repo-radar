@@ -7,17 +7,17 @@
     "language": "zh-CN",
     "author": "GitHub雷达",
     "og_image": "/og.svg",
-    "generated_at": "2026-11-29T12:36:58+00:00",
+    "generated_at": "2026-11-29T13:04:16+00:00",
     "data_date": "2026-11-29",
     "ai_model": "deepseek-flash",
     "cold_start": true,
     "llm": {
-      "calls": 60,
-      "prompt_tokens": 486339,
-      "completion_tokens": 48775,
-      "total_tokens": 535114,
-      "attempted_projects": 463,
-      "succeeded_projects": 463,
+      "calls": 2,
+      "prompt_tokens": 7054,
+      "completion_tokens": 1592,
+      "total_tokens": 8646,
+      "attempted_projects": 2,
+      "succeeded_projects": 2,
       "failed_projects": 0,
       "limited_projects": 0,
       "failure_rate": 0.0,
@@ -25,8 +25,8 @@
       "max_calls": 80
     },
     "summary_sources": {
-      "cache": 37,
-      "llm": 463,
+      "cache": 498,
+      "llm": 2,
       "fallback": 0,
       "failed": 0,
       "limited": 0
@@ -34,12 +34,12 @@
     "stats": {
       "projects": 500,
       "categories": 14,
-      "today": 22,
+      "today": 23,
       "weekly": 50,
       "new": 50
     }
   },
-  "daily_line": "今日开发者基础设施最热，AI 编程与学习成长项目同样值得关注。",
+  "daily_line": "开发者基础设施今日最热，AI 编程与 Agent 项目扎堆上榜。",
   "categories": [
     {
       "id": "ai-chat",
@@ -51,7 +51,7 @@
         "ollama",
         "lobe-chat"
       ],
-      "count": 42,
+      "count": 43,
       "top_ids": [
         "openclaw/openclaw",
         "NousResearch/hermes-agent",
@@ -69,8 +69,8 @@
         "kvcache-ai/ktransformers",
         "nesquena/hermes-webui",
         "andrewyng/openworker",
-        "mlc-ai/web-llm",
         "open-jarvis/OpenJarvis",
+        "mlc-ai/web-llm",
         "lss233/kirara-ai",
         "cloudflare/moltworker",
         "loks666/get_jobs",
@@ -79,6 +79,7 @@
         "Tiiny-AI/PowerInfer",
         "a-ghorbani/pocketpal-ai",
         "higress-group/higress",
+        "shaxiu/XianyuAutoAgent",
         "Lee-xeo/Claude-Cage",
         "deepseek-ai/chat-demo",
         "simplexai-labs/linger",
@@ -116,7 +117,7 @@
       "new_cold_start": false,
       "weekly_hot": "openclaw/openclaw",
       "weekly_hot_name": "openclaw/openclaw",
-      "overview": "本周 AI 聊天与智能助手热度集中在“把助手装进自己电脑和常用聊天工具”上，openclaw 和 hermes-agent 都主打接入 Telegram、Discord 等入口。ollama 让本地跑模型变得简单，隐私数据不出门。AutoGPT 则把任务交给 AI 协调完成。新手建议先从 ollama 试起，感受本地模型再考虑更复杂的助手。"
+      "overview": "本周 AI 聊天与智能助手热度集中在“把助手装进自己电脑和常用聊天工具”上，openclaw 可接入 Discord、Telegram 等入口，hermes-agent 强调长期积累技能和记忆。ollama 让本地跑开源大模型变得简单，数据不出本机。新手建议先从 ollama 试起，装好就能本地聊天，不用折腾配置。"
     },
     {
       "id": "ai-create",
@@ -190,7 +191,7 @@
       "new_cold_start": false,
       "weekly_hot": "AUTOMATIC1111/stable-diffusion-webui",
       "weekly_hot_name": "AUTOMATIC1111/stable-diffusion-webui",
-      "overview": "AI 创作方向本周以画图和短视频自动生成为主，ComfyUI 用拖拽节点精细控制流程，stable-diffusion-webui 提供网页界面更易上手。MoneyPrinterTurbo 能从一个关键词直接合成短视频。另有 taste-skill 和 awesome-design-md 帮 AI 编程助手做出不千篇一律的界面。新手想画图可先试 stable-diffusion-webui，想省事做视频就选 MoneyPrinterTurbo。"
+      "overview": "AI 创作方向本周以本地画图和自动出片为主，stable-diffusion-webui 提供网页界面输入文字生成图片，ComfyUI 用拖拽节点精细控制流程。MoneyPrinterTurbo 能按主题自动合成短视频，省去写脚本找素材的麻烦。新手想快速出图，先用 stable-diffusion-webui 的网页界面更直观。"
     },
     {
       "id": "ai-coding",
@@ -239,8 +240,8 @@
         "Leonxlnx/taste-skill",
         "storytold/craft-anything",
         "deepseek-ai/dsh-superagent-prototype",
-        "rocketride-org/rocketride-server",
         "infinitered/ignite",
+        "rocketride-org/rocketride-server",
         "Unity-Technologies/ml-agents",
         "vercel-labs/json-render",
         "tanweai/pua",
@@ -277,7 +278,7 @@
       "new_cold_start": false,
       "weekly_hot": "morluto/rea",
       "weekly_hot_name": "morluto/rea",
-      "overview": "AI 编程与 Agent 是本周最热的方向之一，项目数量领先。obra/superpowers 和 mattpocock/skills 都在教编程 AI 先问需求、写方案再动手，减少跑偏。affaan-m/ECC 提供记忆与安全等配置，deepseek-harness 则是 DeepSeek 开源的智能体运行框架，目前仍是开发者预览版。新手建议先装一套技能模块，再按需尝试框架。"
+      "overview": "AI 编程与 Agent 是本周最火的分类之一，大量项目围绕“让编程 AI 少跑偏”做文章。obra/superpowers 让 AI 先问需求、写方案再动手，mattpocock/skills 和 affaan-m/ECC 提供可安装的技能与配置模块。deepseek-harness 是 DeepSeek 开源的智能体运行框架，目前为开发者预览版。新手建议先装 superpowers 这类现成技能包，体验规范化的 AI 写代码流程。"
     },
     {
       "id": "productivity",
@@ -323,8 +324,8 @@
         "browser-use/browser-harness",
         "farag2/Sophia-Script-for-Windows",
         "kanboard/kanboard",
-        "typicode/hotel",
         "Tianyu199509/DeskBox",
+        "typicode/hotel",
         "alexanderepstein/Bash-Snippets",
         "phiresky/ripgrep-all",
         "loks666/get_jobs",
@@ -336,11 +337,11 @@
         "DevExpress/testcafe",
         "webdriverio/webdriverio",
         "codebymitch/TitanBot",
+        "shaxiu/XianyuAutoAgent",
         "ersinkoc/phonebox",
         "KKKKhazix/agent-autoloop",
         "XinaTian/MROffice",
-        "ZJU-REAL/Easel",
-        "tfutils/tfenv"
+        "ZJU-REAL/Easel"
       ],
       "weekly_ids": [
         "affaan-m/ECC",
@@ -364,7 +365,7 @@
       "new_cold_start": false,
       "weekly_hot": "affaan-m/ECC",
       "weekly_hot_name": "affaan-m/ECC",
-      "overview": "效率与自动化本周围绕“把 AI 接进工作流”展开，n8n 用拖拽画布连接各种服务，dify 在可视化界面里串起大模型和知识库。AutoGPT 和 hermes-agent 则让 AI 长期积累记忆、自动办事。新手若想自动化重复操作，n8n 的现成模板最容易起步。"
+      "overview": "效率与自动化本周偏向“把 AI 接进工作流”，n8n 用拖拽画布连接各种服务，dify 在可视化界面里串起大模型、知识库和工具。AutoGPT 提供内容、销售、研究等专家角色，用自然语言交代任务。hermes-agent 则能长期运行并积累记忆。新手想自动化日常重复操作，从 n8n 的现成模板改起最省力。"
     },
     {
       "id": "notes",
@@ -382,23 +383,23 @@
         "mdx-js/mdx",
         "keystonejs/keystone",
         "JohnSundell/Publish",
-        "Immortal-Protocols/lastbook",
-        "s1dashu/quiet-md"
+        "s1dashu/quiet-md",
+        "Immortal-Protocols/lastbook"
       ],
       "weekly_ids": [
         "excalidraw/excalidraw",
         "mdx-js/mdx",
         "keystonejs/keystone",
         "JohnSundell/Publish",
-        "Immortal-Protocols/lastbook",
-        "s1dashu/quiet-md"
+        "s1dashu/quiet-md",
+        "Immortal-Protocols/lastbook"
       ],
       "new_ids": [],
       "weekly_cold_start": true,
       "new_cold_start": true,
       "weekly_hot": "excalidraw/excalidraw",
       "weekly_hot_name": "excalidraw/excalidraw",
-      "overview": "笔记、知识库与写作分类本周项目不多，但各有用途。excalidraw 是免费在线白板，手绘风格且支持多人协作。lastbook 把手册、离线地图和实用指南装进一台电脑，断网也能查，还能用本地 AI 问答。mdx 和 Publish 更偏开发者搭建网站内容。新手想画图协作选 excalidraw，想离线备资料选 lastbook。"
+      "overview": "笔记与知识库分类本周项目不多，但方向清晰：本地文件和手绘白板。excalidraw 是免费在线白板，手绘风格支持多人实时协作；quiet-md 把笔记存成本地文件，支持自动排版 Markdown 和笔记内白板，无需账号和云端。mdx-js 和 keystone 更偏开发者搭建网站内容。新手想要简单记笔记，quiet-md 的本地文件方式最省心。"
     },
     {
       "id": "office-tools",
@@ -463,7 +464,7 @@
       "new_cold_start": false,
       "weekly_hot": "microsoft/markitdown",
       "weekly_hot_name": "microsoft/markitdown",
-      "overview": "办公小工具本周实用性强，markitdown 能把 PDF、Word、Excel、PPT 转成 Markdown 交给大模型分析。PowerToys 是微软出品的 Windows 工具合集，含分屏、取色、批量重命名等三十多项功能。scrcpy 把安卓手机投到电脑操作，immersive-translate 和 pyvideotrans 则解决外文网页与视频翻译。新手建议先装 PowerToys，再按需选转换或翻译工具。"
+      "overview": "办公小工具本周实用派占主流，markitdown 能把 PDF、Word、Excel、PPT 等转成 Markdown 交给大模型分析。scrcpy 把安卓手机画面投到电脑并用键鼠操作，PowerToys 提供窗口分屏、批量重命名等 30 多个 Windows 小功能。immersive-translate 在网页原文下方直接显示译文。新手建议先装 PowerToys，日常操作立刻顺手。"
     },
     {
       "id": "media",
@@ -475,7 +476,7 @@
         "NewPipe",
         "yt-dlp"
       ],
-      "count": 33,
+      "count": 32,
       "top_ids": [
         "yt-dlp/yt-dlp",
         "harry0703/MoneyPrinterTurbo",
@@ -489,8 +490,8 @@
         "Rigellute/spotify-tui",
         "nari-labs/dia",
         "Huanshere/VideoLingo",
-        "kyleneideck/BackgroundMusic",
         "anefzaoui/misterdownloadmanager",
+        "kyleneideck/BackgroundMusic",
         "Minireel/HGhub",
         "awesome-jellyfin/awesome-jellyfin",
         "miniflux/v2",
@@ -506,7 +507,6 @@
         "iamajmeena/neonclipping",
         "HolyArrs/HolyArrs",
         "haziqahmedqasmi/PeakCut",
-        "huaotem-bot/GeZi-downloader",
         "Quill400/windows-image-viewer",
         "nocta1554/windows-video-downloader-gui",
         "leaf7684/windows-modern-media-player"
@@ -532,7 +532,7 @@
       "new_cold_start": false,
       "weekly_hot": "yt-dlp/yt-dlp",
       "weekly_hot_name": "yt-dlp/yt-dlp",
-      "overview": "影音与下载本周以视频下载和翻译为主，yt-dlp 支持上千个网站并可选格式、下字幕，是老牌 youtube-dl 的活跃替代。MoneyPrinterTurbo 能自动合成短视频，pyvideotrans 做视频翻译配音。iptv 汇总各地公开直播源，粘进播放器就能看网络电视。新手若只想下载视频，yt-dlp 最直接。"
+      "overview": "影音与下载本周仍是下载和翻译两条线，yt-dlp 支持上千个网站的视频音频下载，可自选格式和下字幕；pyvideotrans 能把视频语音识别、翻译字幕并配上配音。MoneyPrinterTurbo 则走自动生成短视频路线，iptv 汇总各地公开直播源。新手想下载视频，yt-dlp 功能最全但需命令行，可先照教程复制命令。"
     },
     {
       "id": "privacy",
@@ -608,7 +608,7 @@
       "new_cold_start": false,
       "weekly_hot": "morluto/rea",
       "weekly_hot_name": "morluto/rea",
-      "overview": "隐私与安全本周偏向工具清单和系统管理，awesome-selfhosted 按备份、邮件、网盘等分类收录可自建的开源软件，想替代商业云服务可先来这里挑。clash-verge-rev 提供可视化代理管理，the-book-of-secret-knowledge 汇集运维与安全资源。morluto/rea 属于逆向工程工具，需要技术背景。新手建议先从清单类项目了解可选方案。"
+      "overview": "隐私与安全本周以清单和工具为主，awesome-selfhosted 按备份、博客、邮件、网盘等分类收录可自建的开源软件，想替代商业云服务可先来这里挑。clash-verge-rev 在三大桌面系统上可视化管理代理节点和规则。the-book-of-secret-knowledge 汇集命令行技巧和速查表。新手建议先收藏 awesome-selfhosted，按需找替代方案。"
     },
     {
       "id": "selfhost",
@@ -678,7 +678,7 @@
       "new_cold_start": true,
       "weekly_hot": "openclaw/openclaw",
       "weekly_hot_name": "openclaw/openclaw",
-      "overview": "自建服务与私有云本周主打“把服务放回自己手里”，awesome-selfhosted 是挑选自建软件的第一站，firecrawl 能把网站抓成干净 Markdown 供 AI 使用。n8n 可自建自动化流程，openclaw 在自己电脑上跑 AI 助手。FreeDomain 还提供免费域名和 DNS 教程。新手想建站可先看 FreeDomain 的教程，再按需选自建软件。"
+      "overview": "自建服务与私有云本周围绕“数据放自己机器上”，openclaw 在自己电脑运行 AI 助手并接入常用聊天工具，firecrawl 把网站内容抓成干净 Markdown 供 AI 使用，可本地或自建运行。n8n 同样支持自建部署。FreeDomain 提供免费域名注册并附 DNS 教程。新手想建站又不想花钱，可从 FreeDomain 的教程入手。"
     },
     {
       "id": "learning",
@@ -762,7 +762,7 @@
       "new_cold_start": false,
       "weekly_hot": "codecrafters-io/build-your-own-x",
       "weekly_hot_name": "codecrafters-io/build-your-own-x",
-      "overview": "学习成长本周热度很高，build-your-own-x 收录从零手写数据库、操作系统、编译器的分步教程，适合动手练。freeCodeCamp 提供免费互动课程和认证，free-programming-books 是多语言免费书清单。system-design-primer 覆盖系统设计原理与面试题。新手建议先按 developer-roadmap 的路线确定方向，再挑教程动手。"
+      "overview": "学习成长本周热度很高，build-your-own-x 收录从零手写数据库、操作系统、编译器的分步教程，freeCodeCamp 提供免费互动课程和认证。free-programming-books 是多语言免费编程书清单，system-design-primer 讲大型系统设计原理和面试题。新手建议先看 developer-roadmap 的路线图，再挑 freeCodeCamp 的课程动手练。"
     },
     {
       "id": "games",
@@ -847,7 +847,7 @@
       "new_cold_start": false,
       "weekly_hot": "id-Software/DOOM",
       "weekly_hot_name": "id-Software/DOOM",
-      "overview": "游戏与娱乐本周既有经典也有实验，DOOM 放出 1997 年源码供学习，osu 是免费音乐节奏游戏，支持多平台。moonlight-qt 可远程串流玩自己电脑上的游戏，ml-agents 用强化学习训练会玩游戏的智能角色。VIctory 尝试运行 GTA VI，但目前约每秒 1 帧还不能正常玩。新手想轻松上手可先试 osu。"
+      "overview": "游戏与娱乐本周既有经典也有实用工具，DOOM 放出 1997 年原版源码供学习实验，osu 是免费音乐节奏游戏，支持多平台。moonlight-qt 可远程串流玩自己电脑上的游戏，支持手柄和 HDR。ml-agents 用强化学习训练会自己玩游戏的智能角色。新手想轻松上手，osu 跟着节拍点击即可游玩。"
     },
     {
       "id": "desktop",
@@ -859,7 +859,7 @@
         "AutoHotkey",
         "Files"
       ],
-      "count": 64,
+      "count": 65,
       "top_ids": [
         "torvalds/linux",
         "massgravel/Microsoft-Activation-Scripts",
@@ -927,6 +927,7 @@
       "new_ids": [
         "nullmoth/daisy",
         "vix0e0e/VIctory-LITE",
+        "QuixiAI/nvdriver",
         "Codelab781/windows-clipboard-sync-manager",
         "mist-8659/windows-mouse-keyboard-sharing-kvm",
         "Leaf82770/windows-mica-backdrop-customizer",
@@ -941,7 +942,7 @@
       "new_cold_start": false,
       "weekly_hot": "torvalds/linux",
       "weekly_hot_name": "torvalds/linux",
-      "overview": "系统与桌面美化本周以系统工具和终端配置为主，PowerToys 提供 Windows 分屏、取色等三十多项小功能，ohmyzsh 帮命令行更好用更好看。clash-verge-rev 做可视化代理管理，vscode 是微软的代码编辑器。linux 内核源码更偏开发者参与。新手建议先装 PowerToys 和 ohmyzsh 改善日常体验。"
+      "overview": "系统与桌面美化本周以系统级工具为主，PowerToys 之外，ohmyzsh 帮用户管理 zsh 终端配置，提供大量插件和主题；clash-verge-rev 可视化管理代理节点。vscode 是微软代码编辑器源码仓库，linux 则是内核源码，主要面向开发者。新手想让命令行更好看，装 ohmyzsh 是最快的一步。"
     },
     {
       "id": "collections",
@@ -1023,7 +1024,7 @@
       "new_cold_start": true,
       "weekly_hot": "codecrafters-io/build-your-own-x",
       "weekly_hot_name": "codecrafters-io/build-your-own-x",
-      "overview": "资源清单与合集本周依旧是找资料的好去处，awesome 是“清单的清单”，按领域列出各方向资源合集。public-apis 汇总免费公开接口，做练习项目时可来找数据。free-programming-books 和 system-design-primer 分别覆盖免费书与系统设计。新手建议先收藏 awesome，再按需深入具体清单。"
+      "overview": "资源清单与合集本周依旧是“先收藏再挑”的路线，awesome 是清单的清单，按领域列出各方向资源合集；public-apis 汇总免费公开 API，做练习项目时可来找数据来源。build-your-own-x 和 free-programming-books 分别提供动手教程和免费书单。新手建议先逛 awesome，按兴趣找到对应领域的清单。"
     },
     {
       "id": "developer",
@@ -1078,8 +1079,8 @@
         "electron/electron",
         "nodejs/node",
         "lionsoul2014/ip2region",
-        "rocketride-org/rocketride-server",
         "infinitered/ignite",
+        "rocketride-org/rocketride-server",
         "nginx-proxy/nginx-proxy",
         "tipsy/profile-summary-for-github",
         "elizaOS/eliza",
@@ -1101,6 +1102,7 @@
         "deepseek-ai/deepseek-harness"
       ],
       "new_ids": [
+        "QuixiAI/nvdriver",
         "viante-ai/face-recognition-sdk",
         "flint63-code/gitdesk-windows",
         "Reukix/Reloc",
@@ -1112,7 +1114,7 @@
       "new_cold_start": false,
       "weekly_hot": "codecrafters-io/build-your-own-x",
       "weekly_hot_name": "codecrafters-io/build-your-own-x",
-      "overview": "开发者基础设施是本周最热分类，项目数量遥遥领先。build-your-own-x 和 developer-roadmap 帮人确定学什么、怎么动手，public-apis 提供练习用的免费接口。freeCodeCamp 提供免费互动课程，system-design-primer 覆盖系统设计。新手建议先看 developer-roadmap 定方向，再用 build-your-own-x 动手练。"
+      "overview": "开发者基础设施是本周最热分类，项目数量明显领先。build-your-own-x 和 developer-roadmap 提供从零动手教程与学习路线，public-apis 汇总免费接口供练手，system-design-primer 讲系统设计原理和面试题。freeCodeCamp 则提供免费互动课程和认证。新手建议先照 developer-roadmap 确定方向，再用 freeCodeCamp 的课程打基础。"
     }
   ],
   "projects": {
@@ -1965,9 +1967,9 @@
       "topics": [],
       "language": "C",
       "license": "NOASSERTION",
-      "stars": 310,
-      "forks": 13,
-      "open_issues": 6,
+      "stars": 319,
+      "forks": 15,
+      "open_issues": 7,
       "created_at": "2026-11-28T18:11:52Z",
       "pushed_at": "2026-11-28T19:54:32Z",
       "html_url": "https://github.com/nullmoth/daisy",
@@ -1992,7 +1994,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 310
+          "stars": 319
         }
       ],
       "is_new": true
@@ -2007,7 +2009,7 @@
       "topics": [],
       "language": "Python",
       "license": "MIT",
-      "stars": 309,
+      "stars": 311,
       "forks": 49,
       "open_issues": 0,
       "created_at": "2026-11-28T02:11:59Z",
@@ -2034,7 +2036,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 309
+          "stars": 311
         }
       ],
       "is_new": true
@@ -2049,9 +2051,9 @@
       "topics": [],
       "language": "Rust",
       "license": "GPL-3.0",
-      "stars": 273,
+      "stars": 275,
       "forks": 36,
-      "open_issues": 13,
+      "open_issues": 14,
       "created_at": "2026-11-27T22:52:49Z",
       "pushed_at": "2026-11-29T06:08:13Z",
       "html_url": "https://github.com/vix0e0e/VIctory-LITE",
@@ -2076,7 +2078,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 273
+          "stars": 275
         }
       ],
       "is_new": true
@@ -2173,7 +2175,7 @@
       "topics": [],
       "language": "",
       "license": "",
-      "stars": 199,
+      "stars": 202,
       "forks": 7,
       "open_issues": 6,
       "created_at": "2026-11-27T15:53:04Z",
@@ -2198,7 +2200,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 199
+          "stars": 202
         }
       ],
       "is_new": true
@@ -2224,7 +2226,7 @@
       ],
       "language": "C#",
       "license": "MIT",
-      "stars": 170,
+      "stars": 181,
       "forks": 0,
       "open_issues": 0,
       "created_at": "2026-11-28T11:41:07Z",
@@ -2249,7 +2251,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 170
+          "stars": 181
         }
       ],
       "is_new": true
@@ -2275,8 +2277,8 @@
       ],
       "language": "Rust",
       "license": "NOASSERTION",
-      "stars": 145,
-      "forks": 19,
+      "stars": 152,
+      "forks": 21,
       "open_issues": 0,
       "created_at": "2026-11-28T22:25:49Z",
       "pushed_at": "2026-11-28T23:12:41Z",
@@ -2303,7 +2305,49 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 145
+          "stars": 152
+        }
+      ],
+      "is_new": true
+    },
+    "QuixiAI/nvdriver": {
+      "full_name": "QuixiAI/nvdriver",
+      "slug": "QuixiAI--nvdriver",
+      "owner": "QuixiAI",
+      "name": "nvdriver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/155425657?v=4",
+      "description": "",
+      "topics": [],
+      "language": "Rust",
+      "license": "",
+      "stars": 143,
+      "forks": 17,
+      "open_issues": 1,
+      "created_at": "2026-11-27T20:42:34Z",
+      "pushed_at": "2026-11-29T06:40:25Z",
+      "html_url": "https://github.com/QuixiAI/nvdriver",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "nvdriver：开源的 NVIDIA 显卡 Linux 驱动",
+      "summary_cn": "一个用 Rust 写的开源 NVIDIA 显卡驱动，可替代官方闭源驱动，并解锁多卡互联、视频编码会话数等限制。",
+      "audience": "Linux 用户、AI 训练与显卡运维人员",
+      "difficulty": "需要懂技术",
+      "category": "desktop",
+      "secondary_categories": [
+        "developer"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 143
         }
       ],
       "is_new": true
@@ -2325,8 +2369,8 @@
       ],
       "language": "Markdown",
       "license": "",
-      "stars": 566314,
-      "forks": 52890,
+      "stars": 566315,
+      "forks": 52889,
       "open_issues": 647,
       "created_at": "2018-05-09T12:03:18Z",
       "pushed_at": "2026-11-19T05:32:02Z",
@@ -2353,7 +2397,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 566314
+          "stars": 566315
         }
       ],
       "is_new": false
@@ -2374,8 +2418,8 @@
       ],
       "language": "",
       "license": "CC0-1.0",
-      "stars": 544719,
-      "forks": 38751,
+      "stars": 544729,
+      "forks": 38752,
       "open_issues": 103,
       "created_at": "2014-07-11T13:42:37Z",
       "pushed_at": "2026-09-02T02:10:47Z",
@@ -2401,7 +2445,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 544719
+          "stars": 544729
         }
       ],
       "is_new": false
@@ -2430,9 +2474,9 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 502023,
-      "forks": 56552,
-      "open_issues": 3051,
+      "stars": 502028,
+      "forks": 56553,
+      "open_issues": 3052,
       "created_at": "2016-03-20T23:49:42Z",
       "pushed_at": "2026-11-29T05:16:42Z",
       "html_url": "https://github.com/public-apis/public-apis",
@@ -2457,7 +2501,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 502023
+          "stars": 502028
         }
       ],
       "is_new": false
@@ -2493,9 +2537,9 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 482766,
-      "forks": 117155,
-      "open_issues": 1123,
+      "stars": 482806,
+      "forks": 117159,
+      "open_issues": 1122,
       "created_at": "2026-04-14T00:51:32Z",
       "pushed_at": "2026-11-29T03:05:33Z",
       "html_url": "https://github.com/morluto/rea",
@@ -2520,7 +2564,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 482766
+          "stars": 482806
         }
       ],
       "is_new": false
@@ -2599,9 +2643,9 @@
       ],
       "language": "Python",
       "license": "CC-BY-4.0",
-      "stars": 402443,
+      "stars": 402444,
       "forks": 67289,
-      "open_issues": 126,
+      "open_issues": 129,
       "created_at": "2013-10-11T06:50:37Z",
       "pushed_at": "2026-11-27T01:01:33Z",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
@@ -2626,7 +2670,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 402443
+          "stars": 402444
         }
       ],
       "is_new": false
@@ -2649,11 +2693,11 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 395427,
-      "forks": 83028,
-      "open_issues": 9562,
+      "stars": 395425,
+      "forks": 83027,
+      "open_issues": 9569,
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2026-11-29T12:28:33Z",
+      "pushed_at": "2026-11-29T13:03:30Z",
       "html_url": "https://github.com/openclaw/openclaw",
       "is_fork": false,
       "archived": false,
@@ -2676,7 +2720,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 395427
+          "stars": 395425
         }
       ],
       "is_new": false
@@ -2705,7 +2749,7 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 379682,
+      "stars": 379683,
       "forks": 59424,
       "open_issues": 647,
       "created_at": "2017-02-26T16:15:28Z",
@@ -2733,7 +2777,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 379682
+          "stars": 379683
         }
       ],
       "is_new": false
@@ -2768,7 +2812,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "stars": 373010,
-      "forks": 45520,
+      "forks": 45519,
       "open_issues": 9,
       "created_at": "2017-03-15T13:45:52Z",
       "pushed_at": "2026-11-27T18:47:20Z",
@@ -2823,8 +2867,8 @@
       ],
       "language": "",
       "license": "CC-BY-SA-4.0",
-      "stars": 365195,
-      "forks": 85293,
+      "stars": 365196,
+      "forks": 85292,
       "open_issues": 27,
       "created_at": "2016-06-06T02:34:12Z",
       "pushed_at": "2026-11-07T16:03:02Z",
@@ -2850,7 +2894,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 365195
+          "stars": 365196
         }
       ],
       "is_new": false
@@ -2874,8 +2918,8 @@
       ],
       "language": "",
       "license": "NOASSERTION",
-      "stars": 341570,
-      "forks": 15982,
+      "stars": 341573,
+      "forks": 15983,
       "open_issues": 0,
       "created_at": "2015-06-01T02:33:17Z",
       "pushed_at": "2026-11-28T14:55:37Z",
@@ -2902,7 +2946,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 341570
+          "stars": 341573
         }
       ],
       "is_new": false
@@ -2924,7 +2968,7 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 337862,
+      "stars": 337869,
       "forks": 29162,
       "open_issues": 18,
       "created_at": "2014-06-27T21:00:06Z",
@@ -2952,7 +2996,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 337862
+          "stars": 337869
         }
       ],
       "is_new": false
@@ -2967,8 +3011,8 @@
       "topics": [],
       "language": "Shell",
       "license": "MIT",
-      "stars": 335185,
-      "forks": 28226,
+      "stars": 335204,
+      "forks": 28225,
       "open_issues": 261,
       "created_at": "2026-02-03T11:15:53Z",
       "pushed_at": "2026-11-27T17:07:54Z",
@@ -2994,7 +3038,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 335185
+          "stars": 335204
         }
       ],
       "is_new": false
@@ -3018,8 +3062,8 @@
       ],
       "language": "Shell",
       "license": "MIT",
-      "stars": 329466,
-      "forks": 29337,
+      "stars": 329481,
+      "forks": 29340,
       "open_issues": 377,
       "created_at": "2025-10-09T19:45:18Z",
       "pushed_at": "2026-11-28T05:13:56Z",
@@ -3045,7 +3089,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 329466
+          "stars": 329481
         }
       ],
       "is_new": false
@@ -3069,8 +3113,8 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 312727,
-      "forks": 45921,
+      "stars": 312741,
+      "forks": 45926,
       "open_issues": 246,
       "created_at": "2026-01-18T00:51:51Z",
       "pushed_at": "2026-11-23T04:55:48Z",
@@ -3097,7 +3141,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 312727
+          "stars": 312741
         }
       ],
       "is_new": false
@@ -3122,7 +3166,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 290672,
-      "forks": 36886,
+      "forks": 36887,
       "open_issues": 215,
       "created_at": "2017-04-12T05:07:46Z",
       "pushed_at": "2026-11-23T06:41:02Z",
@@ -3168,8 +3212,8 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 288632,
-      "forks": 36072,
+      "stars": 288646,
+      "forks": 36074,
       "open_issues": 0,
       "created_at": "2026-08-13T11:56:32Z",
       "pushed_at": "2026-11-28T12:36:09Z",
@@ -3195,7 +3239,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 288632
+          "stars": 288646
         }
       ],
       "is_new": false
@@ -3210,7 +3254,7 @@
       "topics": [],
       "language": "",
       "license": "NOASSERTION",
-      "stars": 277261,
+      "stars": 277262,
       "forks": 20609,
       "open_issues": 16682,
       "created_at": "2019-03-26T07:31:14Z",
@@ -3235,7 +3279,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 277261
+          "stars": 277262
         }
       ],
       "is_new": false
@@ -3264,9 +3308,9 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 266897,
-      "forks": 60638,
-      "open_issues": 54517,
+      "stars": 266901,
+      "forks": 60639,
+      "open_issues": 54520,
       "created_at": "2025-07-22T22:22:28Z",
       "pushed_at": "2026-11-29T12:00:18Z",
       "html_url": "https://github.com/NousResearch/hermes-agent",
@@ -3292,7 +3336,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 266897
+          "stars": 266901
         }
       ],
       "is_new": false
@@ -3327,8 +3371,8 @@
       ],
       "language": "",
       "license": "MIT",
-      "stars": 262263,
-      "forks": 15012,
+      "stars": 262268,
+      "forks": 15013,
       "open_issues": 190,
       "created_at": "2018-06-23T10:43:14Z",
       "pushed_at": "2024-11-19T14:00:38Z",
@@ -3355,7 +3399,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 262263
+          "stars": 262268
         }
       ],
       "is_new": false
@@ -3370,7 +3414,7 @@
       "topics": [],
       "language": "C",
       "license": "NOASSERTION",
-      "stars": 257130,
+      "stars": 257136,
       "forks": 66779,
       "open_issues": 3,
       "created_at": "2011-09-04T22:48:12Z",
@@ -3397,7 +3441,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 257130
+          "stars": 257136
         }
       ],
       "is_new": false
@@ -3419,7 +3463,7 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 252924,
+      "stars": 252925,
       "forks": 51898,
       "open_issues": 1641,
       "created_at": "2013-05-24T16:15:54Z",
@@ -3444,7 +3488,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 252924
+          "stars": 252925
         }
       ],
       "is_new": false
@@ -3459,8 +3503,8 @@
       "topics": [],
       "language": "",
       "license": "",
-      "stars": 236971,
-      "forks": 23535,
+      "stars": 236981,
+      "forks": 23539,
       "open_issues": 139,
       "created_at": "2026-01-27T03:53:13Z",
       "pushed_at": "2026-04-20T10:05:04Z",
@@ -3486,7 +3530,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 236971
+          "stars": 236981
         }
       ],
       "is_new": false
@@ -3501,9 +3545,9 @@
       "topics": [],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 229909,
+      "stars": 229913,
       "forks": 31330,
-      "open_issues": 4152,
+      "open_issues": 4151,
       "created_at": "2025-04-30T20:08:00Z",
       "pushed_at": "2026-11-29T12:26:41Z",
       "html_url": "https://github.com/anomalyco/opencode",
@@ -3526,7 +3570,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 229909
+          "stars": 229913
         }
       ],
       "is_new": false
@@ -3557,7 +3601,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 226535,
-      "forks": 51363,
+      "forks": 51364,
       "open_issues": 161,
       "created_at": "2016-07-16T09:44:01Z",
       "pushed_at": "2026-11-13T04:28:36Z",
@@ -3618,8 +3662,8 @@
       ],
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 212612,
-      "forks": 11266,
+      "stars": 212624,
+      "forks": 11267,
       "open_issues": 847,
       "created_at": "2024-04-15T21:02:29Z",
       "pushed_at": "2026-11-28T13:04:53Z",
@@ -3646,7 +3690,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 212612
+          "stars": 212624
         }
       ],
       "is_new": false
@@ -3727,8 +3771,8 @@
       ],
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 212433,
-      "forks": 61694,
+      "stars": 212435,
+      "forks": 61695,
       "open_issues": 1311,
       "created_at": "2019-06-22T09:24:21Z",
       "pushed_at": "2026-11-29T12:28:29Z",
@@ -3755,7 +3799,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 212433
+          "stars": 212435
         }
       ],
       "is_new": false
@@ -3775,8 +3819,8 @@
       ],
       "language": "HTML",
       "license": "MIT",
-      "stars": 211672,
-      "forks": 26167,
+      "stars": 211673,
+      "forks": 26168,
       "open_issues": 33,
       "created_at": "2014-05-04T00:18:39Z",
       "pushed_at": "2026-11-09T06:27:27Z",
@@ -3802,7 +3846,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 211672
+          "stars": 211673
         }
       ],
       "is_new": false
@@ -3825,8 +3869,8 @@
       ],
       "language": "Python",
       "license": "Unlicense",
-      "stars": 211526,
-      "forks": 18757,
+      "stars": 211529,
+      "forks": 18758,
       "open_issues": 2799,
       "created_at": "2020-10-26T04:22:55Z",
       "pushed_at": "2026-11-24T18:07:09Z",
@@ -3850,7 +3894,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 211526
+          "stars": 211529
         }
       ],
       "is_new": false
@@ -3881,8 +3925,8 @@
       ],
       "language": "Markdown",
       "license": "AGPL-3.0",
-      "stars": 209563,
-      "forks": 4710,
+      "stars": 209567,
+      "forks": 4709,
       "open_issues": 40,
       "created_at": "2024-05-30T13:23:00Z",
       "pushed_at": "2026-08-12T10:36:46Z",
@@ -3908,7 +3952,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 209563
+          "stars": 209567
         }
       ],
       "is_new": false
@@ -3925,9 +3969,9 @@
       ],
       "language": "Python",
       "license": "",
-      "stars": 202121,
-      "forks": 23649,
-      "open_issues": 1595,
+      "stars": 202128,
+      "forks": 23650,
+      "open_issues": 1596,
       "created_at": "2025-09-22T15:53:31Z",
       "pushed_at": "2026-11-16T14:22:50Z",
       "html_url": "https://github.com/anthropics/skills",
@@ -3953,7 +3997,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 202121
+          "stars": 202128
         }
       ],
       "is_new": false
@@ -3977,8 +4021,8 @@
       ],
       "language": "C++",
       "license": "Apache-2.0",
-      "stars": 201820,
-      "forks": 77296,
+      "stars": 201821,
+      "forks": 77297,
       "open_issues": 3435,
       "created_at": "2015-11-07T01:19:20Z",
       "pushed_at": "2026-11-29T11:28:44Z",
@@ -4004,7 +4048,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 201820
+          "stars": 201821
         }
       ],
       "is_new": false
@@ -4036,8 +4080,8 @@
       ],
       "language": "Batchfile",
       "license": "GPL-3.0",
-      "stars": 201377,
-      "forks": 18993,
+      "stars": 201384,
+      "forks": 18994,
       "open_issues": 11,
       "created_at": "2020-01-12T23:03:34Z",
       "pushed_at": "2026-11-11T14:30:12Z",
@@ -4063,7 +4107,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 201377
+          "stars": 201384
         }
       ],
       "is_new": false
@@ -4089,8 +4133,8 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 201105,
-      "forks": 11459,
+      "stars": 201121,
+      "forks": 11458,
       "open_issues": 358,
       "created_at": "2026-06-12T00:52:37Z",
       "pushed_at": "2026-11-22T02:31:58Z",
@@ -4114,7 +4158,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 201105
+          "stars": 201121
         }
       ],
       "is_new": false
@@ -4137,7 +4181,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 198935,
+      "stars": 198938,
       "forks": 15123,
       "open_issues": 845,
       "created_at": "2024-11-13T19:56:40Z",
@@ -4164,7 +4208,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 198935
+          "stars": 198938
         }
       ],
       "is_new": false
@@ -4189,7 +4233,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 196768,
-      "forks": 30949,
+      "forks": 30950,
       "open_issues": 445,
       "created_at": "2018-03-24T07:47:04Z",
       "pushed_at": "2026-07-26T02:43:08Z",
@@ -4237,7 +4281,7 @@
       ],
       "language": "Go",
       "license": "MIT",
-      "stars": 196634,
+      "stars": 196638,
       "forks": 13783,
       "open_issues": 97,
       "created_at": "2014-07-06T13:42:15Z",
@@ -4264,7 +4308,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 196634
+          "stars": 196638
         }
       ],
       "is_new": false
@@ -4285,11 +4329,11 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 195829,
-      "forks": 45815,
-      "open_issues": 21957,
+      "stars": 195832,
+      "forks": 45816,
+      "open_issues": 21958,
       "created_at": "2015-09-03T20:23:38Z",
-      "pushed_at": "2026-11-29T12:08:00Z",
+      "pushed_at": "2026-11-29T12:33:39Z",
       "html_url": "https://github.com/microsoft/vscode",
       "is_fork": false,
       "archived": false,
@@ -4312,7 +4356,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 195829
+          "stars": 195832
         }
       ],
       "is_new": false
@@ -4327,8 +4371,8 @@
       "topics": [],
       "language": "Rust",
       "license": "MIT",
-      "stars": 194701,
-      "forks": 107021,
+      "stars": 194702,
+      "forks": 107020,
       "open_issues": 5,
       "created_at": "2026-03-31T08:58:08Z",
       "pushed_at": "2026-11-29T03:13:11Z",
@@ -4354,7 +4398,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 194701
+          "stars": 194702
         }
       ],
       "is_new": false
@@ -4374,9 +4418,9 @@
       ],
       "language": "Python",
       "license": "",
-      "stars": 191896,
+      "stars": 191907,
       "forks": 13417,
-      "open_issues": 1576,
+      "open_issues": 1577,
       "created_at": "2016-05-04T06:24:11Z",
       "pushed_at": "2026-11-27T12:50:49Z",
       "html_url": "https://github.com/521xueweihan/HelloGitHub",
@@ -4401,7 +4445,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 191896
+          "stars": 191907
         }
       ],
       "is_new": false
@@ -4434,9 +4478,9 @@
       "license": "MIT",
       "stars": 190883,
       "forks": 27037,
-      "open_issues": 113,
+      "open_issues": 115,
       "created_at": "2009-08-28T18:15:37Z",
-      "pushed_at": "2026-11-28T22:03:57Z",
+      "pushed_at": "2026-11-29T12:52:46Z",
       "html_url": "https://github.com/ohmyzsh/ohmyzsh",
       "is_fork": false,
       "archived": false,
@@ -4489,9 +4533,9 @@
       ],
       "language": "Go",
       "license": "MIT",
-      "stars": 188468,
-      "forks": 19274,
-      "open_issues": 4838,
+      "stars": 188473,
+      "forks": 19273,
+      "open_issues": 4837,
       "created_at": "2023-06-26T19:39:32Z",
       "pushed_at": "2026-11-29T04:18:31Z",
       "html_url": "https://github.com/ollama/ollama",
@@ -4516,7 +4560,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 188468
+          "stars": 188473
         }
       ],
       "is_new": false
@@ -4547,7 +4591,7 @@
       "forks": 45820,
       "open_issues": 799,
       "created_at": "2023-03-16T09:21:07Z",
-      "pushed_at": "2026-11-29T12:25:48Z",
+      "pushed_at": "2026-11-29T12:59:11Z",
       "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
       "is_fork": false,
       "archived": false,
@@ -4636,7 +4680,7 @@
       ],
       "language": "JavaScript",
       "license": "",
-      "stars": 186608,
+      "stars": 186609,
       "forks": 50581,
       "open_issues": 179,
       "created_at": "2018-02-13T14:56:24Z",
@@ -4663,7 +4707,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 186608
+          "stars": 186609
         }
       ],
       "is_new": false
@@ -4754,7 +4798,7 @@
       ],
       "language": "Dart",
       "license": "BSD-3-Clause",
-      "stars": 181454,
+      "stars": 181456,
       "forks": 31968,
       "open_issues": 13696,
       "created_at": "2015-03-06T22:54:58Z",
@@ -4781,7 +4825,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 181454
+          "stars": 181456
         }
       ],
       "is_new": false
@@ -4815,8 +4859,8 @@
       ],
       "language": "MDX",
       "license": "NOASSERTION",
-      "stars": 178832,
-      "forks": 22777,
+      "stars": 178838,
+      "forks": 22778,
       "open_issues": 103,
       "created_at": "2022-12-05T13:54:13Z",
       "pushed_at": "2026-11-29T03:12:54Z",
@@ -4842,7 +4886,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 178832
+          "stars": 178838
         }
       ],
       "is_new": false
@@ -4861,7 +4905,7 @@
       "language": "",
       "license": "CC0-1.0",
       "stars": 176489,
-      "forks": 81974,
+      "forks": 81975,
       "open_issues": 16,
       "created_at": "2010-11-08T20:17:14Z",
       "pushed_at": "2026-11-24T22:37:32Z",
@@ -4950,8 +4994,8 @@
       "topics": [],
       "language": "Shell",
       "license": "MIT",
-      "stars": 171367,
-      "forks": 27879,
+      "stars": 171392,
+      "forks": 27886,
       "open_issues": 301,
       "created_at": "2025-10-13T12:12:29Z",
       "pushed_at": "2026-11-09T00:27:04Z",
@@ -4977,7 +5021,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 171367
+          "stars": 171392
         }
       ],
       "is_new": false
@@ -5012,11 +5056,11 @@
       ],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 169354,
-      "forks": 35334,
+      "stars": 169355,
+      "forks": 35335,
       "open_issues": 1226,
       "created_at": "2018-10-29T13:56:00Z",
-      "pushed_at": "2026-11-29T12:25:55Z",
+      "pushed_at": "2026-11-29T12:51:03Z",
       "html_url": "https://github.com/huggingface/transformers",
       "is_fork": false,
       "archived": false,
@@ -5039,7 +5083,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 169354
+          "stars": 169355
         }
       ],
       "is_new": false
@@ -5071,7 +5115,7 @@
       ],
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 165408,
+      "stars": 165409,
       "forks": 30974,
       "open_issues": 2511,
       "created_at": "2022-08-22T14:05:26Z",
@@ -5096,7 +5140,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 165408
+          "stars": 165409
         }
       ],
       "is_new": false
@@ -5180,8 +5224,8 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 162096,
-      "forks": 25582,
+      "stars": 162102,
+      "forks": 25583,
       "open_issues": 1334,
       "created_at": "2023-04-12T07:40:24Z",
       "pushed_at": "2026-11-29T11:15:20Z",
@@ -5208,7 +5252,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 162096
+          "stars": 162102
         }
       ],
       "is_new": false
@@ -5232,8 +5276,8 @@
       ],
       "language": "TypeScript",
       "license": "GPL-3.0",
-      "stars": 161417,
-      "forks": 11612,
+      "stars": 161424,
+      "forks": 11613,
       "open_issues": 567,
       "created_at": "2023-11-21T18:24:03Z",
       "pushed_at": "2026-11-29T08:43:06Z",
@@ -5259,7 +5303,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 161417
+          "stars": 161424
         }
       ],
       "is_new": false
@@ -5408,9 +5452,9 @@
       ],
       "language": "Rust",
       "license": "MIT",
-      "stars": 157925,
+      "stars": 157931,
       "forks": 10316,
-      "open_issues": 758,
+      "open_issues": 757,
       "created_at": "2025-08-04T14:16:16Z",
       "pushed_at": "2026-11-29T09:23:16Z",
       "html_url": "https://github.com/farion1231/cc-switch",
@@ -5435,7 +5479,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 157925
+          "stars": 157931
         }
       ],
       "is_new": false
@@ -5450,9 +5494,9 @@
       "topics": [],
       "language": "TypeScript",
       "license": "",
-      "stars": 157460,
+      "stars": 157463,
       "forks": 25096,
-      "open_issues": 16463,
+      "open_issues": 16466,
       "created_at": "2025-02-22T17:41:21Z",
       "pushed_at": "2026-11-29T10:21:09Z",
       "html_url": "https://github.com/anthropics/claude-code",
@@ -5475,7 +5519,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 157460
+          "stars": 157463
         }
       ],
       "is_new": false
@@ -5551,7 +5595,7 @@
       "license": "Apache-2.0",
       "stars": 156073,
       "forks": 14293,
-      "open_issues": 2965,
+      "open_issues": 2966,
       "created_at": "2017-11-21T18:00:27Z",
       "pushed_at": "2026-11-26T20:25:25Z",
       "html_url": "https://github.com/Genymobile/scrcpy",
@@ -5611,8 +5655,8 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 155752,
-      "forks": 16424,
+      "stars": 155765,
+      "forks": 16425,
       "open_issues": 88,
       "created_at": "2025-11-30T11:36:31Z",
       "pushed_at": "2026-11-28T22:04:38Z",
@@ -5638,7 +5682,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 155752
+          "stars": 155765
         }
       ],
       "is_new": false
@@ -5674,7 +5718,7 @@
       ],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 154793,
+      "stars": 154807,
       "forks": 14895,
       "open_issues": 1769,
       "created_at": "2026-04-03T15:49:07Z",
@@ -5701,7 +5745,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 154793
+          "stars": 154807
         }
       ],
       "is_new": false
@@ -5724,7 +5768,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 152824,
+      "stars": 152828,
       "forks": 13722,
       "open_issues": 263,
       "created_at": "2025-08-21T22:54:31Z",
@@ -5751,7 +5795,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 152824
+          "stars": 152828
         }
       ],
       "is_new": false
@@ -5836,7 +5880,7 @@
       ],
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 149150,
+      "stars": 149158,
       "forks": 17799,
       "open_issues": 5666,
       "created_at": "2023-01-17T03:15:56Z",
@@ -5863,7 +5907,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 149150
+          "stars": 149158
         }
       ],
       "is_new": false
@@ -5950,8 +5994,8 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 146411,
-      "forks": 23608,
+      "stars": 146419,
+      "forks": 23609,
       "open_issues": 96,
       "created_at": "2024-03-11T02:57:34Z",
       "pushed_at": "2026-11-29T00:04:00Z",
@@ -5977,7 +6021,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 146411
+          "stars": 146419
         }
       ],
       "is_new": false
@@ -5997,8 +6041,8 @@
       ],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 146106,
-      "forks": 21530,
+      "stars": 146109,
+      "forks": 21531,
       "open_issues": 22,
       "created_at": "2024-04-29T05:30:25Z",
       "pushed_at": "2026-11-29T04:09:28Z",
@@ -6024,7 +6068,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 146106
+          "stars": 146109
         }
       ],
       "is_new": false
@@ -6110,7 +6154,7 @@
       "license": "Unlicense",
       "stars": 144910,
       "forks": 8651,
-      "open_issues": 32,
+      "open_issues": 33,
       "created_at": "2018-11-14T22:00:57Z",
       "pushed_at": "2026-11-29T03:25:40Z",
       "html_url": "https://github.com/iptv-org/iptv",
@@ -6171,11 +6215,11 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 144443,
-      "forks": 9268,
-      "open_issues": 10583,
+      "stars": 144493,
+      "forks": 9271,
+      "open_issues": 10582,
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2026-11-29T12:28:33Z",
+      "pushed_at": "2026-11-29T12:57:13Z",
       "html_url": "https://github.com/stablyai/orca",
       "is_fork": false,
       "archived": false,
@@ -6198,7 +6242,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 144443
+          "stars": 144493
         }
       ],
       "is_new": false
@@ -6216,8 +6260,8 @@
       ],
       "language": "HTML",
       "license": "",
-      "stars": 144377,
-      "forks": 15610,
+      "stars": 144385,
+      "forks": 15609,
       "open_issues": 11,
       "created_at": "2015-03-18T21:06:26Z",
       "pushed_at": "2026-11-29T07:03:30Z",
@@ -6243,7 +6287,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 144377
+          "stars": 144385
         }
       ],
       "is_new": false
@@ -6274,7 +6318,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 143830,
-      "forks": 32650,
+      "forks": 32651,
       "open_issues": 4155,
       "created_at": "2016-10-05T23:32:51Z",
       "pushed_at": "2026-11-29T11:51:14Z",
@@ -6324,7 +6368,7 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 143777,
+      "stars": 143778,
       "forks": 16927,
       "open_issues": 38,
       "created_at": "2016-07-05T05:00:48Z",
@@ -6351,7 +6395,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 143777
+          "stars": 143778
         }
       ],
       "is_new": false
@@ -6366,8 +6410,8 @@
       "topics": [],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 142963,
-      "forks": 21087,
+      "stars": 142969,
+      "forks": 21086,
       "open_issues": 36,
       "created_at": "2026-03-11T21:22:45Z",
       "pushed_at": "2026-11-29T09:57:27Z",
@@ -6393,7 +6437,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 142963
+          "stars": 142969
         }
       ],
       "is_new": false
@@ -6462,8 +6506,8 @@
       "language": "C",
       "license": "MIT",
       "stars": 141535,
-      "forks": 8742,
-      "open_issues": 7213,
+      "forks": 8743,
+      "open_issues": 7215,
       "created_at": "2019-05-01T17:44:02Z",
       "pushed_at": "2026-11-29T04:06:29Z",
       "html_url": "https://github.com/microsoft/PowerToys",
@@ -6509,9 +6553,9 @@
       ],
       "language": "Go",
       "license": "BSD-3-Clause",
-      "stars": 139922,
+      "stars": 139921,
       "forks": 20082,
-      "open_issues": 9962,
+      "open_issues": 9963,
       "created_at": "2014-08-19T04:33:40Z",
       "pushed_at": "2026-11-27T18:16:26Z",
       "html_url": "https://github.com/golang/go",
@@ -6536,7 +6580,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 139922
+          "stars": 139921
         }
       ],
       "is_new": false
@@ -6551,9 +6595,9 @@
       "topics": [],
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 136747,
+      "stars": 136749,
       "forks": 21670,
-      "open_issues": 28878,
+      "open_issues": 28883,
       "created_at": "2025-04-13T05:37:54Z",
       "pushed_at": "2026-11-29T03:42:52Z",
       "html_url": "https://github.com/openai/codex",
@@ -6576,7 +6620,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 136747
+          "stars": 136749
         }
       ],
       "is_new": false
@@ -6593,11 +6637,11 @@
       ],
       "language": "C++",
       "license": "MIT",
-      "stars": 136579,
-      "forks": 26247,
+      "stars": 136588,
+      "forks": 26249,
       "open_issues": 2699,
       "created_at": "2023-03-10T18:58:00Z",
-      "pushed_at": "2026-11-29T09:41:50Z",
+      "pushed_at": "2026-11-29T13:01:01Z",
       "html_url": "https://github.com/ggml-org/llama.cpp",
       "is_fork": false,
       "archived": false,
@@ -6620,7 +6664,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 136579
+          "stars": 136588
         }
       ],
       "is_new": false
@@ -6643,8 +6687,8 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 136486,
-      "forks": 16355,
+      "stars": 136487,
+      "forks": 16356,
       "open_issues": 3631,
       "created_at": "2020-01-02T01:04:43Z",
       "pushed_at": "2026-11-28T21:41:28Z",
@@ -6670,7 +6714,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 136486
+          "stars": 136487
         }
       ],
       "is_new": false
@@ -6698,7 +6742,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "stars": 132820,
-      "forks": 15625,
+      "forks": 15626,
       "open_issues": 14,
       "created_at": "2022-11-04T11:08:34Z",
       "pushed_at": "2026-11-27T04:43:32Z",
@@ -6760,10 +6804,10 @@
       "language": "Rust",
       "license": "AGPL-3.0",
       "stars": 132024,
-      "forks": 21394,
-      "open_issues": 242,
+      "forks": 21395,
+      "open_issues": 241,
       "created_at": "2020-09-28T15:36:08Z",
-      "pushed_at": "2026-11-29T12:13:35Z",
+      "pushed_at": "2026-11-29T12:54:33Z",
       "html_url": "https://github.com/rustdesk/rustdesk",
       "is_fork": false,
       "archived": false,
@@ -6812,8 +6856,8 @@
       ],
       "language": "",
       "license": "MIT",
-      "stars": 129692,
-      "forks": 14290,
+      "stars": 129699,
+      "forks": 14291,
       "open_issues": 304,
       "created_at": "2026-03-31T16:37:01Z",
       "pushed_at": "2026-10-28T15:45:40Z",
@@ -6840,7 +6884,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 129692
+          "stars": 129699
         }
       ],
       "is_new": false
@@ -6930,7 +6974,7 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 129401,
+      "stars": 129405,
       "forks": 11411,
       "open_issues": 1757,
       "created_at": "2023-01-04T12:43:27Z",
@@ -6955,7 +6999,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 129401
+          "stars": 129405
         }
       ],
       "is_new": false
@@ -6975,9 +7019,9 @@
       ],
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 129346,
+      "stars": 129347,
       "forks": 45015,
-      "open_issues": 3253,
+      "open_issues": 3252,
       "created_at": "2014-06-06T22:56:04Z",
       "pushed_at": "2026-11-27T07:00:48Z",
       "html_url": "https://github.com/kubernetes/kubernetes",
@@ -7002,7 +7046,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 129346
+          "stars": 129347
         }
       ],
       "is_new": false
@@ -7026,7 +7070,7 @@
       ],
       "language": "C++",
       "license": "MIT",
-      "stars": 127025,
+      "stars": 127026,
       "forks": 25439,
       "open_issues": 1505,
       "created_at": "2015-01-09T18:10:16Z",
@@ -7051,7 +7095,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 127025
+          "stars": 127026
         }
       ],
       "is_new": false
@@ -7076,7 +7120,7 @@
       ],
       "language": "",
       "license": "CC0-1.0",
-      "stars": 126884,
+      "stars": 126888,
       "forks": 11081,
       "open_issues": 53,
       "created_at": "2016-03-30T15:47:10Z",
@@ -7104,7 +7148,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 126884
+          "stars": 126888
         }
       ],
       "is_new": false
@@ -7119,11 +7163,11 @@
       "topics": [],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 124635,
-      "forks": 16119,
+      "stars": 124639,
+      "forks": 16120,
       "open_issues": 316,
       "created_at": "2025-08-09T14:03:50Z",
-      "pushed_at": "2026-11-29T11:21:48Z",
+      "pushed_at": "2026-11-29T12:51:14Z",
       "html_url": "https://github.com/earendil-works/pi",
       "is_fork": false,
       "archived": false,
@@ -7146,7 +7190,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 124635
+          "stars": 124639
         }
       ],
       "is_new": false
@@ -7176,8 +7220,8 @@
       ],
       "language": "Jupyter Notebook",
       "license": "MIT",
-      "stars": 124521,
-      "forks": 67217,
+      "stars": 124523,
+      "forks": 67221,
       "open_issues": 8,
       "created_at": "2023-06-19T16:28:59Z",
       "pushed_at": "2026-11-26T03:43:40Z",
@@ -7203,7 +7247,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 124521
+          "stars": 124523
         }
       ],
       "is_new": false
@@ -7232,7 +7276,7 @@
       "forks": 17919,
       "open_issues": 815,
       "created_at": "2013-04-12T01:47:36Z",
-      "pushed_at": "2026-11-29T03:35:30Z",
+      "pushed_at": "2026-11-29T13:00:28Z",
       "html_url": "https://github.com/electron/electron",
       "is_fork": false,
       "archived": false,
@@ -7276,8 +7320,8 @@
       ],
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 124087,
-      "forks": 23745,
+      "stars": 124091,
+      "forks": 23746,
       "open_issues": 169,
       "created_at": "2024-12-28T03:31:08Z",
       "pushed_at": "2026-11-25T07:27:54Z",
@@ -7303,7 +7347,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 124087
+          "stars": 124091
         }
       ],
       "is_new": false
@@ -7330,9 +7374,9 @@
       "license": "NOASSERTION",
       "stars": 124023,
       "forks": 37930,
-      "open_issues": 1276,
+      "open_issues": 1273,
       "created_at": "2014-11-26T19:57:11Z",
-      "pushed_at": "2026-11-29T09:55:27Z",
+      "pushed_at": "2026-11-29T12:36:39Z",
       "html_url": "https://github.com/nodejs/node",
       "is_fork": false,
       "archived": false,
@@ -7379,8 +7423,8 @@
       ],
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 123615,
-      "forks": 7234,
+      "stars": 123620,
+      "forks": 7235,
       "open_issues": 121,
       "created_at": "2026-04-04T10:03:00Z",
       "pushed_at": "2026-11-29T11:20:50Z",
@@ -7406,7 +7450,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 123615
+          "stars": 123620
         }
       ],
       "is_new": false
@@ -7433,8 +7477,8 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 122815,
-      "forks": 8287,
+      "stars": 122829,
+      "forks": 8289,
       "open_issues": 38,
       "created_at": "2026-02-19T21:44:05Z",
       "pushed_at": "2026-11-26T23:58:12Z",
@@ -7460,7 +7504,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 122815
+          "stars": 122829
         }
       ],
       "is_new": false
@@ -7475,11 +7519,11 @@
       "topics": [],
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 45449,
-      "forks": 8979,
-      "open_issues": 442,
+      "stars": 45459,
+      "forks": 8982,
+      "open_issues": 440,
       "created_at": "2026-10-31T14:50:00Z",
-      "pushed_at": "2026-11-29T12:08:37Z",
+      "pushed_at": "2026-11-29T12:52:57Z",
       "html_url": "https://github.com/storytold/craft-anything",
       "is_fork": false,
       "archived": false,
@@ -7502,7 +7546,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 45449
+          "stars": 45459
         }
       ],
       "is_new": true
@@ -7517,7 +7561,7 @@
       "topics": [],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 24807,
+      "stars": 24808,
       "forks": 3137,
       "open_issues": 0,
       "created_at": "2026-10-31T09:32:46Z",
@@ -7544,7 +7588,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 24807
+          "stars": 24808
         }
       ],
       "is_new": true
@@ -7704,70 +7748,6 @@
       ],
       "is_new": false
     },
-    "rocketride-org/rocketride-server": {
-      "full_name": "rocketride-org/rocketride-server",
-      "slug": "rocketride-org--rocketride-server",
-      "owner": "rocketride-org",
-      "name": "rocketride-server",
-      "avatar_url": "https://avatars.githubusercontent.com/u/258325502?v=4",
-      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-      "topics": [
-        "agent-framework",
-        "agent-harness",
-        "agent-orchestration",
-        "agentic-ai",
-        "ai-agents",
-        "ai-observability",
-        "cpp",
-        "document-processing",
-        "llm",
-        "llmops",
-        "mcp",
-        "mcp-server",
-        "meta-harness",
-        "model-context-protocol",
-        "open-source",
-        "rag",
-        "self-hosted",
-        "visual-programming",
-        "vscode-extension",
-        "workflow-engine"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "stars": 19958,
-      "forks": 8638,
-      "open_issues": 615,
-      "created_at": "2026-02-11T17:02:53Z",
-      "pushed_at": "2026-11-27T19:57:47Z",
-      "html_url": "https://github.com/rocketride-org/rocketride-server",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "RocketRide：搭建和部署 AI 智能体的开源平台",
-      "summary_cn": "一个面向开发者的 AI 智能体构建平台，可在 IDE 或终端里编排、调试、观察和部署 AI 应用，支持自建部署，适合企业级生产使用。",
-      "audience": "AI 应用开发者、技术团队",
-      "difficulty": "需要懂技术",
-      "category": "ai-coding",
-      "secondary_categories": [
-        "developer",
-        "selfhost"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 19958
-        }
-      ],
-      "is_new": false
-    },
     "infinitered/ignite": {
       "full_name": "infinitered/ignite",
       "slug": "infinitered--ignite",
@@ -7814,6 +7794,70 @@
         {
           "date": "2026-11-29",
           "stars": 19958
+        }
+      ],
+      "is_new": false
+    },
+    "rocketride-org/rocketride-server": {
+      "full_name": "rocketride-org/rocketride-server",
+      "slug": "rocketride-org--rocketride-server",
+      "owner": "rocketride-org",
+      "name": "rocketride-server",
+      "avatar_url": "https://avatars.githubusercontent.com/u/258325502?v=4",
+      "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+      "topics": [
+        "agent-framework",
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-ai",
+        "ai-agents",
+        "ai-observability",
+        "cpp",
+        "document-processing",
+        "llm",
+        "llmops",
+        "mcp",
+        "mcp-server",
+        "meta-harness",
+        "model-context-protocol",
+        "open-source",
+        "rag",
+        "self-hosted",
+        "visual-programming",
+        "vscode-extension",
+        "workflow-engine"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 19957,
+      "forks": 8638,
+      "open_issues": 615,
+      "created_at": "2026-02-11T17:02:53Z",
+      "pushed_at": "2026-11-27T19:57:47Z",
+      "html_url": "https://github.com/rocketride-org/rocketride-server",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "RocketRide：搭建和部署 AI 智能体的开源平台",
+      "summary_cn": "一个面向开发者的 AI 智能体构建平台，可在 IDE 或终端里编排、调试、观察和部署 AI 应用，支持自建部署，适合企业级生产使用。",
+      "audience": "AI 应用开发者、技术团队",
+      "difficulty": "需要懂技术",
+      "category": "ai-coding",
+      "secondary_categories": [
+        "developer",
+        "selfhost"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 19957
         }
       ],
       "is_new": false
@@ -7990,7 +8034,7 @@
       "forks": 5908,
       "open_issues": 8,
       "created_at": "2024-07-09T07:55:40Z",
-      "pushed_at": "2026-11-29T11:20:24Z",
+      "pushed_at": "2026-11-29T12:49:27Z",
       "html_url": "https://github.com/elizaOS/eliza",
       "is_fork": false,
       "archived": false,
@@ -8360,7 +8404,7 @@
       "topics": [],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 19904,
+      "stars": 19905,
       "forks": 335,
       "open_issues": 207,
       "created_at": "2026-06-24T22:40:57Z",
@@ -8387,7 +8431,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19904
+          "stars": 19905
         }
       ],
       "is_new": false
@@ -8428,6 +8472,56 @@
         {
           "date": "2026-11-29",
           "stars": 19891
+        }
+      ],
+      "is_new": false
+    },
+    "jianchang512/pyvideotrans": {
+      "full_name": "jianchang512/pyvideotrans",
+      "slug": "jianchang512--pyvideotrans",
+      "owner": "jianchang512",
+      "name": "pyvideotrans",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3378335?v=4",
+      "description": "Translate the video from one language to another and embed dubbing & subtitles.",
+      "topics": [
+        "speech-to-text",
+        "stt",
+        "subtitle-translation",
+        "text-to-speech",
+        "tts",
+        "video-transition"
+      ],
+      "language": "Python",
+      "license": "GPL-3.0",
+      "stars": 19881,
+      "forks": 2488,
+      "open_issues": 9,
+      "created_at": "2023-10-02T16:13:19Z",
+      "pushed_at": "2026-11-29T08:12:47Z",
+      "html_url": "https://github.com/jianchang512/pyvideotrans",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "pyVideoTrans：视频翻译配音工具",
+      "summary_cn": "把视频从一种语言翻译成另一种语言，自动识别语音、翻译字幕并配上配音，支持本地离线或在线接口。",
+      "audience": "需要给视频做多语言字幕和配音的人",
+      "difficulty": "需要简单配置",
+      "category": "ai-create",
+      "secondary_categories": [
+        "media",
+        "office-tools"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 19881
         }
       ],
       "is_new": false
@@ -8479,56 +8573,6 @@
       ],
       "is_new": false
     },
-    "jianchang512/pyvideotrans": {
-      "full_name": "jianchang512/pyvideotrans",
-      "slug": "jianchang512--pyvideotrans",
-      "owner": "jianchang512",
-      "name": "pyvideotrans",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3378335?v=4",
-      "description": "Translate the video from one language to another and embed dubbing & subtitles.",
-      "topics": [
-        "speech-to-text",
-        "stt",
-        "subtitle-translation",
-        "text-to-speech",
-        "tts",
-        "video-transition"
-      ],
-      "language": "Python",
-      "license": "GPL-3.0",
-      "stars": 19880,
-      "forks": 2488,
-      "open_issues": 9,
-      "created_at": "2023-10-02T16:13:19Z",
-      "pushed_at": "2026-11-29T08:12:47Z",
-      "html_url": "https://github.com/jianchang512/pyvideotrans",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "pyVideoTrans：视频翻译配音工具",
-      "summary_cn": "把视频从一种语言翻译成另一种语言，自动识别语音、翻译字幕并配上配音，支持本地离线或在线接口。",
-      "audience": "需要给视频做多语言字幕和配音的人",
-      "difficulty": "需要简单配置",
-      "category": "ai-create",
-      "secondary_categories": [
-        "media",
-        "office-tools"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 19880
-        }
-      ],
-      "is_new": false
-    },
     "ActivityWatch/activitywatch": {
       "full_name": "ActivityWatch/activitywatch",
       "slug": "ActivityWatch--activitywatch",
@@ -8552,7 +8596,7 @@
       ],
       "language": "Python",
       "license": "MPL-2.0",
-      "stars": 19879,
+      "stars": 19878,
       "forks": 1110,
       "open_issues": 134,
       "created_at": "2016-04-27T15:26:09Z",
@@ -8579,7 +8623,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19879
+          "stars": 19878
         }
       ],
       "is_new": false
@@ -8774,7 +8818,7 @@
       "topics": [],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 19858,
+      "stars": 19859,
       "forks": 3180,
       "open_issues": 279,
       "created_at": "2020-03-27T10:54:55Z",
@@ -8801,7 +8845,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19858
+          "stars": 19859
         }
       ],
       "is_new": false
@@ -9630,7 +9674,7 @@
       "topics": [],
       "language": "Python",
       "license": "MIT",
-      "stars": 19743,
+      "stars": 19744,
       "forks": 1704,
       "open_issues": 163,
       "created_at": "2022-12-01T23:22:11Z",
@@ -9657,7 +9701,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19743
+          "stars": 19744
         }
       ],
       "is_new": false
@@ -9679,7 +9723,7 @@
       ],
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 19729,
+      "stars": 19730,
       "forks": 2288,
       "open_issues": 951,
       "created_at": "2023-08-10T05:35:04Z",
@@ -9706,7 +9750,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19729
+          "stars": 19730
         }
       ],
       "is_new": false
@@ -9813,7 +9857,7 @@
       ],
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 19696,
+      "stars": 19697,
       "forks": 2268,
       "open_issues": 838,
       "created_at": "2021-05-15T09:53:57Z",
@@ -9840,7 +9884,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19696
+          "stars": 19697
         }
       ],
       "is_new": false
@@ -10106,7 +10150,7 @@
       "topics": [],
       "language": "Python",
       "license": "MIT",
-      "stars": 19659,
+      "stars": 19660,
       "forks": 2820,
       "open_issues": 448,
       "created_at": "2026-07-20T01:52:32Z",
@@ -10134,7 +10178,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19659
+          "stars": 19660
         }
       ],
       "is_new": false
@@ -10157,7 +10201,7 @@
       ],
       "language": "",
       "license": "",
-      "stars": 19658,
+      "stars": 19659,
       "forks": 3694,
       "open_issues": 2,
       "created_at": "2016-09-06T08:09:06Z",
@@ -10184,7 +10228,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19658
+          "stars": 19659
         }
       ],
       "is_new": false
@@ -10199,7 +10243,7 @@
       "topics": [],
       "language": "Rust",
       "license": "MIT",
-      "stars": 19654,
+      "stars": 19655,
       "forks": 951,
       "open_issues": 11,
       "created_at": "2025-05-29T16:56:50Z",
@@ -10226,7 +10270,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19654
+          "stars": 19655
         }
       ],
       "is_new": false
@@ -10251,7 +10295,7 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 19645,
+      "stars": 19647,
       "forks": 1344,
       "open_issues": 307,
       "created_at": "2020-06-19T13:23:22Z",
@@ -10276,7 +10320,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19645
+          "stars": 19647
         }
       ],
       "is_new": false
@@ -10440,8 +10484,8 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 19607,
-      "forks": 2052,
+      "stars": 19609,
+      "forks": 2053,
       "open_issues": 293,
       "created_at": "2024-07-03T16:15:03Z",
       "pushed_at": "2026-06-01T17:25:09Z",
@@ -10465,7 +10509,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19607
+          "stars": 19609
         }
       ],
       "is_new": false
@@ -11702,6 +11746,48 @@
       ],
       "is_new": false
     },
+    "open-jarvis/OpenJarvis": {
+      "full_name": "open-jarvis/OpenJarvis",
+      "slug": "open-jarvis--OpenJarvis",
+      "owner": "open-jarvis",
+      "name": "OpenJarvis",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266162746?v=4",
+      "description": "Personal AI, On Personal Devices",
+      "topics": [],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 19421,
+      "forks": 4722,
+      "open_issues": 109,
+      "created_at": "2026-02-15T00:24:16Z",
+      "pushed_at": "2026-11-29T06:10:40Z",
+      "html_url": "https://github.com/open-jarvis/OpenJarvis",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "OpenJarvis：本地优先的个人 AI 框架",
+      "summary_cn": "提供一套在个人设备上搭建本地 AI 助手的框架，尽量不依赖云端，必要时才联网。",
+      "audience": "研究或搭建本地 AI 助手的技术用户",
+      "difficulty": "需要懂技术",
+      "category": "ai-chat",
+      "secondary_categories": [
+        "developer"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 19421
+        }
+      ],
+      "is_new": false
+    },
     "mlc-ai/web-llm": {
       "full_name": "mlc-ai/web-llm",
       "slug": "mlc-ai--web-llm",
@@ -11752,31 +11838,52 @@
       ],
       "is_new": false
     },
-    "open-jarvis/OpenJarvis": {
-      "full_name": "open-jarvis/OpenJarvis",
-      "slug": "open-jarvis--OpenJarvis",
-      "owner": "open-jarvis",
-      "name": "OpenJarvis",
-      "avatar_url": "https://avatars.githubusercontent.com/u/266162746?v=4",
-      "description": "Personal AI, On Personal Devices",
-      "topics": [],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 19413,
-      "forks": 4721,
-      "open_issues": 109,
-      "created_at": "2026-02-15T00:24:16Z",
-      "pushed_at": "2026-11-29T06:10:40Z",
-      "html_url": "https://github.com/open-jarvis/OpenJarvis",
+    "anefzaoui/misterdownloadmanager": {
+      "full_name": "anefzaoui/misterdownloadmanager",
+      "slug": "anefzaoui--misterdownloadmanager",
+      "owner": "anefzaoui",
+      "name": "misterdownloadmanager",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1832078?v=4",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "topics": [
+        "bittorrent-client",
+        "debrid",
+        "download-accelerator",
+        "download-manager",
+        "downloadmanager",
+        "egui",
+        "file-downloader",
+        "gallery-dl",
+        "idm",
+        "idm-alternative",
+        "internet-download-manager",
+        "m3u8-downloader",
+        "magnet",
+        "playlist-downloader",
+        "real-debrid",
+        "rust",
+        "torrent-client",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "stars": 19415,
+      "forks": 1672,
+      "open_issues": 111,
+      "created_at": "2026-10-29T01:25:19Z",
+      "pushed_at": "2026-11-29T13:02:12Z",
+      "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
       "is_fork": false,
       "archived": false,
-      "title_cn": "OpenJarvis：本地优先的个人 AI 框架",
-      "summary_cn": "提供一套在个人设备上搭建本地 AI 助手的框架，尽量不依赖云端，必要时才联网。",
-      "audience": "研究或搭建本地 AI 助手的技术用户",
-      "difficulty": "需要懂技术",
-      "category": "ai-chat",
+      "title_cn": "Mister Download Manager：开源下载管理器",
+      "summary_cn": "跨平台的下载工具，支持加速下载、磁力链接和视频下载，并提供浏览器扩展。",
+      "audience": "需要批量或加速下载文件的用户",
+      "difficulty": "直接下载使用",
+      "category": "media",
       "secondary_categories": [
-        "developer"
+        "productivity"
       ],
       "low_confidence": false,
       "model": "deepseek-flash",
@@ -11789,7 +11896,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19413
+          "stars": 19415
         }
       ],
       "is_new": false
@@ -11842,69 +11949,6 @@
       ],
       "is_new": false
     },
-    "anefzaoui/misterdownloadmanager": {
-      "full_name": "anefzaoui/misterdownloadmanager",
-      "slug": "anefzaoui--misterdownloadmanager",
-      "owner": "anefzaoui",
-      "name": "misterdownloadmanager",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1832078?v=4",
-      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-      "topics": [
-        "bittorrent-client",
-        "debrid",
-        "download-accelerator",
-        "download-manager",
-        "downloadmanager",
-        "egui",
-        "file-downloader",
-        "gallery-dl",
-        "idm",
-        "idm-alternative",
-        "internet-download-manager",
-        "m3u8-downloader",
-        "magnet",
-        "playlist-downloader",
-        "real-debrid",
-        "rust",
-        "torrent-client",
-        "video-downloader",
-        "youtube-downloader",
-        "yt-dlp"
-      ],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "stars": 19397,
-      "forks": 1670,
-      "open_issues": 112,
-      "created_at": "2026-10-29T01:25:19Z",
-      "pushed_at": "2026-11-29T12:19:54Z",
-      "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Mister Download Manager：开源下载管理器",
-      "summary_cn": "跨平台的下载工具，支持加速下载、磁力链接和视频下载，并提供浏览器扩展。",
-      "audience": "需要批量或加速下载文件的用户",
-      "difficulty": "直接下载使用",
-      "category": "media",
-      "secondary_categories": [
-        "productivity"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 19397
-        }
-      ],
-      "is_new": false
-    },
     "Orange-OpenSource/hurl": {
       "full_name": "Orange-OpenSource/hurl",
       "slug": "Orange-OpenSource--hurl",
@@ -11925,7 +11969,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "stars": 19394,
-      "forks": 757,
+      "forks": 758,
       "open_issues": 203,
       "created_at": "2020-08-25T14:50:56Z",
       "pushed_at": "2026-11-29T09:58:35Z",
@@ -11969,8 +12013,8 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 19376,
-      "forks": 1847,
+      "stars": 19378,
+      "forks": 1848,
       "open_issues": 98,
       "created_at": "2026-05-08T06:41:01Z",
       "pushed_at": "2026-11-28T09:40:50Z",
@@ -11996,7 +12040,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19376
+          "stars": 19378
         }
       ],
       "is_new": false
@@ -12311,7 +12355,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 19297,
+      "stars": 19299,
       "forks": 1912,
       "open_issues": 473,
       "created_at": "2026-04-17T01:56:15Z",
@@ -12338,7 +12382,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 19297
+          "stars": 19299
         }
       ],
       "is_new": false
@@ -12361,9 +12405,9 @@
       ],
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 14279,
-      "forks": 695,
-      "open_issues": 66,
+      "stars": 14284,
+      "forks": 696,
+      "open_issues": 69,
       "created_at": "2026-11-02T16:11:30Z",
       "pushed_at": "2026-11-29T01:59:39Z",
       "html_url": "https://github.com/libracoder/kiri",
@@ -12388,7 +12432,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 14279
+          "stars": 14284
         }
       ],
       "is_new": true
@@ -12403,9 +12447,9 @@
       "topics": [],
       "language": "Rust",
       "license": "GPL-3.0",
-      "stars": 14263,
-      "forks": 2567,
-      "open_issues": 2420,
+      "stars": 14272,
+      "forks": 2570,
+      "open_issues": 2421,
       "created_at": "2026-11-23T21:47:25Z",
       "pushed_at": "2026-11-25T23:27:48Z",
       "html_url": "https://github.com/Marvisak/VIctory",
@@ -12428,7 +12472,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 14263
+          "stars": 14272
         }
       ],
       "is_new": true
@@ -12450,8 +12494,8 @@
       ],
       "language": "Rust",
       "license": "NOASSERTION",
-      "stars": 12380,
-      "forks": 9329,
+      "stars": 12383,
+      "forks": 9330,
       "open_issues": 9,
       "created_at": "2026-11-03T14:04:27Z",
       "pushed_at": "2026-11-28T03:29:30Z",
@@ -12475,7 +12519,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 12380
+          "stars": 12383
         }
       ],
       "is_new": true
@@ -12490,8 +12534,8 @@
       "topics": [],
       "language": "",
       "license": "MIT",
-      "stars": 12238,
-      "forks": 841,
+      "stars": 12240,
+      "forks": 842,
       "open_issues": 1,
       "created_at": "2026-11-03T16:50:21Z",
       "pushed_at": "2026-11-17T16:38:00Z",
@@ -12517,7 +12561,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 12238
+          "stars": 12240
         }
       ],
       "is_new": true
@@ -12553,11 +12597,11 @@
       ],
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 11346,
-      "forks": 938,
-      "open_issues": 31,
+      "stars": 11359,
+      "forks": 940,
+      "open_issues": 33,
       "created_at": "2026-11-16T12:10:36Z",
-      "pushed_at": "2026-11-29T12:28:07Z",
+      "pushed_at": "2026-11-29T12:52:46Z",
       "html_url": "https://github.com/erkamyaman/rust-anything",
       "is_fork": false,
       "archived": false,
@@ -12580,7 +12624,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 11346
+          "stars": 11359
         }
       ],
       "is_new": true
@@ -12595,7 +12639,7 @@
       "topics": [],
       "language": "C++",
       "license": "GPL-3.0",
-      "stars": 10420,
+      "stars": 10421,
       "forks": 1635,
       "open_issues": 753,
       "created_at": "2026-10-31T14:17:26Z",
@@ -12620,10 +12664,71 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 10420
+          "stars": 10421
         }
       ],
       "is_new": true
+    },
+    "farag2/Sophia-Script-for-Windows": {
+      "full_name": "farag2/Sophia-Script-for-Windows",
+      "slug": "farag2--Sophia-Script-for-Windows",
+      "owner": "farag2",
+      "name": "Sophia-Script-for-Windows",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10544660?v=4",
+      "description": ":zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10",
+      "topics": [
+        "25h2",
+        "26h2",
+        "debloat",
+        "debloater",
+        "debloating",
+        "gui",
+        "ltsc",
+        "powershell",
+        "script",
+        "sophia",
+        "sophia-script",
+        "tweak",
+        "tweaker",
+        "tweaks",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-debloat"
+      ],
+      "language": "PowerShell",
+      "license": "MIT",
+      "stars": 9998,
+      "forks": 647,
+      "open_issues": 0,
+      "created_at": "2018-10-17T11:09:58Z",
+      "pushed_at": "2026-11-28T11:08:27Z",
+      "html_url": "https://github.com/farag2/Sophia-Script-for-Windows",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Sophia Script：Windows 系统调优脚本",
+      "summary_cn": "用 PowerShell 脚本批量调整 Windows 10/11 设置、精简预装组件，带图形界面可选。",
+      "audience": "想优化 Windows 的普通用户",
+      "difficulty": "需要简单配置",
+      "category": "desktop",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9998
+        }
+      ],
+      "is_new": false
     },
     "awesome-jellyfin/awesome-jellyfin": {
       "full_name": "awesome-jellyfin/awesome-jellyfin",
@@ -12751,67 +12856,6 @@
       "category": "developer",
       "secondary_categories": [
         "notes"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9997
-        }
-      ],
-      "is_new": false
-    },
-    "farag2/Sophia-Script-for-Windows": {
-      "full_name": "farag2/Sophia-Script-for-Windows",
-      "slug": "farag2--Sophia-Script-for-Windows",
-      "owner": "farag2",
-      "name": "Sophia-Script-for-Windows",
-      "avatar_url": "https://avatars.githubusercontent.com/u/10544660?v=4",
-      "description": ":zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10",
-      "topics": [
-        "25h2",
-        "26h2",
-        "debloat",
-        "debloater",
-        "debloating",
-        "gui",
-        "ltsc",
-        "powershell",
-        "script",
-        "sophia",
-        "sophia-script",
-        "tweak",
-        "tweaker",
-        "tweaks",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-debloat"
-      ],
-      "language": "PowerShell",
-      "license": "MIT",
-      "stars": 9997,
-      "forks": 647,
-      "open_issues": 0,
-      "created_at": "2018-10-17T11:09:58Z",
-      "pushed_at": "2026-11-28T11:08:27Z",
-      "html_url": "https://github.com/farag2/Sophia-Script-for-Windows",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Sophia Script：Windows 系统调优脚本",
-      "summary_cn": "用 PowerShell 脚本批量调整 Windows 10/11 设置、精简预装组件，带图形界面可选。",
-      "audience": "想优化 Windows 的普通用户",
-      "difficulty": "需要简单配置",
-      "category": "desktop",
-      "secondary_categories": [
-        "productivity"
       ],
       "low_confidence": false,
       "model": "deepseek-flash",
@@ -13031,6 +13075,50 @@
       ],
       "is_new": false
     },
+    "agefanscom/website": {
+      "full_name": "agefanscom/website",
+      "slug": "agefanscom--website",
+      "owner": "agefanscom",
+      "name": "website",
+      "avatar_url": "https://avatars.githubusercontent.com/u/138128699?v=4",
+      "description": "AGE animation official website URL release page（AGE动漫官网网址发布页）",
+      "topics": [
+        "age",
+        "agedm",
+        "agefans"
+      ],
+      "language": "",
+      "license": "",
+      "stars": 9988,
+      "forks": 229,
+      "open_issues": 26,
+      "created_at": "2023-06-29T13:16:14Z",
+      "pushed_at": "2026-08-24T16:18:25Z",
+      "html_url": "https://github.com/agefanscom/website",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "AGE动漫：动漫站网址发布页",
+      "summary_cn": "这是 AGE 动漫网站的官方网址发布页，提供最新可用域名、APP 下载地址和打不开时的 DNS 更换建议。",
+      "audience": "喜欢看动漫、需要找网站入口的普通用户",
+      "difficulty": "直接下载使用",
+      "category": "media",
+      "secondary_categories": [],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9988
+        }
+      ],
+      "is_new": false
+    },
     "SeaQL/sea-orm": {
       "full_name": "SeaQL/sea-orm",
       "slug": "SeaQL--sea-orm",
@@ -13110,50 +13198,6 @@
       "secondary_categories": [
         "developer"
       ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9987
-        }
-      ],
-      "is_new": false
-    },
-    "agefanscom/website": {
-      "full_name": "agefanscom/website",
-      "slug": "agefanscom--website",
-      "owner": "agefanscom",
-      "name": "website",
-      "avatar_url": "https://avatars.githubusercontent.com/u/138128699?v=4",
-      "description": "AGE animation official website URL release page（AGE动漫官网网址发布页）",
-      "topics": [
-        "age",
-        "agedm",
-        "agefans"
-      ],
-      "language": "",
-      "license": "",
-      "stars": 9987,
-      "forks": 229,
-      "open_issues": 26,
-      "created_at": "2023-06-29T13:16:14Z",
-      "pushed_at": "2026-08-24T16:18:25Z",
-      "html_url": "https://github.com/agefanscom/website",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "AGE动漫：动漫站网址发布页",
-      "summary_cn": "这是 AGE 动漫网站的官方网址发布页，提供最新可用域名、APP 下载地址和打不开时的 DNS 更换建议。",
-      "audience": "喜欢看动漫、需要找网站入口的普通用户",
-      "difficulty": "直接下载使用",
-      "category": "media",
-      "secondary_categories": [],
       "low_confidence": false,
       "model": "deepseek-flash",
       "provider": "deepseek",
@@ -13326,6 +13370,68 @@
       ],
       "is_new": false
     },
+    "Tianyu199509/DeskBox": {
+      "full_name": "Tianyu199509/DeskBox",
+      "slug": "Tianyu199509--DeskBox",
+      "owner": "Tianyu199509",
+      "name": "DeskBox",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122434621?v=4",
+      "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
+      "topics": [
+        "desktop-cleanup",
+        "desktop-organizer",
+        "desktop-widget",
+        "desktop-widgets",
+        "dotnet10",
+        "file-management",
+        "file-organization",
+        "file-organizer",
+        "open-source",
+        "productivity",
+        "tray-app",
+        "windows",
+        "windows-11",
+        "windows-app-sdk",
+        "windows-desktop",
+        "windows-tool",
+        "winui",
+        "winui-3",
+        "winui3"
+      ],
+      "language": "C#",
+      "license": "GPL-3.0",
+      "stars": 9981,
+      "forks": 533,
+      "open_issues": 116,
+      "created_at": "2026-06-11T10:55:22Z",
+      "pushed_at": "2026-11-25T08:18:17Z",
+      "html_url": "https://github.com/Tianyu199509/DeskBox",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "DeskBox：Windows 桌面整理与小组件工具",
+      "summary_cn": "在 Windows 桌面上用小组件整理文件、待办、剪贴板、天气和音乐，文件仍留在原文件夹里，可替代 Fences 类工具。",
+      "audience": "Windows 10/11 用户",
+      "difficulty": "直接下载使用",
+      "category": "desktop",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9981
+        }
+      ],
+      "is_new": false
+    },
     "ThreeDotsLabs/watermill": {
       "full_name": "ThreeDotsLabs/watermill",
       "slug": "ThreeDotsLabs--watermill",
@@ -13350,7 +13456,7 @@
       ],
       "language": "Go",
       "license": "MIT",
-      "stars": 9981,
+      "stars": 9980,
       "forks": 516,
       "open_issues": 90,
       "created_at": "2018-11-08T21:01:09Z",
@@ -13375,7 +13481,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 9981
+          "stars": 9980
         }
       ],
       "is_new": false
@@ -13708,68 +13814,6 @@
       ],
       "is_new": false
     },
-    "Tianyu199509/DeskBox": {
-      "full_name": "Tianyu199509/DeskBox",
-      "slug": "Tianyu199509--DeskBox",
-      "owner": "Tianyu199509",
-      "name": "DeskBox",
-      "avatar_url": "https://avatars.githubusercontent.com/u/122434621?v=4",
-      "description": "A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.",
-      "topics": [
-        "desktop-cleanup",
-        "desktop-organizer",
-        "desktop-widget",
-        "desktop-widgets",
-        "dotnet10",
-        "file-management",
-        "file-organization",
-        "file-organizer",
-        "open-source",
-        "productivity",
-        "tray-app",
-        "windows",
-        "windows-11",
-        "windows-app-sdk",
-        "windows-desktop",
-        "windows-tool",
-        "winui",
-        "winui-3",
-        "winui3"
-      ],
-      "language": "C#",
-      "license": "GPL-3.0",
-      "stars": 9973,
-      "forks": 532,
-      "open_issues": 116,
-      "created_at": "2026-06-11T10:55:22Z",
-      "pushed_at": "2026-11-25T08:18:17Z",
-      "html_url": "https://github.com/Tianyu199509/DeskBox",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "DeskBox：Windows 桌面整理与小组件工具",
-      "summary_cn": "在 Windows 桌面上用小组件整理文件、待办、剪贴板、天气和音乐，文件仍留在原文件夹里，可替代 Fences 类工具。",
-      "audience": "Windows 10/11 用户",
-      "difficulty": "直接下载使用",
-      "category": "desktop",
-      "secondary_categories": [
-        "productivity"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9973
-        }
-      ],
-      "is_new": false
-    },
     "seemoo-lab/opendrop": {
       "full_name": "seemoo-lab/opendrop",
       "slug": "seemoo-lab--opendrop",
@@ -13999,7 +14043,7 @@
       "license": "MIT",
       "stars": 9960,
       "forks": 730,
-      "open_issues": 119,
+      "open_issues": 120,
       "created_at": "2026-04-26T10:04:20Z",
       "pushed_at": "2026-11-29T11:24:52Z",
       "html_url": "https://github.com/open-slide/open-slide",
@@ -14365,6 +14409,59 @@
       ],
       "is_new": false
     },
+    "rehan-remade/universal-modder": {
+      "full_name": "rehan-remade/universal-modder",
+      "slug": "rehan-remade--universal-modder",
+      "owner": "rehan-remade",
+      "name": "universal-modder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/173837546?v=4",
+      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+      "topics": [
+        "age-of-empires",
+        "claude-code",
+        "claude-code-plugin",
+        "fal",
+        "game-assets",
+        "game-modding",
+        "mcp",
+        "modding",
+        "reverse-engineering",
+        "tmodloader"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 9947,
+      "forks": 1125,
+      "open_issues": 35,
+      "created_at": "2026-09-30T05:00:35Z",
+      "pushed_at": "2026-11-29T12:24:01Z",
+      "html_url": "https://github.com/rehan-remade/universal-modder",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Universal Modder：让 AI 帮你给 PC 游戏做 MOD",
+      "summary_cn": "给 AI 编程助手装上技能和工具，帮你看懂游戏代码、制作 MOD、生成美术音效并在游戏里测试。",
+      "audience": "想改游戏 MOD 的玩家、AI 编程用户",
+      "difficulty": "需要懂技术",
+      "category": "games",
+      "secondary_categories": [
+        "ai-coding"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9947
+        }
+      ],
+      "is_new": false
+    },
     "cloudflare/moltworker": {
       "full_name": "cloudflare/moltworker",
       "slug": "cloudflare--moltworker",
@@ -14406,59 +14503,6 @@
         {
           "date": "2026-11-29",
           "stars": 9947
-        }
-      ],
-      "is_new": false
-    },
-    "rehan-remade/universal-modder": {
-      "full_name": "rehan-remade/universal-modder",
-      "slug": "rehan-remade--universal-modder",
-      "owner": "rehan-remade",
-      "name": "universal-modder",
-      "avatar_url": "https://avatars.githubusercontent.com/u/173837546?v=4",
-      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-      "topics": [
-        "age-of-empires",
-        "claude-code",
-        "claude-code-plugin",
-        "fal",
-        "game-assets",
-        "game-modding",
-        "mcp",
-        "modding",
-        "reverse-engineering",
-        "tmodloader"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "stars": 9946,
-      "forks": 1125,
-      "open_issues": 35,
-      "created_at": "2026-09-30T05:00:35Z",
-      "pushed_at": "2026-11-29T12:24:01Z",
-      "html_url": "https://github.com/rehan-remade/universal-modder",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Universal Modder：让 AI 帮你给 PC 游戏做 MOD",
-      "summary_cn": "给 AI 编程助手装上技能和工具，帮你看懂游戏代码、制作 MOD、生成美术音效并在游戏里测试。",
-      "audience": "想改游戏 MOD 的玩家、AI 编程用户",
-      "difficulty": "需要懂技术",
-      "category": "games",
-      "secondary_categories": [
-        "ai-coding"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9946
         }
       ],
       "is_new": false
@@ -14736,7 +14780,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "stars": 9938,
-      "forks": 1389,
+      "forks": 1388,
       "open_issues": 33,
       "created_at": "2021-11-20T18:44:53Z",
       "pushed_at": "2026-11-23T06:53:53Z",
@@ -14911,6 +14955,57 @@
         {
           "date": "2026-11-29",
           "stars": 9935
+        }
+      ],
+      "is_new": false
+    },
+    "HeyPuter/everything": {
+      "full_name": "HeyPuter/everything",
+      "slug": "HeyPuter--everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103972607?v=4",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "topics": [
+        "adobe",
+        "cad",
+        "microsoft",
+        "office",
+        "photoshop",
+        "saas",
+        "spreadsheet"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 9931,
+      "forks": 1105,
+      "open_issues": 67,
+      "created_at": "2026-10-13T16:18:22Z",
+      "pushed_at": "2026-11-28T01:06:58Z",
+      "html_url": "https://github.com/HeyPuter/everything",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Everything：开源重写常用商业软件",
+      "summary_cn": "一个合集仓库，用开源方式重做表格、文档、演示等办公软件，以及协作、创意、工程等类别的替代品。",
+      "audience": "想找免费开源替代 Office、Photoshop 等软件的人",
+      "difficulty": "需要懂技术",
+      "category": "collections",
+      "secondary_categories": [
+        "office-tools",
+        "developer"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9931
         }
       ],
       "is_new": false
@@ -15216,7 +15311,7 @@
       ],
       "language": "Java",
       "license": "MIT",
-      "stars": 9925,
+      "stars": 9924,
       "forks": 1253,
       "open_issues": 36,
       "created_at": "2023-09-15T06:42:44Z",
@@ -15243,7 +15338,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 9925
+          "stars": 9924
         }
       ],
       "is_new": false
@@ -15293,57 +15388,6 @@
         {
           "date": "2026-11-29",
           "stars": 9924
-        }
-      ],
-      "is_new": false
-    },
-    "HeyPuter/everything": {
-      "full_name": "HeyPuter/everything",
-      "slug": "HeyPuter--everything",
-      "owner": "HeyPuter",
-      "name": "everything",
-      "avatar_url": "https://avatars.githubusercontent.com/u/103972607?v=4",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "topics": [
-        "adobe",
-        "cad",
-        "microsoft",
-        "office",
-        "photoshop",
-        "saas",
-        "spreadsheet"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 9922,
-      "forks": 1103,
-      "open_issues": 67,
-      "created_at": "2026-10-13T16:18:22Z",
-      "pushed_at": "2026-11-28T01:06:58Z",
-      "html_url": "https://github.com/HeyPuter/everything",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Everything：开源重写常用商业软件",
-      "summary_cn": "一个合集仓库，用开源方式重做表格、文档、演示等办公软件，以及协作、创意、工程等类别的替代品。",
-      "audience": "想找免费开源替代 Office、Photoshop 等软件的人",
-      "difficulty": "需要懂技术",
-      "category": "collections",
-      "secondary_categories": [
-        "office-tools",
-        "developer"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9922
         }
       ],
       "is_new": false
@@ -15855,6 +15899,60 @@
       ],
       "is_new": false
     },
+    "superdesigndev/treg": {
+      "full_name": "superdesigndev/treg",
+      "slug": "superdesigndev--treg",
+      "owner": "superdesigndev",
+      "name": "treg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217153862?v=4",
+      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "topics": [
+        "agents",
+        "api-keys",
+        "cli",
+        "credentials",
+        "developer-tools",
+        "dsh-plugin",
+        "mcp",
+        "proxy",
+        "python",
+        "registry",
+        "secrets"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 9899,
+      "forks": 1037,
+      "open_issues": 435,
+      "created_at": "2026-07-15T13:38:07Z",
+      "pushed_at": "2026-11-29T12:04:10Z",
+      "html_url": "https://github.com/superdesigndev/treg",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "treg：给 AI Agent 用的工具调用目录",
+      "summary_cn": "让 AI 助手通过一个地址调用大量第三方工具接口，按次计费，也能托管团队自己的密钥和工具。",
+      "audience": "开发 AI Agent 的团队",
+      "difficulty": "需要懂技术",
+      "category": "ai-coding",
+      "secondary_categories": [
+        "developer"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9899
+        }
+      ],
+      "is_new": false
+    },
     "macfuse/macfuse": {
       "full_name": "macfuse/macfuse",
       "slug": "macfuse--macfuse",
@@ -15942,60 +16040,6 @@
         {
           "date": "2026-11-29",
           "stars": 9897
-        }
-      ],
-      "is_new": false
-    },
-    "superdesigndev/treg": {
-      "full_name": "superdesigndev/treg",
-      "slug": "superdesigndev--treg",
-      "owner": "superdesigndev",
-      "name": "treg",
-      "avatar_url": "https://avatars.githubusercontent.com/u/217153862?v=4",
-      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-      "topics": [
-        "agents",
-        "api-keys",
-        "cli",
-        "credentials",
-        "developer-tools",
-        "dsh-plugin",
-        "mcp",
-        "proxy",
-        "python",
-        "registry",
-        "secrets"
-      ],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "stars": 9896,
-      "forks": 1037,
-      "open_issues": 435,
-      "created_at": "2026-07-15T13:38:07Z",
-      "pushed_at": "2026-11-29T12:04:10Z",
-      "html_url": "https://github.com/superdesigndev/treg",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "treg：给 AI Agent 用的工具调用目录",
-      "summary_cn": "让 AI 助手通过一个地址调用大量第三方工具接口，按次计费，也能托管团队自己的密钥和工具。",
-      "audience": "开发 AI Agent 的团队",
-      "difficulty": "需要懂技术",
-      "category": "ai-coding",
-      "secondary_categories": [
-        "developer"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9896
         }
       ],
       "is_new": false
@@ -16405,7 +16449,7 @@
       "license": "Apache-2.0",
       "stars": 9876,
       "forks": 1412,
-      "open_issues": 1486,
+      "open_issues": 1485,
       "created_at": "2022-10-27T03:53:00Z",
       "pushed_at": "2026-11-28T01:26:49Z",
       "html_url": "https://github.com/higress-group/higress",
@@ -16751,7 +16795,7 @@
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 9871,
+      "stars": 9870,
       "forks": 1835,
       "open_issues": 35,
       "created_at": "2019-11-23T18:40:48Z",
@@ -16778,7 +16822,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 9871
+          "stars": 9870
         }
       ],
       "is_new": false
@@ -16818,7 +16862,7 @@
       "forks": 482,
       "open_issues": 259,
       "created_at": "2025-11-13T15:10:23Z",
-      "pushed_at": "2026-11-29T12:03:49Z",
+      "pushed_at": "2026-11-29T12:52:55Z",
       "html_url": "https://github.com/igareck/vpn-configs-for-russia",
       "is_fork": false,
       "archived": false,
@@ -17409,6 +17453,52 @@
       ],
       "is_new": false
     },
+    "shaxiu/XianyuAutoAgent": {
+      "full_name": "shaxiu/XianyuAutoAgent",
+      "slug": "shaxiu--XianyuAutoAgent",
+      "owner": "shaxiu",
+      "name": "XianyuAutoAgent",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57855264?v=4",
+      "description": "智能闲鱼客服机器人系统：专为闲鱼平台打造的AI值守解决方案，实现闲鱼平台7×24小时自动化值守，支持多专家协同决策、智能议价和上下文感知对话。",
+      "topics": [
+        "agent",
+        "chatbot",
+        "llm"
+      ],
+      "language": "Python",
+      "license": "GPL-3.0",
+      "stars": 9852,
+      "forks": 1722,
+      "open_issues": 58,
+      "created_at": "2025-03-14T18:22:25Z",
+      "pushed_at": "2026-06-10T00:01:09Z",
+      "html_url": "https://github.com/shaxiu/XianyuAutoAgent",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "XianyuAutoAgent：闲鱼自动客服机器人",
+      "summary_cn": "接入大模型的闲鱼客服机器人，能自动回复买家、按阶梯策略议价，并切换技术或客服专家，实现 7×24 小时值守。",
+      "audience": "在闲鱼卖东西、想自动回复的卖家",
+      "difficulty": "需要简单配置",
+      "category": "ai-chat",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 9852
+        }
+      ],
+      "is_new": false
+    },
     "openebs/openebs": {
       "full_name": "openebs/openebs",
       "slug": "openebs--openebs",
@@ -17472,46 +17562,6 @@
       ],
       "is_new": false
     },
-    "lukeed/clsx": {
-      "full_name": "lukeed/clsx",
-      "slug": "lukeed--clsx",
-      "owner": "lukeed",
-      "name": "clsx",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5855893?v=4",
-      "description": "A tiny (239B) utility for constructing `className` strings conditionally.",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 9851,
-      "forks": 192,
-      "open_issues": 16,
-      "created_at": "2018-12-24T22:33:11Z",
-      "pushed_at": "2024-06-10T15:48:22Z",
-      "html_url": "https://github.com/lukeed/clsx",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "clsx：极小的条件拼接 className 工具",
-      "summary_cn": "一个只有 239 字节的 JavaScript 小工具，帮前端开发者按条件拼接网页元素的样式类名。",
-      "audience": "前端开发者",
-      "difficulty": "需要懂技术",
-      "category": "developer",
-      "secondary_categories": [],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 9851
-        }
-      ],
-      "is_new": false
-    },
     "patch-gg/pixelfx": {
       "full_name": "patch-gg/pixelfx",
       "slug": "patch-gg--pixelfx",
@@ -17532,7 +17582,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "stars": 9843,
-      "forks": 1261,
+      "forks": 1263,
       "open_issues": 19,
       "created_at": "2026-10-30T06:43:25Z",
       "pushed_at": "2026-11-13T08:43:39Z",
@@ -17574,9 +17624,9 @@
       "topics": [],
       "language": "Go",
       "license": "MIT",
-      "stars": 9359,
+      "stars": 9365,
       "forks": 1072,
-      "open_issues": 187,
+      "open_issues": 189,
       "created_at": "2026-10-31T15:07:08Z",
       "pushed_at": "2026-11-29T11:24:53Z",
       "html_url": "https://github.com/Lee-xeo/Claude-Cage",
@@ -17602,7 +17652,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 9359
+          "stars": 9365
         }
       ],
       "is_new": true
@@ -17662,11 +17712,11 @@
       ],
       "language": "Rust",
       "license": "GPL-3.0",
-      "stars": 8830,
+      "stars": 8832,
       "forks": 1239,
-      "open_issues": 2053,
+      "open_issues": 2056,
       "created_at": "2026-11-20T20:03:21Z",
-      "pushed_at": "2026-11-29T12:27:08Z",
+      "pushed_at": "2026-11-29T12:33:15Z",
       "html_url": "https://github.com/xcl-dev/xcl",
       "is_fork": false,
       "archived": false,
@@ -17687,7 +17737,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 8830
+          "stars": 8832
         }
       ],
       "is_new": true
@@ -17720,11 +17770,11 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 8616,
-      "forks": 948,
+      "stars": 8636,
+      "forks": 949,
       "open_issues": 10,
       "created_at": "2026-11-07T16:45:16Z",
-      "pushed_at": "2026-11-29T12:18:44Z",
+      "pushed_at": "2026-11-29T12:56:06Z",
       "html_url": "https://github.com/ersinkoc/phonebox",
       "is_fork": false,
       "archived": false,
@@ -17747,7 +17797,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 8616
+          "stars": 8636
         }
       ],
       "is_new": true
@@ -17769,9 +17819,9 @@
       ],
       "language": "Rust",
       "license": "GPL-3.0",
-      "stars": 8024,
-      "forks": 2565,
-      "open_issues": 1022,
+      "stars": 8107,
+      "forks": 2582,
+      "open_issues": 1085,
       "created_at": "2026-11-25T23:35:29Z",
       "pushed_at": "2026-11-29T08:27:15Z",
       "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
@@ -17794,7 +17844,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 8024
+          "stars": 8107
         }
       ],
       "is_new": true
@@ -17809,9 +17859,9 @@
       "topics": [],
       "language": "JavaScript",
       "license": "",
-      "stars": 7452,
-      "forks": 228,
-      "open_issues": 302,
+      "stars": 7460,
+      "forks": 229,
+      "open_issues": 303,
       "created_at": "2026-11-21T23:16:41Z",
       "pushed_at": "2026-11-29T10:06:02Z",
       "html_url": "https://github.com/4lwayz/portwatch-vi",
@@ -17836,7 +17886,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 7452
+          "stars": 7460
         }
       ],
       "is_new": true
@@ -17863,8 +17913,8 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 6816,
-      "forks": 1266,
+      "stars": 6817,
+      "forks": 1268,
       "open_issues": 3,
       "created_at": "2026-11-03T08:02:11Z",
       "pushed_at": "2026-11-29T07:21:52Z",
@@ -17890,7 +17940,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 6816
+          "stars": 6817
         }
       ],
       "is_new": true
@@ -17905,7 +17955,7 @@
       "topics": [],
       "language": "Python",
       "license": "MIT",
-      "stars": 6148,
+      "stars": 6151,
       "forks": 1348,
       "open_issues": 27,
       "created_at": "2026-11-15T11:16:46Z",
@@ -17932,7 +17982,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 6148
+          "stars": 6151
         }
       ],
       "is_new": true
@@ -17968,8 +18018,8 @@
       ],
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 5716,
-      "forks": 447,
+      "stars": 5721,
+      "forks": 448,
       "open_issues": 2,
       "created_at": "2026-11-10T17:54:07Z",
       "pushed_at": "2026-11-26T23:12:00Z",
@@ -17996,7 +18046,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 5716
+          "stars": 5721
         }
       ],
       "is_new": true
@@ -18051,8 +18101,8 @@
       "topics": [],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 5502,
-      "forks": 1113,
+      "stars": 5508,
+      "forks": 1112,
       "open_issues": 25,
       "created_at": "2026-11-01T05:50:38Z",
       "pushed_at": "2026-11-01T05:57:14Z",
@@ -18078,7 +18128,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 5502
+          "stars": 5508
         }
       ],
       "is_new": true
@@ -18100,11 +18150,11 @@
       ],
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 5354,
+      "stars": 5358,
       "forks": 495,
-      "open_issues": 190,
+      "open_issues": 189,
       "created_at": "2026-11-10T03:50:38Z",
-      "pushed_at": "2026-11-29T12:04:08Z",
+      "pushed_at": "2026-11-29T13:03:20Z",
       "html_url": "https://github.com/simplexai-labs/linger",
       "is_fork": false,
       "archived": false,
@@ -18127,7 +18177,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 5354
+          "stars": 5358
         }
       ],
       "is_new": true
@@ -18156,11 +18206,11 @@
       ],
       "language": "Rust",
       "license": "MIT",
-      "stars": 5308,
+      "stars": 5310,
       "forks": 171,
-      "open_issues": 48,
+      "open_issues": 49,
       "created_at": "2026-11-02T01:29:01Z",
-      "pushed_at": "2026-11-29T12:26:49Z",
+      "pushed_at": "2026-11-29T13:00:13Z",
       "html_url": "https://github.com/expo/exact",
       "is_fork": false,
       "archived": false,
@@ -18183,7 +18233,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 5308
+          "stars": 5310
         }
       ],
       "is_new": true
@@ -18214,6 +18264,67 @@
       "secondary_categories": [
         "ai-coding"
       ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 4999
+        }
+      ],
+      "is_new": false
+    },
+    "michael-denyer/pstack-claude": {
+      "full_name": "michael-denyer/pstack-claude",
+      "slug": "michael-denyer--pstack-claude",
+      "owner": "michael-denyer",
+      "name": "pstack-claude",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97485362?v=4",
+      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "topics": [
+        "agent-plugin",
+        "agent-skills",
+        "agentic-ai",
+        "anthropic",
+        "antigravity-skills",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-code-skills",
+        "claude-plugin",
+        "claude-skills",
+        "code-review",
+        "codex",
+        "codex-cli",
+        "codex-plugin",
+        "codex-skills",
+        "gemini-cli",
+        "muse-plugin",
+        "opencode",
+        "pstack"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 4999,
+      "forks": 470,
+      "open_issues": 18,
+      "created_at": "2026-05-26T13:26:00Z",
+      "pushed_at": "2026-11-28T16:44:35Z",
+      "html_url": "https://github.com/michael-denyer/pstack-claude",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "pstack-claude：给多种 AI 编程工具加严谨工作流",
+      "summary_cn": "把 Cursor 的 pstack 技能栈移植到 Claude Code、Codex、Copilot 等工具，让 AI 按固定流程写代码并自检。",
+      "audience": "用 AI 编程助手写代码的开发者",
+      "difficulty": "需要简单配置",
+      "category": "ai-coding",
+      "secondary_categories": [],
       "low_confidence": false,
       "model": "deepseek-flash",
       "provider": "deepseek",
@@ -18481,67 +18592,6 @@
         {
           "date": "2026-11-29",
           "stars": 4998
-        }
-      ],
-      "is_new": false
-    },
-    "michael-denyer/pstack-claude": {
-      "full_name": "michael-denyer/pstack-claude",
-      "slug": "michael-denyer--pstack-claude",
-      "owner": "michael-denyer",
-      "name": "pstack-claude",
-      "avatar_url": "https://avatars.githubusercontent.com/u/97485362?v=4",
-      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
-      "topics": [
-        "agent-plugin",
-        "agent-skills",
-        "agentic-ai",
-        "anthropic",
-        "antigravity-skills",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "claude-code-skills",
-        "claude-plugin",
-        "claude-skills",
-        "code-review",
-        "codex",
-        "codex-cli",
-        "codex-plugin",
-        "codex-skills",
-        "gemini-cli",
-        "muse-plugin",
-        "opencode",
-        "pstack"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 4997,
-      "forks": 470,
-      "open_issues": 18,
-      "created_at": "2026-05-26T13:26:00Z",
-      "pushed_at": "2026-11-28T16:44:35Z",
-      "html_url": "https://github.com/michael-denyer/pstack-claude",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "pstack-claude：给多种 AI 编程工具加严谨工作流",
-      "summary_cn": "把 Cursor 的 pstack 技能栈移植到 Claude Code、Codex、Copilot 等工具，让 AI 按固定流程写代码并自检。",
-      "audience": "用 AI 编程助手写代码的开发者",
-      "difficulty": "需要简单配置",
-      "category": "ai-coding",
-      "secondary_categories": [],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 4997
         }
       ],
       "is_new": false
@@ -19408,7 +19458,7 @@
       ],
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
-      "stars": 4987,
+      "stars": 4988,
       "forks": 368,
       "open_issues": 7,
       "created_at": "2026-04-10T01:25:58Z",
@@ -19435,7 +19485,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4987
+          "stars": 4988
         }
       ],
       "is_new": false
@@ -19590,6 +19640,48 @@
       "difficulty": "需要懂技术",
       "category": "developer",
       "secondary_categories": [],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 4987
+        }
+      ],
+      "is_new": false
+    },
+    "TheoLeeCJ/SemIf-OpenJev": {
+      "full_name": "TheoLeeCJ/SemIf-OpenJev",
+      "slug": "TheoLeeCJ--SemIf-OpenJev",
+      "owner": "TheoLeeCJ",
+      "name": "SemIf-OpenJev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22087932?v=4",
+      "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.",
+      "topics": [],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 4987,
+      "forks": 356,
+      "open_issues": 46,
+      "created_at": "2026-09-16T03:51:21Z",
+      "pushed_at": "2026-09-23T18:48:22Z",
+      "html_url": "https://github.com/TheoLeeCJ/SemIf-OpenJev",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "SemIf：在家用开源模型做语义判断",
+      "summary_cn": "让本地开源模型直接给出“是/否”类判断，省去生成整段文字再解析，适合做智能体里的小决策。",
+      "audience": "研究 AI 智能体的开发者",
+      "difficulty": "需要懂技术",
+      "category": "ai-coding",
+      "secondary_categories": [
+        "developer"
+      ],
       "low_confidence": false,
       "model": "deepseek-flash",
       "provider": "deepseek",
@@ -19847,48 +19939,6 @@
       "difficulty": "需要懂技术",
       "category": "developer",
       "secondary_categories": [],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 4986
-        }
-      ],
-      "is_new": false
-    },
-    "TheoLeeCJ/SemIf-OpenJev": {
-      "full_name": "TheoLeeCJ/SemIf-OpenJev",
-      "slug": "TheoLeeCJ--SemIf-OpenJev",
-      "owner": "TheoLeeCJ",
-      "name": "SemIf-OpenJev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22087932?v=4",
-      "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.",
-      "topics": [],
-      "language": "Python",
-      "license": "MIT",
-      "stars": 4986,
-      "forks": 356,
-      "open_issues": 46,
-      "created_at": "2026-09-16T03:51:21Z",
-      "pushed_at": "2026-09-23T18:48:22Z",
-      "html_url": "https://github.com/TheoLeeCJ/SemIf-OpenJev",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "SemIf：在家用开源模型做语义判断",
-      "summary_cn": "让本地开源模型直接给出“是/否”类判断，省去生成整段文字再解析，适合做智能体里的小决策。",
-      "audience": "研究 AI 智能体的开发者",
-      "difficulty": "需要懂技术",
-      "category": "ai-coding",
-      "secondary_categories": [
-        "developer"
-      ],
       "low_confidence": false,
       "model": "deepseek-flash",
       "provider": "deepseek",
@@ -20793,9 +20843,9 @@
       "license": "MIT",
       "stars": 4979,
       "forks": 1103,
-      "open_issues": 163,
+      "open_issues": 162,
       "created_at": "2014-02-21T01:56:45Z",
-      "pushed_at": "2026-11-29T09:51:09Z",
+      "pushed_at": "2026-11-29T12:37:23Z",
       "html_url": "https://github.com/go-mysql-org/go-mysql",
       "is_fork": false,
       "archived": false,
@@ -21016,6 +21066,46 @@
       ],
       "is_new": false
     },
+    "protobuf-net/protobuf-net": {
+      "full_name": "protobuf-net/protobuf-net",
+      "slug": "protobuf-net--protobuf-net",
+      "owner": "protobuf-net",
+      "name": "protobuf-net",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51989525?v=4",
+      "description": "Protocol Buffers library for idiomatic .NET",
+      "topics": [],
+      "language": "C#",
+      "license": "NOASSERTION",
+      "stars": 4977,
+      "forks": 1090,
+      "open_issues": 546,
+      "created_at": "2014-06-16T09:05:30Z",
+      "pushed_at": "2026-11-27T15:00:00Z",
+      "html_url": "https://github.com/protobuf-net/protobuf-net",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "protobuf-net：.NET 的数据序列化库",
+      "summary_cn": "给 .NET 开发者用的数据序列化工具，把程序里的对象转成紧凑的二进制格式保存或传输，用法接近常见的 .NET 序列化方式。",
+      "audience": "使用 .NET 写程序的开发者",
+      "difficulty": "需要懂技术",
+      "category": "developer",
+      "secondary_categories": [],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 4977
+        }
+      ],
+      "is_new": false
+    },
     "microsoft/tsdoc": {
       "full_name": "microsoft/tsdoc",
       "slug": "microsoft--tsdoc",
@@ -21194,46 +21284,6 @@
       "title_cn": "spring-cloud-netflix：Spring Cloud 与 Netflix 组件集成",
       "summary_cn": "它帮助 Java 开发者将 Netflix 的服务发现等组件集成到 Spring Cloud 微服务架构中，简化分布式系统开发。",
       "audience": "Java 微服务开发者",
-      "difficulty": "需要懂技术",
-      "category": "developer",
-      "secondary_categories": [],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 4976
-        }
-      ],
-      "is_new": false
-    },
-    "protobuf-net/protobuf-net": {
-      "full_name": "protobuf-net/protobuf-net",
-      "slug": "protobuf-net--protobuf-net",
-      "owner": "protobuf-net",
-      "name": "protobuf-net",
-      "avatar_url": "https://avatars.githubusercontent.com/u/51989525?v=4",
-      "description": "Protocol Buffers library for idiomatic .NET",
-      "topics": [],
-      "language": "C#",
-      "license": "NOASSERTION",
-      "stars": 4976,
-      "forks": 1090,
-      "open_issues": 546,
-      "created_at": "2014-06-16T09:05:30Z",
-      "pushed_at": "2026-11-27T15:00:00Z",
-      "html_url": "https://github.com/protobuf-net/protobuf-net",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "protobuf-net：.NET 的数据序列化库",
-      "summary_cn": "给 .NET 开发者用的数据序列化工具，把程序里的对象转成紧凑的二进制格式保存或传输，用法接近常见的 .NET 序列化方式。",
-      "audience": "使用 .NET 写程序的开发者",
       "difficulty": "需要懂技术",
       "category": "developer",
       "secondary_categories": [],
@@ -21969,7 +22019,7 @@
       "language": "Ruby",
       "license": "CC-BY-4.0",
       "stars": 4972,
-      "forks": 14756,
+      "forks": 14757,
       "open_issues": 12,
       "created_at": "2017-09-16T16:19:53Z",
       "pushed_at": "2026-11-29T12:14:49Z",
@@ -22174,6 +22224,52 @@
       ],
       "is_new": false
     },
+    "harlan-zw/unlighthouse": {
+      "full_name": "harlan-zw/unlighthouse",
+      "slug": "harlan-zw--unlighthouse",
+      "owner": "harlan-zw",
+      "name": "unlighthouse",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5326365?v=4",
+      "description": "Run Google Lighthouse on your entire site.",
+      "topics": [
+        "google-lighthouse",
+        "puppeteer",
+        "site-audit"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 4971,
+      "forks": 184,
+      "open_issues": 24,
+      "created_at": "2021-10-31T07:14:30Z",
+      "pushed_at": "2026-11-24T16:19:00Z",
+      "html_url": "https://github.com/harlan-zw/unlighthouse",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Unlighthouse：整站性能体检工具",
+      "summary_cn": "用 Google Lighthouse 扫描你整个网站，给出各页面性能评分和报告，一条命令即可运行，配置很少。",
+      "audience": "做网站、关心页面加载速度的人",
+      "difficulty": "需要简单配置",
+      "category": "developer",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 4971
+        }
+      ],
+      "is_new": false
+    },
     "ultrafunkamsterdam/nodriver": {
       "full_name": "ultrafunkamsterdam/nodriver",
       "slug": "ultrafunkamsterdam--nodriver",
@@ -22216,35 +22312,31 @@
       ],
       "is_new": false
     },
-    "harlan-zw/unlighthouse": {
-      "full_name": "harlan-zw/unlighthouse",
-      "slug": "harlan-zw--unlighthouse",
-      "owner": "harlan-zw",
-      "name": "unlighthouse",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5326365?v=4",
-      "description": "Run Google Lighthouse on your entire site.",
-      "topics": [
-        "google-lighthouse",
-        "puppeteer",
-        "site-audit"
-      ],
+    "anthropics/claude-plugins-community": {
+      "full_name": "anthropics/claude-plugins-community",
+      "slug": "anthropics--claude-plugins-community",
+      "owner": "anthropics",
+      "name": "claude-plugins-community",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
+      "topics": [],
       "language": "JavaScript",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "stars": 4970,
-      "forks": 184,
-      "open_issues": 24,
-      "created_at": "2021-10-31T07:14:30Z",
-      "pushed_at": "2026-11-24T16:19:00Z",
-      "html_url": "https://github.com/harlan-zw/unlighthouse",
+      "forks": 374,
+      "open_issues": 777,
+      "created_at": "2026-03-20T02:20:30Z",
+      "pushed_at": "2026-11-23T07:01:02Z",
+      "html_url": "https://github.com/anthropics/claude-plugins-community",
       "is_fork": false,
       "archived": false,
-      "title_cn": "Unlighthouse：整站性能体检工具",
-      "summary_cn": "用 Google Lighthouse 扫描你整个网站，给出各页面性能评分和报告，一条命令即可运行，配置很少。",
-      "audience": "做网站、关心页面加载速度的人",
+      "title_cn": "Claude 社区插件市场：官方审核过的插件清单",
+      "summary_cn": "这是一份社区插件清单，收录经安全扫描审核、可在 Claude Cowork 和 Claude Code 中安装的插件，按说明一条命令即可装。",
+      "audience": "使用 Claude Code 或 Claude Cowork 的用户",
       "difficulty": "需要简单配置",
-      "category": "developer",
+      "category": "ai-coding",
       "secondary_categories": [
-        "productivity"
+        "collections"
       ],
       "low_confidence": false,
       "model": "deepseek-flash",
@@ -22342,48 +22434,6 @@
       "category": "ai-coding",
       "secondary_categories": [
         "ai-chat"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 4969
-        }
-      ],
-      "is_new": false
-    },
-    "anthropics/claude-plugins-community": {
-      "full_name": "anthropics/claude-plugins-community",
-      "slug": "anthropics--claude-plugins-community",
-      "owner": "anthropics",
-      "name": "claude-plugins-community",
-      "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "stars": 4969,
-      "forks": 374,
-      "open_issues": 777,
-      "created_at": "2026-03-20T02:20:30Z",
-      "pushed_at": "2026-11-23T07:01:02Z",
-      "html_url": "https://github.com/anthropics/claude-plugins-community",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Claude 社区插件市场：官方审核过的插件清单",
-      "summary_cn": "这是一份社区插件清单，收录经安全扫描审核、可在 Claude Cowork 和 Claude Code 中安装的插件，按说明一条命令即可装。",
-      "audience": "使用 Claude Code 或 Claude Cowork 的用户",
-      "difficulty": "需要简单配置",
-      "category": "ai-coding",
-      "secondary_categories": [
-        "collections"
       ],
       "low_confidence": false,
       "model": "deepseek-flash",
@@ -22759,7 +22809,7 @@
       ],
       "language": "Rust",
       "license": "MIT",
-      "stars": 4803,
+      "stars": 4807,
       "forks": 352,
       "open_issues": 2,
       "created_at": "2026-11-21T14:40:27Z",
@@ -22786,7 +22836,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4803
+          "stars": 4807
         }
       ],
       "is_new": true
@@ -22801,7 +22851,7 @@
       "topics": [],
       "language": "C",
       "license": "NOASSERTION",
-      "stars": 4707,
+      "stars": 4710,
       "forks": 244,
       "open_issues": 16,
       "created_at": "2026-11-20T10:18:31Z",
@@ -22828,7 +22878,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4707
+          "stars": 4710
         }
       ],
       "is_new": true
@@ -22885,8 +22935,8 @@
       "topics": [],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 4393,
-      "forks": 647,
+      "stars": 4394,
+      "forks": 648,
       "open_issues": 11,
       "created_at": "2026-10-30T09:29:01Z",
       "pushed_at": "2026-11-25T11:39:22Z",
@@ -22913,7 +22963,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4393
+          "stars": 4394
         }
       ],
       "is_new": true
@@ -22928,7 +22978,7 @@
       "topics": [],
       "language": "C",
       "license": "MIT",
-      "stars": 4360,
+      "stars": 4361,
       "forks": 360,
       "open_issues": 793,
       "created_at": "2026-11-07T10:01:23Z",
@@ -22953,7 +23003,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4360
+          "stars": 4361
         }
       ],
       "is_new": true
@@ -22979,11 +23029,11 @@
       ],
       "language": "C#",
       "license": "Apache-2.0",
-      "stars": 4069,
-      "forks": 680,
-      "open_issues": 820,
+      "stars": 4070,
+      "forks": 681,
+      "open_issues": 819,
       "created_at": "2026-11-08T05:49:46Z",
-      "pushed_at": "2026-11-29T12:23:41Z",
+      "pushed_at": "2026-11-29T13:02:41Z",
       "html_url": "https://github.com/jhaizhou-ops/S2Arm",
       "is_fork": false,
       "archived": false,
@@ -23004,7 +23054,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4069
+          "stars": 4070
         }
       ],
       "is_new": true
@@ -23019,8 +23069,8 @@
       "topics": [],
       "language": "Kotlin",
       "license": "MIT",
-      "stars": 4007,
-      "forks": 251,
+      "stars": 4017,
+      "forks": 252,
       "open_issues": 5,
       "created_at": "2026-11-11T06:25:10Z",
       "pushed_at": "2026-11-27T08:17:27Z",
@@ -23046,7 +23096,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 4007
+          "stars": 4017
         }
       ],
       "is_new": true
@@ -23103,8 +23153,8 @@
       "topics": [],
       "language": "TypeScript",
       "license": "GPL-2.0",
-      "stars": 3871,
-      "forks": 263,
+      "stars": 3892,
+      "forks": 264,
       "open_issues": 45,
       "created_at": "2026-11-12T22:06:00Z",
       "pushed_at": "2026-11-28T22:45:49Z",
@@ -23130,7 +23180,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3871
+          "stars": 3892
         }
       ],
       "is_new": true
@@ -23223,7 +23273,7 @@
       ],
       "language": "Swift",
       "license": "Apache-2.0",
-      "stars": 3786,
+      "stars": 3788,
       "forks": 605,
       "open_issues": 13,
       "created_at": "2026-11-01T05:41:23Z",
@@ -23251,7 +23301,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3786
+          "stars": 3788
         }
       ],
       "is_new": true
@@ -23287,7 +23337,7 @@
       ],
       "language": "Kotlin",
       "license": "MIT",
-      "stars": 3774,
+      "stars": 3775,
       "forks": 327,
       "open_issues": 2,
       "created_at": "2026-10-31T21:34:39Z",
@@ -23314,7 +23364,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3774
+          "stars": 3775
         }
       ],
       "is_new": true
@@ -23329,8 +23379,8 @@
       "topics": [],
       "language": "Rust",
       "license": "MIT",
-      "stars": 3491,
-      "forks": 450,
+      "stars": 3492,
+      "forks": 451,
       "open_issues": 60,
       "created_at": "2026-11-05T19:10:42Z",
       "pushed_at": "2026-11-28T19:32:39Z",
@@ -23357,7 +23407,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3491
+          "stars": 3492
         }
       ],
       "is_new": true
@@ -23372,11 +23422,11 @@
       "topics": [],
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 3419,
+      "stars": 3426,
       "forks": 726,
-      "open_issues": 854,
+      "open_issues": 846,
       "created_at": "2026-11-23T23:54:39Z",
-      "pushed_at": "2026-11-29T11:57:14Z",
+      "pushed_at": "2026-11-29T12:44:58Z",
       "html_url": "https://github.com/ProjectLeonida/mandy",
       "is_fork": false,
       "archived": false,
@@ -23399,7 +23449,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3419
+          "stars": 3426
         }
       ],
       "is_new": true
@@ -23467,7 +23517,7 @@
       ],
       "language": "Assembly",
       "license": "MIT",
-      "stars": 3378,
+      "stars": 3391,
       "forks": 525,
       "open_issues": 36,
       "created_at": "2026-11-25T07:28:51Z",
@@ -23494,7 +23544,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3378
+          "stars": 3391
         }
       ],
       "is_new": true
@@ -23519,7 +23569,7 @@
       ],
       "language": "JavaScript",
       "license": "GPL-3.0",
-      "stars": 3281,
+      "stars": 3283,
       "forks": 152,
       "open_issues": 27,
       "created_at": "2026-11-17T02:50:21Z",
@@ -23546,7 +23596,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3281
+          "stars": 3283
         }
       ],
       "is_new": true
@@ -23593,48 +23643,6 @@
       ],
       "is_new": true
     },
-    "ZiChuanLan/freebie-radar": {
-      "full_name": "ZiChuanLan/freebie-radar",
-      "slug": "ZiChuanLan--freebie-radar",
-      "owner": "ZiChuanLan",
-      "name": "freebie-radar",
-      "avatar_url": "https://avatars.githubusercontent.com/u/139305401?v=4",
-      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "topics": [],
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 3219,
-      "forks": 513,
-      "open_issues": 0,
-      "created_at": "2026-11-12T09:08:11Z",
-      "pushed_at": "2026-11-27T09:41:16Z",
-      "html_url": "https://github.com/ZiChuanLan/freebie-radar",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "资源雷达：全网福利资讯聚合推送",
-      "summary_cn": "定时从上百个源采集限免福利、好价、拼车和科技资讯，用 AI 过滤假福利，再按频道推送到 Telegram。",
-      "audience": "爱蹲羊毛、关注资讯的人",
-      "difficulty": "需要懂技术",
-      "category": "productivity",
-      "secondary_categories": [
-        "selfhost"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 3219
-        }
-      ],
-      "is_new": true
-    },
     "nexu-io/opengame": {
       "full_name": "nexu-io/opengame",
       "slug": "nexu-io--opengame",
@@ -23666,11 +23674,11 @@
       ],
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 3217,
-      "forks": 482,
-      "open_issues": 80,
+      "stars": 3229,
+      "forks": 487,
+      "open_issues": 81,
       "created_at": "2026-11-25T10:35:45Z",
-      "pushed_at": "2026-11-29T12:07:16Z",
+      "pushed_at": "2026-11-29T12:29:38Z",
       "html_url": "https://github.com/nexu-io/opengame",
       "is_fork": false,
       "archived": false,
@@ -23694,7 +23702,49 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3217
+          "stars": 3229
+        }
+      ],
+      "is_new": true
+    },
+    "ZiChuanLan/freebie-radar": {
+      "full_name": "ZiChuanLan/freebie-radar",
+      "slug": "ZiChuanLan--freebie-radar",
+      "owner": "ZiChuanLan",
+      "name": "freebie-radar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/139305401?v=4",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "topics": [],
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 3221,
+      "forks": 513,
+      "open_issues": 0,
+      "created_at": "2026-11-12T09:08:11Z",
+      "pushed_at": "2026-11-27T09:41:16Z",
+      "html_url": "https://github.com/ZiChuanLan/freebie-radar",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "资源雷达：全网福利资讯聚合推送",
+      "summary_cn": "定时从上百个源采集限免福利、好价、拼车和科技资讯，用 AI 过滤假福利，再按频道推送到 Telegram。",
+      "audience": "爱蹲羊毛、关注资讯的人",
+      "difficulty": "需要懂技术",
+      "category": "productivity",
+      "secondary_categories": [
+        "selfhost"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 3221
         }
       ],
       "is_new": true
@@ -23717,9 +23767,9 @@
       ],
       "language": "C++",
       "license": "GPL-2.0",
-      "stars": 3199,
+      "stars": 3198,
       "forks": 344,
-      "open_issues": 19,
+      "open_issues": 20,
       "created_at": "2026-11-07T14:15:03Z",
       "pushed_at": "2026-11-22T18:45:39Z",
       "html_url": "https://github.com/imxieyi/Kernarium",
@@ -23744,7 +23794,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3199
+          "stars": 3198
         }
       ],
       "is_new": true
@@ -23789,6 +23839,48 @@
       ],
       "is_new": true
     },
+    "s1dashu/quiet-md": {
+      "full_name": "s1dashu/quiet-md",
+      "slug": "s1dashu--quiet-md",
+      "owner": "s1dashu",
+      "name": "quiet-md",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129982137?v=4",
+      "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
+      "topics": [],
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 3126,
+      "forks": 268,
+      "open_issues": 90,
+      "created_at": "2026-11-01T14:22:53Z",
+      "pushed_at": "2026-11-29T10:12:08Z",
+      "html_url": "https://github.com/s1dashu/quiet-md",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Quiet：本地优先的极速笔记应用",
+      "summary_cn": "一款装在电脑上的笔记软件，笔记就是本地文件，支持自动排版的 Markdown 和笔记内白板，无需账号和云端。",
+      "audience": "想找轻量本地笔记工具的普通用户",
+      "difficulty": "直接下载使用",
+      "category": "notes",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 3126
+        }
+      ],
+      "is_new": true
+    },
     "Immortal-Protocols/lastbook": {
       "full_name": "Immortal-Protocols/lastbook",
       "slug": "Immortal-Protocols--lastbook",
@@ -23828,48 +23920,6 @@
         {
           "date": "2026-11-29",
           "stars": 3125
-        }
-      ],
-      "is_new": true
-    },
-    "s1dashu/quiet-md": {
-      "full_name": "s1dashu/quiet-md",
-      "slug": "s1dashu--quiet-md",
-      "owner": "s1dashu",
-      "name": "quiet-md",
-      "avatar_url": "https://avatars.githubusercontent.com/u/129982137?v=4",
-      "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
-      "topics": [],
-      "language": "Rust",
-      "license": "MIT",
-      "stars": 3123,
-      "forks": 268,
-      "open_issues": 90,
-      "created_at": "2026-11-01T14:22:53Z",
-      "pushed_at": "2026-11-29T10:12:08Z",
-      "html_url": "https://github.com/s1dashu/quiet-md",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Quiet：本地优先的极速笔记应用",
-      "summary_cn": "一款装在电脑上的笔记软件，笔记就是本地文件，支持自动排版的 Markdown 和笔记内白板，无需账号和云端。",
-      "audience": "想找轻量本地笔记工具的普通用户",
-      "difficulty": "直接下载使用",
-      "category": "notes",
-      "secondary_categories": [
-        "productivity"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 3123
         }
       ],
       "is_new": true
@@ -23941,7 +23991,7 @@
       ],
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 3064,
+      "stars": 3065,
       "forks": 209,
       "open_issues": 61,
       "created_at": "2026-11-19T10:00:43Z",
@@ -23968,7 +24018,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3064
+          "stars": 3065
         }
       ],
       "is_new": true
@@ -23990,7 +24040,7 @@
       ],
       "language": "Go",
       "license": "AGPL-3.0",
-      "stars": 3058,
+      "stars": 3059,
       "forks": 210,
       "open_issues": 235,
       "created_at": "2026-11-09T23:53:25Z",
@@ -24017,7 +24067,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 3058
+          "stars": 3059
         }
       ],
       "is_new": true
@@ -24041,7 +24091,7 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 2995,
+      "stars": 2996,
       "forks": 167,
       "open_issues": 2,
       "created_at": "2026-11-01T05:35:12Z",
@@ -24068,7 +24118,49 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2995
+          "stars": 2996
+        }
+      ],
+      "is_new": true
+    },
+    "Reukix/Reloc": {
+      "full_name": "Reukix/Reloc",
+      "slug": "Reukix--Reloc",
+      "owner": "Reukix",
+      "name": "Reloc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "topics": [],
+      "language": "Swift",
+      "license": "AGPL-3.0",
+      "stars": 2988,
+      "forks": 629,
+      "open_issues": 2,
+      "created_at": "2026-11-25T17:29:48Z",
+      "pushed_at": "2026-11-29T08:56:35Z",
+      "html_url": "https://github.com/Reukix/Reloc",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "Reloc：iPhone/iPad 本机虚拟定位模拟工具",
+      "summary_cn": "在 iPhone 或 iPad 上不用电脑和实体外设，就能把系统定位改到地图上选的点，还能模拟步行、跑步、骑行、驾车轨迹。",
+      "audience": "需要测试定位或模拟位置轨迹的 iPhone/iPad 用户",
+      "difficulty": "需要懂技术",
+      "category": "developer",
+      "secondary_categories": [
+        "productivity"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 2988
         }
       ],
       "is_new": true
@@ -24119,48 +24211,6 @@
         {
           "date": "2026-11-29",
           "stars": 2986
-        }
-      ],
-      "is_new": true
-    },
-    "Reukix/Reloc": {
-      "full_name": "Reukix/Reloc",
-      "slug": "Reukix--Reloc",
-      "owner": "Reukix",
-      "name": "Reloc",
-      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "topics": [],
-      "language": "Swift",
-      "license": "AGPL-3.0",
-      "stars": 2976,
-      "forks": 626,
-      "open_issues": 2,
-      "created_at": "2026-11-25T17:29:48Z",
-      "pushed_at": "2026-11-29T08:56:35Z",
-      "html_url": "https://github.com/Reukix/Reloc",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "Reloc：iPhone/iPad 本机虚拟定位模拟工具",
-      "summary_cn": "在 iPhone 或 iPad 上不用电脑和实体外设，就能把系统定位改到地图上选的点，还能模拟步行、跑步、骑行、驾车轨迹。",
-      "audience": "需要测试定位或模拟位置轨迹的 iPhone/iPad 用户",
-      "difficulty": "需要懂技术",
-      "category": "developer",
-      "secondary_categories": [
-        "productivity"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 2976
         }
       ],
       "is_new": true
@@ -24237,7 +24287,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 2939,
+      "stars": 2940,
       "forks": 271,
       "open_issues": 29,
       "created_at": "2026-11-16T18:40:04Z",
@@ -24264,7 +24314,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2939
+          "stars": 2940
         }
       ],
       "is_new": true
@@ -24288,7 +24338,7 @@
       ],
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 2880,
+      "stars": 2881,
       "forks": 306,
       "open_issues": 22,
       "created_at": "2026-11-06T16:53:14Z",
@@ -24315,7 +24365,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2880
+          "stars": 2881
         }
       ],
       "is_new": true
@@ -24351,7 +24401,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 2767,
+      "stars": 2771,
       "forks": 289,
       "open_issues": 7,
       "created_at": "2026-11-16T19:11:44Z",
@@ -24378,7 +24428,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2767
+          "stars": 2771
         }
       ],
       "is_new": true
@@ -24496,8 +24546,8 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 2672,
-      "forks": 123,
+      "stars": 2687,
+      "forks": 125,
       "open_issues": 15,
       "created_at": "2026-11-16T21:35:31Z",
       "pushed_at": "2026-11-29T02:58:04Z",
@@ -24523,7 +24573,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2672
+          "stars": 2687
         }
       ],
       "is_new": true
@@ -24559,8 +24609,8 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 2615,
-      "forks": 132,
+      "stars": 2624,
+      "forks": 133,
       "open_issues": 21,
       "created_at": "2026-11-19T04:58:46Z",
       "pushed_at": "2026-11-29T10:06:21Z",
@@ -24586,7 +24636,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2615
+          "stars": 2624
         }
       ],
       "is_new": true
@@ -24651,56 +24701,6 @@
       ],
       "is_new": true
     },
-    "CzzzzzzJ/mdldm-maitian": {
-      "full_name": "CzzzzzzJ/mdldm-maitian",
-      "slug": "CzzzzzzJ--mdldm-maitian",
-      "owner": "CzzzzzzJ",
-      "name": "mdldm-maitian",
-      "avatar_url": "https://avatars.githubusercontent.com/u/110924215?v=4",
-      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
-      "topics": [
-        "automation",
-        "chrome-extension",
-        "creator-tools",
-        "dashboard",
-        "feishu",
-        "social-media"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 2422,
-      "forks": 612,
-      "open_issues": 7,
-      "created_at": "2026-11-14T03:59:22Z",
-      "pushed_at": "2026-11-28T15:19:47Z",
-      "html_url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "麦田：自媒体多平台发布中控与数据监控",
-      "summary_cn": "帮自媒体人把一期视频同时填好B站、抖音、小红书等七个平台，并自动收集播放和粉丝数据，用飞书卡片和大屏查看。",
-      "audience": "多平台内容创作者、自媒体运营者",
-      "difficulty": "需要简单配置",
-      "category": "productivity",
-      "secondary_categories": [
-        "ai-create",
-        "office-tools"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 2422
-        }
-      ],
-      "is_new": true
-    },
     "opensetlabs/openset-llm": {
       "full_name": "opensetlabs/openset-llm",
       "slug": "opensetlabs--openset-llm",
@@ -24732,7 +24732,7 @@
       ],
       "language": "Python",
       "license": "MIT",
-      "stars": 2420,
+      "stars": 2425,
       "forks": 237,
       "open_issues": 23,
       "created_at": "2026-11-13T12:45:59Z",
@@ -24760,7 +24760,57 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2420
+          "stars": 2425
+        }
+      ],
+      "is_new": true
+    },
+    "CzzzzzzJ/mdldm-maitian": {
+      "full_name": "CzzzzzzJ/mdldm-maitian",
+      "slug": "CzzzzzzJ--mdldm-maitian",
+      "owner": "CzzzzzzJ",
+      "name": "mdldm-maitian",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110924215?v=4",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu",
+        "social-media"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 2423,
+      "forks": 612,
+      "open_issues": 7,
+      "created_at": "2026-11-14T03:59:22Z",
+      "pushed_at": "2026-11-28T15:19:47Z",
+      "html_url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "麦田：自媒体多平台发布中控与数据监控",
+      "summary_cn": "帮自媒体人把一期视频同时填好B站、抖音、小红书等七个平台，并自动收集播放和粉丝数据，用飞书卡片和大屏查看。",
+      "audience": "多平台内容创作者、自媒体运营者",
+      "difficulty": "需要简单配置",
+      "category": "productivity",
+      "secondary_categories": [
+        "ai-create",
+        "office-tools"
+      ],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 2423
         }
       ],
       "is_new": true
@@ -24783,7 +24833,7 @@
       ],
       "language": "HTML",
       "license": "Apache-2.0",
-      "stars": 2394,
+      "stars": 2395,
       "forks": 266,
       "open_issues": 21,
       "created_at": "2026-11-03T08:23:03Z",
@@ -24810,7 +24860,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2394
+          "stars": 2395
         }
       ],
       "is_new": true
@@ -24846,9 +24896,9 @@
       ],
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 2353,
-      "forks": 525,
-      "open_issues": 1,
+      "stars": 2358,
+      "forks": 526,
+      "open_issues": 2,
       "created_at": "2026-10-30T19:08:14Z",
       "pushed_at": "2026-11-28T22:51:04Z",
       "html_url": "https://github.com/atuizz/posewear",
@@ -24873,7 +24923,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2353
+          "stars": 2358
         }
       ],
       "is_new": true
@@ -24906,11 +24956,11 @@
       ],
       "language": "Swift",
       "license": "AGPL-3.0",
-      "stars": 2247,
-      "forks": 307,
+      "stars": 2252,
+      "forks": 308,
       "open_issues": 155,
       "created_at": "2026-11-05T15:04:31Z",
-      "pushed_at": "2026-11-29T12:20:00Z",
+      "pushed_at": "2026-11-29T12:51:08Z",
       "html_url": "https://github.com/JosssphZhou/poki",
       "is_fork": false,
       "archived": false,
@@ -24933,7 +24983,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2247
+          "stars": 2252
         }
       ],
       "is_new": true
@@ -25039,9 +25089,9 @@
       ],
       "language": "Rust",
       "license": "MIT",
-      "stars": 2134,
-      "forks": 335,
-      "open_issues": 67,
+      "stars": 2136,
+      "forks": 338,
+      "open_issues": 69,
       "created_at": "2026-11-03T04:25:22Z",
       "pushed_at": "2026-11-29T09:18:35Z",
       "html_url": "https://github.com/Renly1994/xiaotang-daozai",
@@ -25066,7 +25116,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2134
+          "stars": 2136
         }
       ],
       "is_new": true
@@ -25113,6 +25163,53 @@
       ],
       "is_new": true
     },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "slug": "DeadInternetStudios--100x-engineer-skill",
+      "owner": "DeadInternetStudios",
+      "name": "100x-engineer-skill",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 2121,
+      "forks": 281,
+      "open_issues": 1,
+      "created_at": "2026-11-23T11:06:07Z",
+      "pushed_at": "2026-11-29T12:08:04Z",
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "100x-engineer-skill：让编程智能体产出可验证代码的技能包",
+      "summary_cn": "给 Claude Code、Codex、Cursor 等编程智能体加装的技能，目标是让生成的代码经过形式化验证、更接近可直接上线。",
+      "audience": "用 AI 编程助手写代码的开发者",
+      "difficulty": "需要懂技术",
+      "category": "ai-coding",
+      "secondary_categories": [],
+      "low_confidence": false,
+      "model": "deepseek-flash",
+      "provider": "deepseek",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 2121
+        }
+      ],
+      "is_new": true
+    },
     "mmdoctor/google-pro-helper": {
       "full_name": "mmdoctor/google-pro-helper",
       "slug": "mmdoctor--google-pro-helper",
@@ -25123,7 +25220,7 @@
       "topics": [],
       "language": "Python",
       "license": "",
-      "stars": 2110,
+      "stars": 2112,
       "forks": 679,
       "open_issues": 6,
       "created_at": "2026-11-05T04:52:28Z",
@@ -25150,7 +25247,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2110
+          "stars": 2112
         }
       ],
       "is_new": true
@@ -25233,7 +25330,7 @@
       "forks": 183,
       "open_issues": 2,
       "created_at": "2026-11-07T12:45:46Z",
-      "pushed_at": "2026-11-29T12:00:16Z",
+      "pushed_at": "2026-11-29T12:32:10Z",
       "html_url": "https://github.com/Goblinmine/homelab-diagram",
       "is_fork": false,
       "archived": false,
@@ -25261,53 +25358,6 @@
       ],
       "is_new": true
     },
-    "DeadInternetStudios/100x-engineer-skill": {
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "slug": "DeadInternetStudios--100x-engineer-skill",
-      "owner": "DeadInternetStudios",
-      "name": "100x-engineer-skill",
-      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 2105,
-      "forks": 281,
-      "open_issues": 0,
-      "created_at": "2026-11-23T11:06:07Z",
-      "pushed_at": "2026-11-29T12:08:04Z",
-      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "100x-engineer-skill：让编程智能体产出可验证代码的技能包",
-      "summary_cn": "给 Claude Code、Codex、Cursor 等编程智能体加装的技能，目标是让生成的代码经过形式化验证、更接近可直接上线。",
-      "audience": "用 AI 编程助手写代码的开发者",
-      "difficulty": "需要懂技术",
-      "category": "ai-coding",
-      "secondary_categories": [],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 2105
-        }
-      ],
-      "is_new": true
-    },
     "R0Y00/Xbox2Windows": {
       "full_name": "R0Y00/Xbox2Windows",
       "slug": "R0Y00--Xbox2Windows",
@@ -25328,9 +25378,9 @@
       "license": "MIT",
       "stars": 2067,
       "forks": 248,
-      "open_issues": 223,
+      "open_issues": 222,
       "created_at": "2026-11-20T17:43:52Z",
-      "pushed_at": "2026-11-29T12:16:48Z",
+      "pushed_at": "2026-11-29T13:03:07Z",
       "html_url": "https://github.com/R0Y00/Xbox2Windows",
       "is_fork": false,
       "archived": false,
@@ -25429,9 +25479,9 @@
       ],
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 2046,
+      "stars": 2056,
       "forks": 285,
-      "open_issues": 65,
+      "open_issues": 66,
       "created_at": "2026-11-21T15:49:31Z",
       "pushed_at": "2026-11-29T09:51:35Z",
       "html_url": "https://github.com/qianyiai/KuroCat",
@@ -25457,7 +25507,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2046
+          "stars": 2056
         }
       ],
       "is_new": true
@@ -25474,7 +25524,7 @@
       "license": "MIT",
       "stars": 2038,
       "forks": 612,
-      "open_issues": 73,
+      "open_issues": 74,
       "created_at": "2026-11-14T07:38:20Z",
       "pushed_at": "2026-11-26T17:45:07Z",
       "html_url": "https://github.com/haziqahmedqasmi/PeakCut",
@@ -25520,7 +25570,7 @@
       ],
       "language": "Swift",
       "license": "MIT",
-      "stars": 2035,
+      "stars": 2036,
       "forks": 112,
       "open_issues": 26,
       "created_at": "2026-11-22T12:05:54Z",
@@ -25547,7 +25597,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 2035
+          "stars": 2036
         }
       ],
       "is_new": true
@@ -25690,7 +25740,7 @@
       "language": "Shell",
       "license": "NOASSERTION",
       "stars": 1999,
-      "forks": 216,
+      "forks": 215,
       "open_issues": 112,
       "created_at": "2016-05-17T16:58:11Z",
       "pushed_at": "2021-11-25T05:43:53Z",
@@ -25761,48 +25811,6 @@
         }
       ],
       "is_new": false
-    },
-    "huaotem-bot/GeZi-downloader": {
-      "full_name": "huaotem-bot/GeZi-downloader",
-      "slug": "huaotem-bot--GeZi-downloader",
-      "owner": "huaotem-bot",
-      "name": "GeZi-downloader",
-      "avatar_url": "https://avatars.githubusercontent.com/u/336880705?v=4",
-      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
-      "topics": [],
-      "language": "C#",
-      "license": "AGPL-3.0",
-      "stars": 1999,
-      "forks": 169,
-      "open_issues": 36,
-      "created_at": "2026-10-04T07:16:03Z",
-      "pushed_at": "2026-11-15T14:09:50Z",
-      "html_url": "https://github.com/huaotem-bot/GeZi-downloader",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "鸽子下载：Windows 上的四网盘下载器",
-      "summary_cn": "在 Windows 上解析夸克、UC、阿里云盘、迅雷云盘的分享链接，多连接高速下载，支持断点续传和边下边播。",
-      "audience": "经常从网盘下载大文件的 Windows 用户",
-      "difficulty": "直接下载使用",
-      "category": "media",
-      "secondary_categories": [
-        "productivity"
-      ],
-      "low_confidence": false,
-      "model": "deepseek-flash",
-      "provider": "deepseek",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 1999
-        }
-      ],
-      "is_new": false
     }
   },
   "boards": {
@@ -25831,7 +25839,8 @@
         "Slaktarn700/SlaktarnVI",
         "Eizovoid/gta-vi-ps5-patches",
         "saintaddyy/discord-tunnel",
-        "Clasponpierce/pokerwise-ai-trainer"
+        "Clasponpierce/pokerwise-ai-trainer",
+        "QuixiAI/nvdriver"
       ],
       "cold_start": false,
       "window_hours": 48,
@@ -26070,6 +26079,7 @@
         "saintaddyy/discord-tunnel",
         "forguse/ref-to-pptx-skill",
         "vix0e0e/VIctory-LITE",
+        "QuixiAI/nvdriver",
         "viante-ai/face-recognition-sdk",
         "Eizovoid/gta-vi-ps5-patches",
         "nocta1554/windows-video-downloader-gui",
@@ -26113,8 +26123,7 @@
         "haziqahmedqasmi/PeakCut",
         "CzzzzzzJ/mdldm-maitian",
         "opensetlabs/openset-llm",
-        "Immortal-Protocols/lastbook",
-        "pithings/unkernel"
+        "Immortal-Protocols/lastbook"
       ],
       "cold_start": false,
       "metric": "stars"
