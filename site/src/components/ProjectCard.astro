@@ -1,0 +1,58 @@
+---
+import { formatNumber, formatGrowth, metricLabel, metricValue, categoryName } from "../lib/site";
+
+interface Props {
+  project: any;
+  rank?: number;
+  metricKey?: string;
+}
+const { project, rank = 0, metricKey = "stars" } = Astro.props;
+const metric = metricValue(project, metricKey);
+const label = metricLabel(metricKey);
+const cold = metric === "数据积累中";
+const detailPath = `/r/${project.slug}`;
+const categoryPath = `/c/${project.category}`;
+---
+
+<article
+  class="project-card"
+  data-project-card
+  data-difficulty={project.difficulty}
+  data-audience={project.audience}
+>
+  <div class:list={["rank", { top: rank > 0 && rank <= 3 }]} aria-hidden="true">
+    {rank > 0 ? String(rank).padStart(2, "0") : "·"}
+  </div>
+  <img
+    class="avatar"
+    src={project.avatar_url}
+    alt=""
+    width="46"
+    height="46"
+    loading="lazy"
+    referrerpolicy="no-referrer"
+  />
+  <div class="card-body">
+    <div class="card-topline">
+      <a class="card-title" href={detailPath}>{project.title_cn}</a>
+      <span class="card-stars">★ {formatNumber(project.stars)}</span>
+    </div>
+    <p class="card-summary">{project.summary_cn}</p>
+    <div class="card-meta">
+      <a href={`https://github.com/${project.full_name}`} target="_blank" rel="noopener noreferrer">
+        {project.full_name}
+      </a>
+      {project.language && <span>{project.language}</span>}
+      <a class="chip category" href={categoryPath}>{categoryName(project.category)}</a>
+      <span class="chip">{project.difficulty}</span>
+      {project.low_confidence && <span class="chip warn">简介信息有限</span>}
+    </div>
+    <div class="card-metrics">
+      <span>★ {formatNumber(project.stars)}</span>
+      <span>⑂ {formatNumber(project.forks)}</span>
+      <span class:list={["growth", { cold }]}>{label} {metric}</span>
+      <span>适合：{project.audience}</span>
+    </div>
+    <a class="card-detail" href={detailPath}>查看详情 →</a>
+  </div>
+</article>

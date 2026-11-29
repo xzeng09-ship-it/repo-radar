@@ -1,0 +1,47 @@
+# Change this one value after Cloudflare Pages gives you a project URL or domain.
+SITE_URL: "https://repo-radar.pages.dev"
+
+site:
+  name: "开源好物雷达"
+  short_name: "好物雷达"
+  description: "用普通人看得懂的话，发现 GitHub 上真正有用的工具。"
+  language: "zh-CN"
+  author: "repo-radar"
+  timezone: "Asia/Shanghai"
+  og_image: "/og.svg"
+
+data:
+  max_candidates: 240
+  max_summaries: 180
+  stars_page_size: 20
+  category_top: 50
+  weekly_top: 10
+  new_top: 20
+  new_days: 30
+  week_new_days: 7
+  min_stars: 100
+  readme_chars: 4000
+  snapshot_keep_days: 90
+
+github:
+  token_env: "GITHUB_TOKEN"
+  per_page: 100
+  timeout: 30
+  search_ranges:
+    - "stars:>=20000"
+    - "stars:10000..19999"
+    - "stars:5000..9999"
+    - "stars:2000..4999"
+    - "stars:1000..1999"
+    - "stars:500..999"
+  new_query_days: 30
+
+llm:
+  # Cheap, capable model. Override with ANTHROPIC_MODEL if needed.
+  model: "claude-haiku-5-5"
+  batch_size: 8
+  max_calls: 24
+  max_output_tokens: 2500
+  # Used only for cost estimates in the log.
+  input_usd_per_million: 1.00
+  output_usd_per_million: 5.00

@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site, formatDate } from "../lib/site";
+---
+
+<BaseLayout
+  title="关于"
+  description="开源好物雷达的数据来源、榜单算法、AI 摘要说明和更新方式。"
+  path="/about"
+>
+  <article class="prose">
+    <p class="kicker">ABOUT / 关于本站</p>
+    <h1>用普通人听得懂的话，找开源工具</h1>
+    <p>
+      {site.meta.site_name} 每天从 GitHub 公共 API 采集项目，按总 stars、
+      近期增长、新项目和普通人的使用场景整理成榜单。目标不是做“最全的 GitHub 导航”，
+      而是回答一个更小的问题：<strong>今天有什么工具，可能真的帮到我？</strong>
+    </p>
+
+    <h2>数据从哪里来</h2>
+    <ul>
+      <li>项目、stars、forks、语言、许可证和更新时间来自 GitHub API。</li>
+      <li>增长数据来自每天保存的快照；没有足够历史时显示“数据积累中”。</li>
+      <li>候选项目会过滤明显的成人内容、破解、恶意软件等；过滤规则在仓库配置里。</li>
+    </ul>
+
+    <h2>榜单怎么排</h2>
+    <ul>
+      <li><strong>今日热门</strong>：按最近一次快照的 star 增量排序；数据不足时先按总 stars 展示。</li>
+      <li><strong>7 日飙升 / 30 日趋势</strong>：分别用 7 天、30 天前的快照计算增长。</li>
+      <li><strong>总榜</strong>：按当前 stars 排序，展示前 100 个。</li>
+      <li><strong>分类榜</strong>：每个项目选 1 个主分类和最多 2 个次分类，按用途而不是编程语言划分。</li>
+    </ul>
+
+    <h2>简介和分类是怎么来的</h2>
+    <p>
+      项目标题、1–2 句简介、适合谁、上手难度和分类由 AI 辅助生成，
+      依据是仓库 description、topics 和 README 摘录。AI 不允许编造 README 里没有的功能；
+      信息不足时会写得保守，并标记“简介信息有限”。
+      每日任务会缓存结果，只有项目描述或 README 明显变化时才重新生成。
+    </p>
+
+    <h2>需要你注意</h2>
+    <p>
+      GitHub stars 可以被刷，榜单只是发现入口，不是质量背书。
+      AI 摘要也可能误判项目用途或难度。下载、部署或付费前，请点开原仓库看 README、
+      issue、许可证和维护状态。项目版权归原作者所有。
+    </p>
+
+    <h2>更新</h2>
+    <p>
+      当前数据日期：{formatDate(site.meta.data_date)}。
+      云端任务每天北京时间 08:00 左右运行；如果失败，网站会继续保留上一次成功的版本。
+      完整源码和部署说明在仓库 README 中。
+    </p>
+  </article>
+</BaseLayout>

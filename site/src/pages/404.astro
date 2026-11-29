@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="页面不存在" description="这个页面不存在。" path="/404" noindex>
+  <div class="board-head">
+    <p class="kicker">404 / NOT FOUND</p>
+    <h1>这个页面去别处了</h1>
+    <p class="lede">可能是链接过期，也可能是项目已经改名。回到首页重新找吧。</p>
+    <div class="hero-actions">
+      <a class="button primary" href="/">回首页</a>
+      <a class="button" href="/categories">按用途找工具</a>
+    </div>
+  </div>
+</BaseLayout>

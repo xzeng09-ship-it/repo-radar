@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BoardPage from "../components/BoardPage.astro";
+---
+
+<BaseLayout
+  title="7 日飙升"
+  description="过去 7 天 star 增长最快的 GitHub 开源项目，适合发现正在起量的新工具。"
+  path="/weekly"
+>
+  <BoardPage
+    boardKey="weekly"
+    title="7 日飙升"
+    kicker="02 / 7 DAYS"
+    intro="过去 7 天涨星最快的项目。增长不是质量证明，但通常说明它解决了某类人的真实问题。"
+    path="/weekly"
+    metricKey="week"
+  />
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BoardPage from "../components/BoardPage.astro";
+---
+
+<BaseLayout
+  title="30 日趋势"
+  description="过去 30 天 star 增长最快的 GitHub 开源项目，看一个月内真正跑出来的工具。"
+  path="/monthly"
+>
+  <BoardPage
+    boardKey="monthly"
+    title="30 日趋势"
+    kicker="03 / 30 DAYS"
+    intro="把时间拉长到一个月，过滤掉单日噪音。适合判断一个项目是不是只是昙花一现。"
+    path="/monthly"
+    metricKey="month"
+  />
+</BaseLayout>

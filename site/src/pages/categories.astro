@@ -1,0 +1,27 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CategoryCard from "../components/CategoryCard.astro";
+import { categories, site, formatDate } from "../lib/site";
+---
+
+<BaseLayout
+  title="分类榜"
+  description="按普通人的使用场景给 GitHub 开源项目分类：AI、工作、笔记、办公、影音、隐私、自建服务、学习等。"
+  path="/categories"
+>
+  <div class="board-head">
+    <p class="kicker">BY USE / 14 CATEGORIES</p>
+    <h1>按用途找工具</h1>
+    <p class="lede">
+      不按编程语言分，按“你想解决什么问题”分。
+      每个分类都有总榜、本周飙升和本周新晋。
+    </p>
+    <div class="board-stats">
+      <span><strong>{categories.length}</strong> 个分类</span>
+      <span>更新于 <strong>{formatDate(site.meta.data_date)}</strong></span>
+    </div>
+  </div>
+  <div class="category-grid">
+    {categories.map((category) => <CategoryCard category={category} />)}
+  </div>
+</BaseLayout>

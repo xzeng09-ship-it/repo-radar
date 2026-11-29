@@ -1,0 +1,23 @@
+---
+interface Props {
+  projects: any[];
+}
+const { projects } = Astro.props;
+const audiences = Array.from(
+  new Set(projects.map((project) => project.audience).filter(Boolean)),
+).sort((a, b) => String(a).localeCompare(String(b), "zh-CN"));
+const difficulties = ["直接下载使用", "需要简单配置", "需要懂技术"];
+---
+
+<div class="filter-bar" aria-label="筛选项目">
+  <label for="difficulty-filter">上手难度</label>
+  <select id="difficulty-filter" data-filter-difficulty>
+    <option value="">全部</option>
+    {difficulties.map((value) => <option value={value}>{value}</option>)}
+  </select>
+  <label for="audience-filter">适合谁</label>
+  <select id="audience-filter" data-filter-audience>
+    <option value="">全部</option>
+    {audiences.map((value) => <option value={value}>{value}</option>)}
+  </select>
+</div>

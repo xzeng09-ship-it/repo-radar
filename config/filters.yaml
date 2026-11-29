@@ -1,0 +1,36 @@
+# Content is filtered by whole-word-ish substring checks on name, description,
+# and topics before it can enter the candidate pool or the site.
+exclude_keywords:
+  - porn
+  - nsfw
+  - adult-content
+  - onlyfans
+  - malware
+  - ransomware
+  - botnet
+  - phishing
+  - credential-stealer
+  - keygen
+  - warez
+  - piracy
+  - cracked
+  - crack
+  - cheat
+  - cheat-menu
+  - game-hack
+
+exclude_topics:
+  - porn
+  - nsfw
+  - adult
+  - malware
+  - ransomware
+  - botnet
+  - phishing
+  - warez
+  - piracy
+  - cheat
+  - cheats
+
+exclude_owners: []
+min_stars: 100

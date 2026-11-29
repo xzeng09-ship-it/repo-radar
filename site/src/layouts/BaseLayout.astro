@@ -1,0 +1,159 @@
+---
+import "../styles/global.css";
+import { site, formatDate } from "../lib/site";
+
+interface Props {
+  title?: string;
+  description?: string;
+  path?: string;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description = site.meta.description,
+  path = "/",
+  noindex = false,
+} = Astro.props;
+
+const siteUrl = String(site.meta.site_url).replace(/\/$/, "");
+const canonical = `${siteUrl}${path}`;
+const pageTitle = title
+  ? `${title} · ${site.meta.short_name}`
+  : `${site.meta.site_name} · 每天发现好用的开源工具`;
+const image = `${siteUrl}${site.meta.og_image || "/og.svg"}`;
+const nav = [
+  ["/", "首页"],
+  ["/today", "今日热门"],
+  ["/weekly", "7 日飙升"],
+  ["/monthly", "30 日趋势"],
+  ["/stars", "总榜"],
+  ["/new", "新项目"],
+  ["/categories", "分类榜"],
+  ["/search", "搜索"],
+];
+const isActive = (href: string) =>
+  href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`);
+---
+
+<!doctype html>
+<html lang={site.meta.language} dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
+    <meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#181614" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.meta.site_name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.meta.site_name} RSS`} href={`${siteUrl}/rss.xml`} />
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.dataset.theme = saved;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到内容</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label={`${site.meta.site_name}首页`}>
+          <span class="brand-mark" aria-hidden="true">◎</span>
+          <span>
+            <span class="brand-name">{site.meta.short_name}</span>
+            <span class="brand-sub">OPEN SOURCE RADAR</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          {nav.map(([href, label]) => (
+            <a href={href} aria-current={isActive(href) ? "page" : undefined}>{label}</a>
+          ))}
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>
+          数据来自 GitHub API；项目简介由 AI 辅助生成，可能有误。
+          项目版权归原作者。
+        </p>
+        <p>
+          <a href="/about">数据与算法</a>
+          <a href="/rss.xml">RSS</a>
+          <a href={`https://github.com/xzeng09-ship-it/repo-radar`} target="_blank" rel="noopener noreferrer">源码</a>
+          <span>更新于 {formatDate(site.meta.data_date)}</span>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const root = document.documentElement;
+      const toggle = document.getElementById("theme-toggle");
+      const applyTheme = (theme) => {
+        if (theme === "light" || theme === "dark") {
+          root.dataset.theme = theme;
+          localStorage.setItem("theme", theme);
+        } else {
+          delete root.dataset.theme;
+          localStorage.removeItem("theme");
+        }
+      };
+      if (toggle) {
+        toggle.addEventListener("click", () => {
+          const current = root.dataset.theme;
+          const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          applyTheme(current === "dark" || (!current && prefersDark) ? "light" : "dark");
+        });
+      }
+
+      document.querySelectorAll("[data-filter-scope]").forEach((scope) => {
+        const cards = Array.from(scope.querySelectorAll("[data-project-card]"));
+        const difficulty = scope.querySelector("[data-filter-difficulty]");
+        const audience = scope.querySelector("[data-filter-audience]");
+        const empty = scope.querySelector("[data-filter-empty]");
+        const apply = () => {
+          const d = difficulty?.value || "";
+          const a = audience?.value || "";
+          let visible = 0;
+          cards.forEach((card) => {
+            const ok = (!d || card.dataset.difficulty === d) && (!a || card.dataset.audience === a);
+            card.hidden = !ok;
+            if (ok) visible += 1;
+          });
+          if (empty) empty.hidden = visible !== 0;
+        };
+        difficulty?.addEventListener("change", apply);
+        audience?.addEventListener("change", apply);
+        apply();
+      });
+    </script>
+  </body>
+</html>

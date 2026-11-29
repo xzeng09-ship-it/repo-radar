@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BoardPage from "../../components/BoardPage.astro";
+import { boardProjects } from "../../lib/site";
+
+export function getStaticPaths() {
+  const total = boardProjects("stars").length;
+  const pageCount = Math.max(1, Math.ceil(total / 20));
+  return Array.from({ length: Math.max(0, pageCount - 1) }, (_, index) => {
+    const page = index + 2;
+    return { params: { page: String(page) }, props: { page, pageCount } };
+  });
+}
+
+const { page, pageCount } = Astro.props;
+---
+
+<BaseLayout
+  title={`总榜 · 第 ${page} 页`}
+  description={`GitHub stars 最多的 100 个开源项目，总榜第 ${page} 页。`}
+  path={`/stars/${page}`}
+>
+  <BoardPage
+    boardKey="stars"
+    title="总榜 Top 100"
+    kicker="05 / ALL STARS"
+    intro="全站 stars 最多的项目，回答“现在最有名的开源项目是什么”。有名不等于适合你，详情页里会写用途和上手难度。"
+    path={`/stars/${page}`}
+    metricKey="stars"
+    page={page}
+    pageCount={pageCount}
+  />
+</BaseLayout>

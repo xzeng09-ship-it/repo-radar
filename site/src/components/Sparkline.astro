@@ -1,0 +1,46 @@
+---
+import { formatNumber, formatDate } from "../lib/site";
+
+interface Props {
+  history: Array<{ date: string; stars: number }>;
+}
+const { history = [] } = Astro.props;
+const points = (history || []).slice(-30);
+const width = 540;
+const height = 142;
+const pad = 10;
+let path = "";
+let lastX = 0;
+let lastY = 0;
+let min = 0;
+let max = 0;
+if (points.length >= 2) {
+  const values = points.map((point) => Number(point.stars) || 0);
+  min = Math.min(...values);
+  max = Math.max(...values);
+  const span = Math.max(1, max - min);
+  const coords = points.map((point, index) => {
+    const x = pad + (index / Math.max(1, points.length - 1)) * (width - pad * 2);
+    const y = height - pad - ((Number(point.stars) || 0) - min) / span * (height - pad * 2);
+    return [x, y];
+  });
+  path = coords.map(([x, y], index) => `${index === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+  [lastX, lastY] = coords[coords.length - 1];
+}
+---
+
+{points.length >= 2 ? (
+  <div class="chart-card">
+    <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Star 历史趋势">
+      <line x1={pad} y1={height - pad} x2={width - pad} y2={height - pad} stroke="var(--line)" />
+      <path d={path} fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx={lastX} cy={lastY} r="3.5" fill="var(--accent)" />
+    </svg>
+    <div class="chart-labels">
+      <span>{formatDate(points[0].date)} · {formatNumber(points[0].stars)}</span>
+      <span>{formatDate(points[points.length - 1].date)} · {formatNumber(points[points.length - 1].stars)}</span>
+    </div>
+  </div>
+) : (
+  <div class="chart-empty">Star 趋势数据积累中，约 7 天后显示曲线。</div>
+)}

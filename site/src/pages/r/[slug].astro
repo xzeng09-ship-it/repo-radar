@@ -1,0 +1,127 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Sparkline from "../../components/Sparkline.astro";
+import {
+  projects,
+  categoryName,
+  categoryProjects,
+  formatNumber,
+  formatGrowth,
+  formatDate,
+  projectPath,
+} from "../../lib/site";
+
+export function getStaticPaths() {
+  return projects.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const related = categoryProjects(project.category, "top")
+  .filter((item) => item.full_name !== project.full_name)
+  .slice(0, 4);
+const description = project.summary_cn;
+---
+
+<BaseLayout title={project.title_cn} description={description} path={`/r/${project.slug}`}>
+  <div class="detail-head">
+    <p class="kicker">{categoryName(project.category)} / {project.full_name}</p>
+    <h1>{project.title_cn}</h1>
+    <div class="detail-sub">
+      <span>适合：{project.audience}</span>
+      <span>难度：{project.difficulty}</span>
+      <a class="chip category" href={`/c/${project.category}`}>{categoryName(project.category)}</a>
+      {project.low_confidence && <span class="chip warn">简介信息有限</span>}
+    </div>
+  </div>
+
+  <div class="detail-grid">
+    <div class="detail-main">
+      <div class="metric-grid">
+        <div class="metric-box">
+          <strong>{formatNumber(project.stars)}</strong>
+          <span>Stars</span>
+        </div>
+        <div class="metric-box">
+          <strong>{formatNumber(project.forks)}</strong>
+          <span>Forks</span>
+        </div>
+        <div class="metric-box">
+          <strong>{formatGrowth(project.growth?.week)}</strong>
+          <span>7 日增长</span>
+        </div>
+      </div>
+
+      <section>
+        <h2>它能帮你解决什么</h2>
+        <p>{project.summary_cn}</p>
+        {project.low_confidence && (
+          <p class="low-confidence">
+            仓库没有提供足够的功能说明，这条简介是保守描述，不代表完整能力。
+            建议点开 GitHub README 核实。
+          </p>
+        )}
+      </section>
+
+      <section>
+        <h2>Star 趋势</h2>
+        <Sparkline history={project.star_history} />
+      </section>
+
+      <section>
+        <h2>项目信息</h2>
+        <ul class="fact-list">
+          <li><span>GitHub</span><strong><a href={project.html_url} target="_blank" rel="noopener noreferrer">{project.full_name}</a></strong></li>
+          <li><span>主要语言</span><strong>{project.language || "未标注"}</strong></li>
+          <li><span>许可证</span><strong>{project.license || "未标注"}</strong></li>
+          <li><span>创建时间</span><strong>{formatDate(project.created_at)}</strong></li>
+          <li><span>最近更新</span><strong>{formatDate(project.pushed_at)}</strong></li>
+          <li><span>今日 / 30 日增长</span><strong>{formatGrowth(project.growth?.today)} / {formatGrowth(project.growth?.month)}</strong></li>
+        </ul>
+      </section>
+
+      {project.description && project.description !== project.summary_cn && (
+        <section>
+          <h2>GitHub 原描述</h2>
+          <p class="original">{project.description}</p>
+        </section>
+      )}
+
+      {related.length > 0 && (
+        <section>
+          <h2>同类项目</h2>
+          <div class="related">
+            {related.map((item) => (
+              <a href={projectPath(item)}>
+                <strong>{item.title_cn}</strong>
+                <span>{item.summary_cn}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+
+    <aside class="detail-side">
+      <h2>快速判断</h2>
+      <ul class="fact-list">
+        <li><span>适合谁</span><strong>{project.audience}</strong></li>
+        <li><span>上手难度</span><strong>{project.difficulty}</strong></li>
+        <li><span>项目类型</span><strong>{categoryName(project.category)}</strong></li>
+        <li><span>数据更新</span><strong>{formatDate(project.star_history?.[project.star_history.length - 1]?.date)}</strong></li>
+      </ul>
+      <p>
+        <a class="button primary" href={project.html_url} target="_blank" rel="noopener noreferrer">打开 GitHub 仓库 ↗</a>
+      </p>
+      {project.topics?.length > 0 && (
+        <p>
+          {project.topics.slice(0, 8).map((topic: string) => (
+            <span class="chip">{topic}</span>
+          ))}
+        </p>
+      )}
+    </aside>
+  </div>
+</BaseLayout>

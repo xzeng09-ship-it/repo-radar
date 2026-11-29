@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BoardPage from "../components/BoardPage.astro";
+---
+
+<BaseLayout
+  title="新项目"
+  description="最近 30 天新出现、值得关注的 GitHub 开源项目，按 stars 排序。"
+  path="/new"
+>
+  <BoardPage
+    boardKey="new"
+    title="新项目"
+    kicker="04 / NEW"
+    intro="最近 30 天新建、已经有一定 star 的项目。新项目资料少，先看简介和 README 再判断。"
+    path="/new"
+    metricKey="created"
+  />
+</BaseLayout>

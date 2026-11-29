@@ -1,0 +1,72 @@
+# Stable category ids. Keep them short and do not rename after launch.
+categories:
+  - id: ai-chat
+    name: "AI 聊天与智能助手"
+    emoji: "💬"
+    description: "和 AI 对话、本地大模型、个人助理，帮你查资料、写东西、处理日常问题。"
+    examples: ["open-webui", "ollama", "lobe-chat"]
+  - id: ai-create
+    name: "AI 创作"
+    emoji: "🎨"
+    description: "用 AI 画图、做视频、配音、做音乐、生成 PPT 或文档。"
+    examples: ["stable-diffusion-webui", "MoneyPrinterTurbo", "comfyui"]
+  - id: ai-coding
+    name: "AI 编程与 Agent"
+    emoji: "🧑‍💻"
+    description: "让 AI 帮你写代码、改代码、做自动化任务，或收集提示词和技能。"
+    examples: ["claude-code", "aider", "superpowers"]
+  - id: productivity
+    name: "效率与自动化"
+    emoji: "⚡"
+    description: "工作流、定时任务、浏览器自动化、待办和连接各种服务的工具。"
+    examples: ["n8n", "automa", "whisper"]
+  - id: notes
+    name: "笔记、知识库与写作"
+    emoji: "📝"
+    description: "记笔记、整理知识、写长文、做个人知识库。"
+    examples: ["obsidian", "memos", "logseq"]
+  - id: office-tools
+    name: "办公小工具"
+    emoji: "🧰"
+    description: "PDF、OCR、格式转换、截图录屏、翻译和文件处理。"
+    examples: ["Stirling-PDF", "tesseract", "files-community"]
+  - id: media
+    name: "影音与下载"
+    emoji: "🎬"
+    description: "视频音乐下载、播放器、媒体库、字幕和转码。"
+    examples: ["iina", "NewPipe", "yt-dlp"]
+  - id: privacy
+    name: "隐私与安全"
+    emoji: "🔐"
+    description: "密码管理、广告拦截、加密、代理和安全检查。"
+    examples: ["bitwarden", "uBlock", "age"]
+  - id: selfhost
+    name: "自建服务与私有云"
+    emoji: "🏠"
+    description: "NAS、网盘、相册、智能家居，用开源方案替代商业服务。"
+    examples: ["immich", "nextcloud", "home-assistant"]
+  - id: learning
+    name: "学习成长"
+    emoji: "📚"
+    description: "编程学习、免费书籍、路线图、面试资料和课程。"
+    examples: ["freeCodeCamp", "developer-roadmap", "coding-interview-university"]
+  - id: games
+    name: "游戏与娱乐"
+    emoji: "🎮"
+    description: "游戏、模拟器、MOD、桌面玩具和有趣的实验项目。"
+    examples: ["Ryujinx", "PrismLauncher", "animeko"]
+  - id: desktop
+    name: "系统与桌面美化"
+    emoji: "🖥️"
+    description: "系统优化、主题、桌面小组件、输入法、终端和文件管理。"
+    examples: ["Hammerspoon", "AutoHotkey", "Files"]
+  - id: collections
+    name: "资源清单与合集"
+    emoji: "🗂️"
+    description: "awesome 清单、免费 API/素材/字体/图标合集，先收藏再挑。"
+    examples: ["awesome", "public-apis", "awesome-selfhosted"]
+  - id: developer
+    name: "开发者基础设施"
+    emoji: "🔧"
+    description: "框架、语言、数据库、部署和开发工具；放最后，不是网站主角。"
+    examples: ["playwright", "hoppscotch", "gitea"]

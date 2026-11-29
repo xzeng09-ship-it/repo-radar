@@ -1,0 +1,19 @@
+---
+import { project, formatNumber } from "../lib/site";
+
+interface Props {
+  category: any;
+}
+const { category } = Astro.props;
+const hot = project(category.weekly_hot);
+---
+
+<a class="category-card" href={`/c/${category.id}`}>
+  <span class="category-icon" aria-hidden="true">{category.emoji}</span>
+  <span class="category-name">{category.name}</span>
+  <p class="category-desc">{category.description}</p>
+  <span class="category-foot">
+    <span class="category-count">{formatNumber(category.count)} 个项目</span>
+    {hot && <span class="category-hot">本周：{hot.name}</span>}
+  </span>
+</a>

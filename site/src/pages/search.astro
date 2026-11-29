@@ -1,0 +1,88 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="搜索"
+  description="搜索 GitHub 开源项目：支持项目名、中文标题、简介和适合人群。"
+  path="/search"
+>
+  <div class="board-head">
+    <p class="kicker">SEARCH / 找工具</p>
+    <h1>搜索项目</h1>
+    <p class="lede">输入项目名，或者你想要的用途，例如“PDF”“网盘”“AI 画图”“记账”。</p>
+  </div>
+  <div class="search-box">
+    <input id="search-input" type="search" placeholder="例如：PDF 转 Word、网盘、AI 画图" autocomplete="off" />
+    <button class="button primary" id="search-button" type="button">搜索</button>
+  </div>
+  <p class="search-hint" id="search-meta">输入关键词开始搜索。</p>
+  <div class="search-results" id="search-results"></div>
+</BaseLayout>
+
+<script>
+  import Fuse from "fuse.js";
+
+  const input = document.getElementById("search-input");
+  const button = document.getElementById("search-button");
+  const meta = document.getElementById("search-meta");
+  const results = document.getElementById("search-results");
+  let fuse = null;
+  let items = [];
+
+  const escapeHtml = (value) =>
+    String(value ?? "").replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;",
+    }[character]));
+
+  async function load() {
+    const response = await fetch("/search-index.json");
+    items = await response.json();
+    fuse = new Fuse(items, {
+      keys: ["full_name", "title_cn", "summary_cn", "audience", "category_name"],
+      threshold: 0.34,
+      ignoreLocation: true,
+    });
+    const query = new URLSearchParams(location.search).get("q") || "";
+    input.value = query;
+    render(query);
+  }
+
+  function render(query) {
+    const cleanQuery = query.trim();
+    if (!cleanQuery) {
+      meta.textContent = "输入关键词开始搜索。";
+      results.innerHTML = "";
+      return;
+    }
+    if (!fuse) return;
+    const found = fuse.search(cleanQuery, { limit: 30 }).map((result) => result.item);
+    meta.textContent = `找到 ${found.length} 个项目`;
+    results.innerHTML = found
+      .map(
+        (item) => `
+          <a class="search-result" href="/r/${escapeHtml(item.slug)}">
+            <h2>${escapeHtml(item.title_cn)}</h2>
+            <p>${escapeHtml(item.summary_cn)}</p>
+            <small>${escapeHtml(item.full_name)} · ${escapeHtml(item.category_name)} · ★ ${Number(item.stars || 0).toLocaleString("zh-CN")} · ${escapeHtml(item.difficulty)}</small>
+          </a>`,
+      )
+      .join("");
+  }
+
+  button?.addEventListener("click", () => {
+    const query = input.value.trim();
+    history.replaceState(null, "", query ? `/search?q=${encodeURIComponent(query)}` : "/search");
+    render(query);
+  });
+  input?.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") button?.click();
+  });
+  load().catch(() => {
+    meta.textContent = "搜索索引加载失败，请刷新页面。";
+  });
+</script>

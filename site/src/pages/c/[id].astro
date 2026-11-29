@@ -1,0 +1,111 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ProjectCard from "../../components/ProjectCard.astro";
+import FilterBar from "../../components/FilterBar.astro";
+import {
+  categories,
+  categoryProjects,
+  formatDate,
+  formatGrowth,
+  projectPath,
+  site,
+} from "../../lib/site";
+
+export function getStaticPaths() {
+  return categories.map((category) => ({
+    params: { id: category.id },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const top = categoryProjects(category.id, "top");
+const weekly = categoryProjects(category.id, "weekly");
+const newest = categoryProjects(category.id, "new");
+const cold = Boolean(category.weekly_cold_start);
+---
+
+<BaseLayout
+  title={`${category.name} - 分类榜`}
+  description={`${category.description} 本周收录 ${category.count} 个项目，包含总榜、飙升榜和新晋项目。`}
+  path={`/c/${category.id}`}
+>
+  <div class="board-head">
+    <p class="kicker">CATEGORY / {category.id.toUpperCase()}</p>
+    <h1>{category.emoji} {category.name}</h1>
+    <p class="lede">{category.description}</p>
+    <div class="board-stats">
+      <span><strong>{category.count}</strong> 个项目</span>
+      <span>本分类更新于 <strong>{formatDate(site.meta.data_date)}</strong></span>
+      {category.weekly_hot && <span>本周最热：<strong>{category.weekly_hot}</strong></span>}
+    </div>
+  </div>
+
+  <p class="notice"><strong>本分类本周概览：</strong>{category.overview}</p>
+
+  <section class="section" aria-labelledby="category-top">
+    <div class="section-head">
+      <div>
+        <p class="kicker">TOP 50</p>
+        <h2 id="category-top">{category.name}总榜</h2>
+      </div>
+      <p class="section-note">按 stars 排序；先看“适合谁”和“上手难度”，再点进详情。</p>
+    </div>
+    <div data-filter-scope>
+      <FilterBar projects={top} />
+      <div class="card-grid">
+        {top.map((item, index) => (
+          <ProjectCard project={item} rank={index + 1} metricKey="stars" />
+        ))}
+      </div>
+      <p class="filter-empty" data-filter-empty hidden>没有符合当前筛选的项目，换一个条件试试。</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="category-weekly">
+    <div class="section-head">
+      <div>
+        <p class="kicker">THIS WEEK</p>
+        <h2 id="category-weekly">本周飙升 Top 10</h2>
+      </div>
+      {cold && <p class="section-note">增长数据积累中；下面先用总 stars 作为参考。</p>}
+    </div>
+    {weekly.length > 0 ? (
+      <ul class="compact-list">
+        {weekly.map((item, index) => (
+          <li class="compact-row">
+            <span class:list={["rank", { top: index < 3 }]}>{String(index + 1).padStart(2, "0")}</span>
+            <div class="compact-main">
+              <a class="compact-title" href={projectPath(item)}>{item.title_cn}</a>
+              <p class="compact-summary">{item.summary_cn}</p>
+            </div>
+            <span class:list={["compact-metric", { cold: item.growth?.week === null }]}>
+              {formatGrowth(item.growth?.week)} / 7 日
+            </span>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <div class="empty-state">本分类还没有进入飙升榜的项目，等几天数据积累后再看。</div>
+    )}
+  </section>
+
+  <section class="section" aria-labelledby="category-new">
+    <div class="section-head">
+      <div>
+        <p class="kicker">NEW THIS WEEK</p>
+        <h2 id="category-new">本周新晋</h2>
+      </div>
+      <p class="section-note">最近 7 天创建、已经进入本分类的项目。</p>
+    </div>
+    {newest.length > 0 ? (
+      <div class="card-grid">
+        {newest.map((item, index) => (
+          <ProjectCard project={item} rank={index + 1} metricKey="created" />
+        ))}
+      </div>
+    ) : (
+      <div class="empty-state">本周没有新晋项目。</div>
+    )}
+  </section>
+</BaseLayout>

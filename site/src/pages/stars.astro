@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BoardPage from "../components/BoardPage.astro";
+import { boardProjects } from "../lib/site";
+
+const total = boardProjects("stars").length;
+const pageCount = Math.max(1, Math.ceil(total / 20));
+---
+
+<BaseLayout
+  title="总榜"
+  description="GitHub 上 stars 最多的 100 个开源项目，按总 stars 排序，分页浏览。"
+  path="/stars"
+>
+  <BoardPage
+    boardKey="stars"
+    title="总榜 Top 100"
+    kicker="05 / ALL STARS"
+    intro="全站 stars 最多的项目，回答“现在最有名的开源项目是什么”。有名不等于适合你，详情页里会写用途和上手难度。"
+    path="/stars"
+    metricKey="stars"
+    page={1}
+    pageCount={pageCount}
+  />
+</BaseLayout>

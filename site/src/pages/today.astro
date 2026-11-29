@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import BoardPage from "../components/BoardPage.astro";
+---
+
+<BaseLayout
+  title="今日热门"
+  description="今天 GitHub 上普通人值得看的开源工具，按今日 star 增长排序；增长数据不足时先按总 stars 展示。"
+  path="/today"
+>
+  <BoardPage
+    boardKey="today"
+    title="今日热门"
+    kicker="01 / TODAY"
+    intro="今天被最多人 star 的新工具。先看一句用途简介，再决定要不要点进仓库。"
+    path="/today"
+    metricKey="today"
+  />
+</BaseLayout>

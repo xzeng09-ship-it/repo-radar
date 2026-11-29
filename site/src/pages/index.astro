@@ -1,0 +1,131 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import CategoryCard from "../components/CategoryCard.astro";
+import {
+  site,
+  categories,
+  board,
+  boardProjects,
+  formatNumber,
+  formatGrowth,
+  formatDate,
+  projectPath,
+  categoryName,
+} from "../lib/site";
+
+const today = boardProjects("today").slice(0, 8);
+const weekly = boardProjects("weekly").slice(0, 5);
+const visibleCategories = categories.filter((category) => category.count > 0);
+const cold = Boolean(board("today")?.cold_start || site.meta.cold_start);
+---
+
+<BaseLayout path="/">
+  <section class="hero">
+    <p class="kicker">每天更新 · {formatDate(site.meta.data_date)}</p>
+    <h1>GitHub 上，<br /><span class="accent">今天有什么好用的？</span></h1>
+    <p class="lede">
+      面向不写代码的人，挑出能真正解决问题的开源工具。
+      每个项目用一两句话说明它帮你做什么，再按用途分类，不用先懂技术名词。
+    </p>
+    <div class="daily-line">
+      <span aria-hidden="true">◉</span>
+      <span><strong>今日一句话：</strong>{site.daily_line}</span>
+    </div>
+    <div class="stats">
+      <span><strong>{formatNumber(site.meta.stats.projects)}</strong> 个项目</span>
+      <span><strong>{formatNumber(site.meta.stats.categories)}</strong> 个用途分类</span>
+      <span><strong>{formatNumber(site.meta.stats.today)}</strong> 个今日热门</span>
+      <span>更新于 {formatDate(site.meta.data_date)}</span>
+    </div>
+    <div class="hero-actions">
+      <a class="button primary" href="/today">看今日热门</a>
+      <a class="button" href="/categories">按用途找工具</a>
+      <a class="button" href="/stars">总榜 Top 100</a>
+    </div>
+  </section>
+
+  {cold && (
+    <p class="notice">
+      <strong>冷启动阶段：</strong>这是第一批快照，增长数据会显示“数据积累中”。
+      连续采集约 7 天后，今日/7 日/30 日榜会逐渐有完整的趋势。
+    </p>
+  )}
+
+  <section class="section no-border" aria-labelledby="today-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">01 / TODAY</p>
+        <h2 id="today-title">今日热门</h2>
+      </div>
+      <a class="section-link" href="/today">全部今日热门 →</a>
+    </div>
+    <div class="card-grid">
+      {today.map((item, index) => (
+        <ProjectCard project={item} rank={index + 1} metricKey="today" />
+      ))}
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="weekly-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">02 / MOVERS</p>
+        <h2 id="weekly-title">7 日飙升</h2>
+      </div>
+      <a class="section-link" href="/weekly">完整飙升榜 →</a>
+    </div>
+    <ul class="compact-list">
+      {weekly.map((item, index) => (
+        <li class="compact-row">
+          <span class:list={["rank", { top: index < 3 }]}>{String(index + 1).padStart(2, "0")}</span>
+          <div class="compact-main">
+            <a class="compact-title" href={projectPath(item)}>{item.title_cn}</a>
+            <p class="compact-summary">{item.summary_cn}</p>
+            <div class="card-meta">
+              <span>{item.full_name}</span>
+              {item.language && <span>{item.language}</span>}
+              <span class="chip category">{categoryName(item.category)}</span>
+            </div>
+          </div>
+          <span class:list={["compact-metric", { cold: item.growth?.week === null }]}>
+            {formatGrowth(item.growth?.week)} / 7 日
+          </span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="categories-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">03 / BY USE</p>
+        <h2 id="categories-title">按用途找工具</h2>
+      </div>
+      <a class="section-link" href="/categories">全部分类 →</a>
+    </div>
+    <div class="category-grid">
+      {visibleCategories.map((category) => <CategoryCard category={category} />)}
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-title">
+    <div class="section-head">
+      <div>
+        <p class="kicker">04 / HOW TO READ</p>
+        <h2 id="how-title">怎么用这份榜单</h2>
+      </div>
+    </div>
+    <div class="prose">
+      <p>
+        先按“我想做什么”找分类，比如“把 PDF 转成 Word”去办公小工具，
+        “搭一个自己的相册”去自建服务。每个项目都标了适合谁和上手难度；
+        点进详情页可以看 Stars 趋势和 GitHub 原链接。
+      </p>
+      <p>
+        榜单只是发现入口，不是质量背书。项目简介由 AI 辅助生成，
+        可能有误；下载或部署前请点开仓库 README、issue 和许可证确认。
+      </p>
+    </div>
+  </section>
+</BaseLayout>
