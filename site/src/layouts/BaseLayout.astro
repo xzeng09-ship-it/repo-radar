@@ -24,7 +24,7 @@ const pageTitle = title
 const image = `${siteUrl}${site.meta.og_image || "/og.svg"}`;
 const nav = [
   ["/", "首页"],
-  ["/today", "今日热门"],
+  ["/today", "今日新增"],
   ["/weekly", "7 日飙升"],
   ["/monthly", "30 日趋势"],
   ["/stars", "总榜"],
@@ -79,7 +79,7 @@ const isActive = (href: string) =>
           <span class="brand-mark" aria-hidden="true">◎</span>
           <span>
             <span class="brand-name">{site.meta.short_name}</span>
-            <span class="brand-sub">OPEN SOURCE RADAR</span>
+            <span class="brand-sub">GITHUB RADAR</span>
           </span>
         </a>
         <nav class="site-nav" aria-label="主导航">
@@ -101,10 +101,6 @@ const isActive = (href: string) =>
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <p>
-          数据来自 GitHub API；项目简介由 AI 辅助生成，可能有误。
-          项目版权归原作者。
-        </p>
         <p>
           <a href="/about">数据与算法</a>
           <a href="/rss.xml">RSS</a>

@@ -5,7 +5,7 @@ import { site, formatDate } from "../lib/site";
 
 <BaseLayout
   title="关于"
-  description="开源好物雷达的数据来源、榜单算法、AI 摘要说明和更新方式。"
+  description="GitHub雷达的数据来源、榜单算法、AI 摘要说明和更新方式。"
   path="/about"
 >
   <article class="prose">
@@ -26,7 +26,7 @@ import { site, formatDate } from "../lib/site";
 
     <h2>榜单怎么排</h2>
     <ul>
-      <li><strong>今日热门</strong>：按最近一次快照的 star 增量排序；数据不足时先按总 stars 展示。</li>
+      <li><strong>今日新增</strong>：最近 24 小时创建、stars 至少 5 个且有说明或 README 的新项目；少于 10 个时自动放宽到 48 小时。</li>
       <li><strong>7 日飙升 / 30 日趋势</strong>：分别用 7 天、30 天前的快照计算增长。</li>
       <li><strong>总榜</strong>：按当前 stars 排序，展示前 100 个。</li>
       <li><strong>分类榜</strong>：每个项目选 1 个主分类和最多 2 个次分类，按用途而不是编程语言划分。</li>

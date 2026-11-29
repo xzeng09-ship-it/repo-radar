@@ -36,7 +36,7 @@ export const GET: APIRoute = () => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${escapeXml(site.meta.site_name)} · 今日热门 / 7 日飙升</title>
+    <title>${escapeXml(site.meta.site_name)} · 今日新增 / 7 日飙升</title>
     <link>${escapeXml(base)}</link>
     <description>${escapeXml(site.meta.description)}</description>
     <language>zh-cn</language>

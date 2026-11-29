@@ -4,16 +4,16 @@ import BoardPage from "../components/BoardPage.astro";
 ---
 
 <BaseLayout
-  title="今日热门"
-  description="今天 GitHub 上普通人值得看的开源工具，按今日 star 增长排序；增长数据不足时先按总 stars 展示。"
+  title="今日新增"
+  description="最近 24 小时新创建的 GitHub 开源项目，按 stars 排序；数量不足时会自动放宽到 48 小时。"
   path="/today"
 >
   <BoardPage
     boardKey="today"
-    title="今日热门"
-    kicker="01 / TODAY"
-    intro="今天被最多人 star 的新工具。先看一句用途简介，再决定要不要点进仓库。"
+    title="今日新增"
+    kicker="01 / NEW TODAY"
+    intro="过去 24 小时新创建、stars 至少 5 个，并且有说明或 README 的项目。低于 10 个时会自动放宽到 48 小时。"
     path="/today"
-    metricKey="today"
+    metricKey="stars"
   />
 </BaseLayout>

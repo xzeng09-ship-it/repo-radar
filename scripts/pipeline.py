@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -44,6 +45,7 @@ SUMMARY_PATH = DATA_DIR / "summaries.json"
 API = "https://api.github.com"
 USER_AGENT = "repo-radar-site/1.0"
 UTC = timezone.utc
+BEIJING = timezone(timedelta(hours=8))
 
 
 # ---------------------------------------------------------------------------
@@ -161,6 +163,42 @@ def parse_date(value: str | None, fallback: date) -> date:
         raise ValueError(f"invalid date: {value}") from exc
 
 
+def parse_created(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=UTC)
+
+
+def log_anomalies(projects: list[dict[str, Any]], now_local: datetime) -> None:
+    """Log suspicious star/fork patterns; never silently remove a project."""
+    for project in projects:
+        created = parse_created(project.get("created_at"))
+        age_days = max(1, (now_local - created).days) if created else 0
+        stars = int(project.get("stars") or 0)
+        forks = int(project.get("forks") or 0)
+        ratio = forks / stars if stars else 0.0
+        stars_per_day = stars / age_days if age_days else stars
+        reasons = []
+        if stars >= 100_000 and age_days < 365:
+            reasons.append(f"stars={stars:,}/age={age_days}d")
+        if stars >= 1_000 and ratio > 0.5:
+            reasons.append(f"forks/stars={ratio:.2f}")
+        if age_days and stars_per_day > 2_000:
+            reasons.append(f"stars_per_day={stars_per_day:.0f}")
+        if reasons:
+            print(
+                "[anomaly] "
+                + project["full_name"]
+                + " · "
+                + " · ".join(reasons)
+                + " (保留，未静默过滤)"
+            )
+
+
 # ---------------------------------------------------------------------------
 # GitHub
 # ---------------------------------------------------------------------------
@@ -218,17 +256,104 @@ class GitHub:
         return items if isinstance(items, list) else []
 
     def readme(self, full_name: str, max_chars: int) -> str:
-        payload = self._get(f"/repos/{full_name}/readme")
-        if not isinstance(payload, dict):
-            return ""
-        content = payload.get("content")
-        if not content:
-            return ""
-        try:
-            raw = base64.b64decode(content).decode("utf-8", errors="replace")
-        except (ValueError, TypeError):
-            return ""
-        return clean(raw, max_chars)
+        """Thread-safe README fetch used by the concurrent pre-pass."""
+        headers = dict(self.session.headers)
+        url = f"{API}/repos/{full_name}/readme"
+        for attempt in range(3):
+            try:
+                response = requests.get(url, headers=headers, timeout=self.timeout)
+            except requests.RequestException:
+                time.sleep(2 ** attempt)
+                continue
+            if response.status_code in (403, 429):
+                wait = int(response.headers.get("Retry-After") or (2 ** attempt * 3))
+                time.sleep(min(wait, 30))
+                continue
+            if response.status_code == 404:
+                return ""
+            if response.status_code >= 500:
+                time.sleep(2 ** attempt)
+                continue
+            if response.status_code != 200:
+                return ""
+            try:
+                payload = response.json()
+                content = payload.get("content")
+                if not content:
+                    return ""
+                return clean(
+                    base64.b64decode(content).decode("utf-8", errors="replace"),
+                    max_chars,
+                )
+            except (ValueError, TypeError, KeyError):
+                return ""
+        return ""
+
+
+def fetch_readmes(
+    github: GitHub,
+    projects: list[dict[str, Any]],
+    max_chars: int,
+    workers: int,
+) -> dict[str, str]:
+    """Fetch README excerpts concurrently; one failure never stops the build."""
+    todo = [project for project in projects if not project.get("readme_excerpt")]
+    if not todo or not github.token:
+        return {}
+    output: dict[str, str] = {}
+    done = 0
+    with ThreadPoolExecutor(max_workers=max(1, int(workers))) as pool:
+        futures = {
+            pool.submit(github.readme, project["full_name"], max_chars): project
+            for project in todo
+        }
+        for future in as_completed(futures):
+            project = futures[future]
+            try:
+                output[project["full_name"]] = future.result()
+            except Exception as exc:  # noqa: BLE001
+                print(f"[readme] skipped {project['full_name']}: {type(exc).__name__}")
+                output[project["full_name"]] = ""
+            done += 1
+            if done % 100 == 0 or done == len(todo):
+                print(f"[readme] fetched {done}/{len(todo)}")
+    return output
+
+
+def fetch_today_new(
+    github: GitHub,
+    github_config: dict[str, Any],
+    data_config: dict[str, Any],
+    filters: dict[str, Any],
+    now_local: datetime,
+) -> list[dict[str, Any]]:
+    """Fetch a 48h pool; the site selects 24h or 48h after counting."""
+    min_stars = int(data_config.get("today_min_stars") or 5)
+    fallback_hours = int(data_config.get("today_fallback_hours") or 48)
+    cutoff = now_local - timedelta(hours=fallback_hours)
+    query = (
+        f"created:>={cutoff.date().isoformat()} stars:>={min_stars} "
+        "fork:false archived:false"
+    )
+    print(f"[github] search today {query}")
+    try:
+        items = github.search(query, int(github_config.get("per_page") or 100))
+    except Exception as exc:
+        print(f"[github] today query failed: {type(exc).__name__}")
+        return []
+    projects: list[dict[str, Any]] = []
+    for raw in items:
+        project = normalize_project(raw)
+        if not project or project["is_fork"] or project["archived"]:
+            continue
+        if project["stars"] < min_stars or is_blocked(project, filters):
+            continue
+        created = parse_created(project.get("created_at"))
+        if not created or created < cutoff:
+            continue
+        projects.append(project)
+    projects.sort(key=lambda project: (project["stars"], project["full_name"]), reverse=True)
+    return projects
 
 
 def fetch_candidates(
@@ -238,6 +363,7 @@ def fetch_candidates(
     filters: dict[str, Any],
     limit: int,
     data_date: date,
+    now_local: datetime,
 ) -> list[dict[str, Any]]:
     per_page = int(data_config.get("per_page") or 100)
     ranges = site_config.get("search_ranges") or []
@@ -245,18 +371,21 @@ def fetch_candidates(
     new_target = max(1, limit - top_target)
     collected: dict[str, dict[str, Any]] = {}
 
-    def add_items(items: list[dict[str, Any]]) -> None:
+    def add_items(items: list[dict[str, Any]], min_stars: int | None = None) -> None:
+        threshold = int(filters.get("min_stars") or 0) if min_stars is None else min_stars
         for raw in items:
             project = normalize_project(raw)
             if not project:
                 continue
             if project["is_fork"] or project["archived"]:
                 continue
-            if project["stars"] < int(filters.get("min_stars") or 0):
+            if project["stars"] < threshold:
                 continue
             if is_blocked(project, filters):
                 continue
-            collected[project["full_name"]] = project
+            # GitHub names are case-insensitive; use a canonical key so
+            # overlapping search ranges cannot create duplicate cards.
+            collected[project["full_name"].casefold()] = project
 
     for query in ranges:
         full_query = f"{query} fork:false archived:false"
@@ -270,7 +399,7 @@ def fetch_candidates(
 
     top_sorted = sorted(collected.values(), key=lambda item: item["stars"], reverse=True)
     top_sorted = top_sorted[:top_target]
-    collected = {project["full_name"]: project for project in top_sorted}
+    collected = {project["full_name"].casefold(): project for project in top_sorted}
 
     new_cutoff = data_date - timedelta(days=int(site_config.get("new_query_days") or 30))
     new_query = f"created:>={new_cutoff.isoformat()} stars:>=100 fork:false archived:false"
@@ -284,18 +413,39 @@ def fetch_candidates(
         key=lambda item: (item["created_at"], item["stars"]),
         reverse=True,
     )[:new_target]
-    for project in new_sorted:
-        collected.setdefault(project["full_name"], project)
 
-    result = sorted(collected.values(), key=lambda item: item["stars"], reverse=True)
-    if len(result) < limit:
-        # Fill with the freshest remaining search results, if any.
-        for project in sorted(collected.values(), key=lambda item: item["pushed_at"], reverse=True):
-            if len(result) >= limit:
-                break
-            if project["full_name"] not in {item["full_name"] for item in result}:
-                result.append(project)
-    return result[:limit]
+    today_projects = fetch_today_new(
+        github, site_config, data_config, filters, now_local
+    )
+    # On a 20-project smoke run, reserve a few slots for today's new projects
+    # without dropping the star top list. On a full run, keep all today items.
+    today_cap = (
+        max(1, limit // 4)
+        if limit < 100
+        else len(today_projects)
+    )
+    today_selected = today_projects[:today_cap]
+    result: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for project in today_selected:
+        key = project["full_name"].casefold()
+        if key not in seen:
+            seen.add(key)
+            result.append(project)
+    star_pool = sorted(
+        list(collected.values()) + new_sorted,
+        key=lambda item: (item["stars"], item["full_name"]),
+        reverse=True,
+    )
+    for project in star_pool:
+        key = project["full_name"].casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        result.append(project)
+        if len(result) >= max(limit, len(today_selected)):
+            break
+    return result[: max(limit, len(today_selected))]
 
 
 # ---------------------------------------------------------------------------
@@ -448,6 +598,23 @@ def load_summary_cache() -> dict[str, dict[str, Any]]:
     return payload if isinstance(payload, dict) else {}
 
 
+def clean_summary_cache(cache: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Drop old provider/fallback entries so they cannot fossilize."""
+    cleaned: dict[str, dict[str, Any]] = {}
+    for full_name, entry in cache.items():
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("provider") != "deepseek" or not entry.get("llm_success"):
+            continue
+        if not str(entry.get("model") or "").startswith("deepseek"):
+            continue
+        cleaned[full_name] = entry
+    removed = len(cache) - len(cleaned)
+    if removed:
+        print(f"[cache] removed {removed} old/fallback entries")
+    return cleaned
+
+
 def write_summary_cache(cache: dict[str, dict[str, Any]]) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     tmp = SUMMARY_PATH.with_suffix(".json.tmp")
@@ -457,7 +624,9 @@ def write_summary_cache(cache: dict[str, dict[str, Any]]) -> None:
 
 def valid_cached(entry: dict[str, Any], category_ids: set[str]) -> bool:
     return bool(
-        entry.get("title_cn")
+        entry.get("provider") == "deepseek"
+        and entry.get("llm_success")
+        and entry.get("title_cn")
         and entry.get("summary_cn")
         and entry.get("audience")
         and entry.get("difficulty")
@@ -473,22 +642,31 @@ def enrich_projects(
     data_config: dict[str, Any],
     *,
     mock: bool,
+    model_name: str = "",
+    max_calls: int = 80,
 ) -> tuple[SummaryClient, dict[str, int]]:
-    cache = load_summary_cache()
+    cache = clean_summary_cache(load_summary_cache())
     category_ids = set(category_defs)
     need: list[dict[str, Any]] = []
-    sources: dict[str, int] = {"cache": 0, "llm": 0, "fallback": 0}
+    sources: dict[str, int] = {
+        "cache": 0,
+        "llm": 0,
+        "fallback": 0,
+        "failed": 0,
+        "limited": 0,
+    }
+    if not mock:
+        readmes = fetch_readmes(
+            github,
+            projects,
+            int(data_config.get("readme_chars") or 3000),
+            int(data_config.get("readme_concurrency") or 8),
+        )
+        for project in projects:
+            if project["full_name"] in readmes:
+                project["readme_excerpt"] = readmes[project["full_name"]]
     for project in projects:
         readme = project.get("readme_excerpt") or ""
-        if not mock and not readme and github.token:
-            try:
-                readme = github.readme(
-                    project["full_name"],
-                    int(data_config.get("readme_chars") or 4000),
-                )
-                project["readme_excerpt"] = readme
-            except Exception as exc:  # noqa: BLE001
-                print(f"[readme] skipped {project['full_name']}: {type(exc).__name__}")
         description = project.get("description") or ""
         description_digest = text_hash(description)
         readme_digest = text_hash(readme)
@@ -508,28 +686,61 @@ def enrich_projects(
                 "secondary_categories",
                 "low_confidence",
                 "model",
+                "provider",
             ):
                 project[key] = entry.get(key)
             sources["cache"] += 1
         else:
             need.append(project)
 
-    client = SummaryClient(llm_config, category_defs, mock=mock)
     max_summaries = max(0, int(data_config.get("max_summaries") or len(need)))
-    generated = client.summaries_for(need[:max_summaries])
+    attempted = need[:max_summaries]
+    batch_size = max(1, int(llm_config.get("batch_size") or 8))
+    estimated_input = sum(
+        max(
+            200,
+            (
+                len(project.get("description") or "")
+                + len(" ".join(project.get("topics") or []))
+                + min(len(project.get("readme_excerpt") or ""), 3000)
+            )
+            // 3,
+        )
+        for project in attempted
+    )
+    print(
+        "[estimate] "
+        + f"need={len(need)} attempted={len(attempted)} "
+        + f"batches≈{math.ceil(len(attempted) / batch_size) if attempted else 0} "
+        + f"input_tokens≈{estimated_input} "
+        + f"output_tokens≈{len(attempted) * 120} "
+        + f"max_calls={max_calls}"
+    )
+
+    client = SummaryClient(
+        llm_config,
+        category_defs,
+        mock=mock,
+        model_name=model_name,
+        max_calls=max_calls,
+    )
+    generated = client.summaries_for(attempted)
+    attempted_ids = {project["full_name"] for project in attempted}
     for project in need:
         fields = generated.get(project["full_name"])
-        if not fields:
+        if fields and fields.get("provider") == "deepseek":
+            sources["llm"] += 1
+        else:
             fields = heuristic_summary(project, category_defs)
             sources["fallback"] += 1
-        else:
-            sources[
-                "llm" if fields.get("model") != "heuristic-fallback" else "fallback"
-            ] += 1
+            if project["full_name"] in attempted_ids and project["full_name"] not in client.limited_names:
+                sources["failed"] += 1
+            else:
+                sources["limited"] += 1
         project.update(fields)
         if (
             not mock
-            and fields.get("model") != "heuristic-fallback"
+            and fields.get("provider") == "deepseek"
             and fields.get("model")
         ):
             cache[project["full_name"]] = {
@@ -546,8 +757,10 @@ def enrich_projects(
                         "secondary_categories",
                         "low_confidence",
                         "model",
+                        "provider",
                     )
                 },
+                "llm_success": True,
                 "updated_at": now_iso(),
             }
     if not mock:
@@ -627,6 +840,39 @@ def category_payload(
     }
 
 
+def select_today_new(
+    projects: list[dict[str, Any]],
+    data_config: dict[str, Any],
+    now_local: datetime,
+) -> tuple[list[dict[str, Any]], int, int]:
+    """Select projects created in the last 24h; widen to 48h if sparse."""
+    min_count = max(1, int(data_config.get("today_min_count") or 10))
+    min_stars = int(data_config.get("today_min_stars") or 5)
+    window = int(data_config.get("today_window_hours") or 24)
+    fallback = int(data_config.get("today_fallback_hours") or 48)
+    for hours in (window, fallback):
+        cutoff = now_local - timedelta(hours=hours)
+        candidates = []
+        for project in projects:
+            created = parse_created(project.get("created_at"))
+            if not created or created < cutoff:
+                continue
+            if int(project.get("stars") or 0) < min_stars:
+                continue
+            if not (project.get("description") or "").strip() and not (
+                project.get("readme_excerpt") or ""
+            ).strip():
+                continue
+            candidates.append(project)
+        candidates.sort(
+            key=lambda project: (project["stars"], project["full_name"]),
+            reverse=True,
+        )
+        if len(candidates) >= min_count or hours == fallback:
+            return candidates, hours, len(candidates)
+    return [], fallback, 0
+
+
 def build_site_data(
     projects: list[dict[str, Any]],
     categories: list[dict[str, Any]],
@@ -635,6 +881,7 @@ def build_site_data(
     client: SummaryClient,
     data_date: date,
     llm_sources: dict[str, int],
+    now_local: datetime,
 ) -> dict[str, Any]:
     # Growth and chart history are attached before boards are built.
     snapshots = load_snapshots()
@@ -660,8 +907,9 @@ def build_site_data(
         )
 
     stars = sorted(projects, key=lambda project: (project["stars"], project["full_name"]), reverse=True)[:100]
-    today, today_cold = sorted_by_growth(projects, "today")
-    today = today[:50]
+    today, today_window_hours, today_count = select_today_new(
+        projects, data_config, now_local
+    )
     weekly, weekly_cold = sorted_by_growth(projects, "week")
     weekly = weekly[:50]
     monthly, monthly_cold = sorted_by_growth(projects, "month")
@@ -686,6 +934,7 @@ def build_site_data(
     )
     overview_context = {
         "total": len(projects),
+        "today_count": today_count,
         "hot_category": hot_category["name"] if hot_category else "多个分类",
     }
     project_lookup = {project["full_name"]: project for project in projects}
@@ -741,11 +990,12 @@ def build_site_data(
     }
     boards = {
         "today": {
-            "title": "今日热门",
+            "title": "今日新增",
             "path": "/today",
             "items": [project["full_name"] for project in today],
-            "cold_start": today_cold,
-            "metric": "today",
+            "cold_start": today_count == 0,
+            "window_hours": today_window_hours,
+            "metric": "stars",
         },
         "weekly": {
             "title": "7 日飙升",
@@ -823,7 +1073,7 @@ def write_site_files(site_data: dict[str, Any]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build GitHub tools radar data and site")
     parser.add_argument("--limit", type=int, default=0, help="max candidates to process")
-    parser.add_argument("--mock", action="store_true", help="never call Anthropic; use fallback summaries")
+    parser.add_argument("--mock", action="store_true", help="never call DeepSeek; use fallback summaries")
     parser.add_argument("--fixture", help="read projects from a local JSON fixture instead of GitHub")
     parser.add_argument("--date", help="snapshot date (YYYY-MM-DD); defaults to UTC today")
     args = parser.parse_args()
@@ -832,11 +1082,17 @@ def main() -> int:
     site_root, categories, filters = load_config()
     site_config = dict(site_root.get("site") or {})
     site_config["url"] = site_root.get("SITE_URL") or site_config.get("url") or ""
+    site_config["name"] = site_root.get("SITE_NAME") or site_config.get("name") or "GitHub雷达"
+    site_config["short_name"] = site_config["name"]
+    site_config["author"] = site_config.get("author") or site_config["name"]
     data_config = site_root.get("data") or {}
     github_config = site_root.get("github") or {}
     llm_config = site_root.get("llm") or {}
+    deepseek_model = site_root.get("DEEPSEEK_MODEL") or "deepseek-flash"
+    max_llm_calls = int(site_root.get("MAX_LLM_CALLS_PER_DAY") or 80)
     data_date = parse_date(args.date, datetime.now(UTC).date())
-    limit = int(args.limit or data_config.get("max_candidates") or 240)
+    now_local = datetime.now(BEIJING)
+    limit = int(args.limit or data_config.get("max_candidates") or 500)
     token = os.getenv(str(github_config.get("token_env") or "GITHUB_TOKEN"))
     github = GitHub(token, int(github_config.get("timeout") or 30))
 
@@ -862,7 +1118,7 @@ def main() -> int:
             print("[github] no GITHUB_TOKEN: anonymous limits; use a token for full runs")
         try:
             projects = fetch_candidates(
-                github, github_config, data_config, filters, limit, data_date
+                github, github_config, data_config, filters, limit, data_date, now_local
             )
         except Exception as exc:  # noqa: BLE001
             print(f"[github] fetch failed: {type(exc).__name__}: {exc}")
@@ -877,6 +1133,7 @@ def main() -> int:
         print("[data] no candidates; keeping the previous site data")
         return 1
 
+    log_anomalies(projects, now_local)
     write_snapshot(projects, data_date)
     prune_snapshots(
         int(data_config.get("snapshot_keep_days") or 90), data_date
@@ -892,7 +1149,26 @@ def main() -> int:
         github,
         data_config,
         mock=args.mock,
+        model_name=deepseek_model,
+        max_calls=max_llm_calls,
     )
+    tracker = client.tracker.as_dict()
+    print(
+        "[llm] "
+        + f"calls={tracker['calls']} prompt_tokens={tracker['prompt_tokens']} "
+        + f"completion_tokens={tracker['completion_tokens']} "
+        + f"total_tokens={tracker['total_tokens']} "
+        + f"success={tracker['succeeded_projects']} failed={tracker['failed_projects']} "
+        + f"limited={tracker['limited_projects']} "
+        + f"failure_rate={tracker['failure_rate']:.2%}"
+    )
+    threshold = float(llm_config.get("failure_threshold") or 0.20)
+    if not args.mock and tracker["failed_projects"] and tracker["failure_rate"] > threshold:
+        print(
+            f"[llm] failure_rate {tracker['failure_rate']:.1%} > {threshold:.0%}; "
+            "aborting before site write to keep the previous online version"
+        )
+        return 2
     site_data = build_site_data(
         projects,
         categories,
@@ -901,21 +1177,21 @@ def main() -> int:
         client,
         data_date,
         sources,
+        now_local,
     )
+    if not args.mock and client.tracker.overview_failed:
+        print("[llm] overview fallback detected; aborting before site write")
+        return 2
     write_site_files(site_data)
 
-    tracker = client.tracker.as_dict()
-    print(
-        "[llm] "
-        + f"calls={tracker['calls']} input_tokens={tracker['input_tokens']} "
-        + f"output_tokens={tracker['output_tokens']} est_usd=${tracker['estimated_usd']:.4f}"
-    )
     print(
         "[data] "
         + f"projects={len(site_data['projects'])} "
         + f"categories={len(site_data['categories'])} "
         + f"cold_start={site_data['meta']['cold_start']} "
-        + f"cache={sources['cache']} llm={sources['llm']} fallback={sources['fallback']}"
+        + f"cache={sources['cache']} llm={sources['llm']} "
+        + f"fallback={sources['fallback']} failed={sources['failed']} "
+        + f"limited={sources['limited']}"
     )
     print(f"[site] {SITE_DATA_DIR / 'site.json'}")
     print(f"[site] {SITE_PUBLIC_DIR / 'search-index.json'}")

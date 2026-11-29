@@ -1,26 +1,34 @@
 # Change this one value after Cloudflare Pages gives you a project URL or domain.
 SITE_URL: "https://repo-radar-3vj.pages.dev"
 
+# One brand name for header, title, OG, RSS, about and README.
+SITE_NAME: "GitHub雷达"
+DEEPSEEK_MODEL: "deepseek-flash"
+MAX_LLM_CALLS_PER_DAY: 80
+
 site:
-  name: "开源好物雷达"
-  short_name: "好物雷达"
-  description: "用普通人看得懂的话，发现 GitHub 上真正有用的工具。"
+  description: "GitHub雷达每天整理 GitHub 上真正有用的开源工具，按普通人用途分类，用一两句话说明能解决什么问题。"
   language: "zh-CN"
-  author: "repo-radar"
+  author: "GitHub雷达"
   timezone: "Asia/Shanghai"
   og_image: "/og.svg"
 
 data:
-  max_candidates: 240
-  max_summaries: 180
+  max_candidates: 500
+  max_summaries: 500
   stars_page_size: 20
   category_top: 50
   weekly_top: 10
   new_top: 20
   new_days: 30
   week_new_days: 7
+  today_window_hours: 24
+  today_fallback_hours: 48
+  today_min_stars: 5
+  today_min_count: 10
   min_stars: 100
-  readme_chars: 4000
+  readme_chars: 3000
+  readme_concurrency: 8
   snapshot_keep_days: 90
 
 github:
@@ -37,11 +45,13 @@ github:
   new_query_days: 30
 
 llm:
-  # Cheap, capable model. Override with ANTHROPIC_MODEL if needed.
-  model: "claude-haiku-5-5"
+  # DeepSeek OpenAI-compatible API. Override with DEEPSEEK_MODEL env if needed.
+  base_url: "https://api.deepseek.com"
+  # JSON extraction does not need chain-of-thought; disabled is faster/cheaper.
+  thinking: false
   batch_size: 8
-  max_calls: 24
-  max_output_tokens: 2500
-  # Used only for cost estimates in the log.
-  input_usd_per_million: 1.00
-  output_usd_per_million: 5.00
+  max_output_tokens: 4000
+  request_timeout: 90
+  max_retries: 5
+  retry_base_seconds: 2
+  failure_threshold: 0.20

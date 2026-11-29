@@ -1,10 +1,10 @@
-# 开源好物雷达
+# GitHub雷达
 
 面向普通人的 GitHub 开源工具榜：每天采集、生成 1–2 句中文用途简介，按“我想做什么”分类，输出带独立域名、可被搜索引擎收录的静态网站。
 
 - 站点：Astro 静态站，部署到 Cloudflare Pages
 - 数据：Python 脚本 + GitHub Search API
-- 摘要与分类：Anthropic API；无 key 时自动回退到保守描述
+- 摘要与分类：DeepSeek API（OpenAI 兼容接口）；失败时可见回退，但失败率过高会让构建失败
 - 每日任务：GitHub Actions，北京时间约 08:00；也支持手动触发
 - 站点域名只从 `config/site.yaml` 顶层的 `SITE_URL` 读取
 
@@ -12,12 +12,12 @@
 
 ```text
 config/
-  site.yaml          站点地址、抓取数量、LLM 模型和调用上限
+  site.yaml          站点地址、SITE_NAME、DEEPSEEK_MODEL、抓取数量、调用上限
   categories.yaml    14 个稳定分类 id、中文名、emoji、说明
   filters.yaml       内容过滤和最低 stars
 scripts/
   pipeline.py        GitHub 抓取、快照、摘要、分类、生成站点 JSON
-  llm_client.py      Anthropic 调用、schema 校验、重试、mock/回退
+  llm_client.py      DeepSeek 调用、JSON 输出、schema 校验、指数退避、mock/回退
   check_links.py     构建后检查站内链接
 data/
   snapshots/         每日快照，保留 90 天明细
@@ -83,7 +83,7 @@ python -m http.server 4321 -d site/dist
 
 ```text
 GITHUB_TOKEN=ghp_xxx
-ANTHROPIC_API_KEY=sk-ant-xxx
+DEEPSEEK_API_KEY=sk-xxx
 ```
 
 然后：
@@ -92,13 +92,13 @@ ANTHROPIC_API_KEY=sk-ant-xxx
 make daily
 ```
 
-`make daily` 会处理最多 240 个候选项目、生成真实摘要、构建站点并检查链接。没有 `ANTHROPIC_API_KEY` 时会自动使用保守回退摘要，不会中断构建。
+`make daily` 会处理最多 500 个候选项目、生成真实摘要、构建站点并检查链接。生产构建必须有 `DEEPSEEK_API_KEY`；LLM 失败率超过 20% 时构建会报错，保留上一版线上内容。
 
 ## 站点页面
 
 ```text
 /                 首页
-/today            今日热门
+/today            今日新增（最近 24h 创建，稀疏时放宽到 48h）
 /weekly           7 日飙升
 /monthly          30 日趋势
 /stars            总榜 Top 100（每页 20 个）
@@ -109,7 +109,7 @@ make daily
 /r/<owner>--<repo> 项目详情
 /search           前端静态搜索
 /about            数据来源、算法和 AI 说明
-/rss.xml          今日热门 + 7 日飙升 RSS
+/rss.xml          今日新增 + 7 日飙升 RSS
 /sitemap.xml
 /robots.txt
 /404.html
@@ -125,13 +125,18 @@ make daily
 - `name`、`emoji`、`description` 可以改；
 - 新增分类后，同时把关键词补到 `scripts/llm_client.py` 的 `CATEGORY_RULES`，这样没有 API key 的 mock/回退也能分到新类。
 
-数量在 `config/site.yaml`：
+主要配置在 `config/site.yaml`：
 
-- `data.max_candidates`：每次最多处理多少候选；
-- `data.max_summaries`：本次最多送入 LLM 的项目数；超出的项目使用保守回退；
+- `SITE_NAME`：全站品牌名（header、title、OG、RSS、about 一处生效）；
+- `DEEPSEEK_MODEL`：默认 `deepseek-flash`；
+- `MAX_LLM_CALLS_PER_DAY`：每日 LLM 调用硬上限，默认 80；
+- `data.max_candidates`：本次候选池上限，默认 500；
+- `data.max_summaries`：本次最多送入 LLM 的项目数，默认 500；
+- `data.today_window_hours` / `today_fallback_hours`：今日新增窗口 24h，稀疏时放宽到 48h；
+- `data.today_min_stars` / `today_min_count`：今日新增最低 stars 5，最低展示数 10；
 - `data.category_top` / `weekly_top` / `new_top`：分类页数量；
-- `llm.max_calls`：每日 LLM 调用硬上限；
-- `llm.batch_size`：每批项目数。
+- `llm.batch_size` / `max_retries` / `failure_threshold`：批大小、退避重试、失败率阈值；
+- `data.readme_concurrency`：并发读取 README 的线程数，默认 8。
 
 过滤规则在 `config/filters.yaml`，支持关键词、topics、owner 和最低 stars。
 
@@ -171,7 +176,9 @@ GitHub 仓库 → **Settings** → **Secrets and variables** → **Actions** →
 | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | 上一步创建的 token |
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare 右侧 Account ID |
-| `ANTHROPIC_API_KEY` | https://console.anthropic.com → API Keys |
+| `DEEPSEEK_API_KEY` | https://platform.deepseek.com → API Keys → Create API Key |
+
+DeepSeek key 的获取路径：登录 DeepSeek 开放平台 → **API Keys** → **Create API Key** → 复制 `sk-...`。它只显示一次；不要发到聊天或提交到仓库。
 
 `GITHUB_TOKEN` 不需要手动创建：GitHub Actions 每次运行会提供临时 token；工作流里用 `secrets.GITHUB_TOKEN` 调用 GitHub API。不要把自己的长期 token 提交进仓库。
 
@@ -179,10 +186,12 @@ GitHub 仓库 → **Settings** → **Secrets and variables** → **Actions** →
 
 GitHub 仓库 → **Actions** → **Daily GitHub Radar** → **Run workflow**。
 
-- 采集 → 生成站点 → 构建 → 检查链接 → Cloudflare Pages 部署。
-- 部署成功后会得到类似 `https://repo-radar.pages.dev` 的默认域名。
+- 采集 → DeepSeek 摘要/分类 → 生成站点 → 构建 → 检查链接 → Cloudflare Pages 部署。
+- 先用 `limit=20` 做冒烟测试，再跑默认 `500`。
+- 部署成功后会得到类似 `https://repo-radar-3vj.pages.dev` 的默认域名；如果项目名没有冲突，也可能没有后缀。
 - 每天北京时间约 08:00 自动运行（cron 是 `0 0 * * *` UTC）；GitHub 可能延迟几分钟到几十分钟。
-- 失败时不会覆盖上一次成功部署的网站，并会自动开一个 GitHub Issue。
+- LLM 失败率超过 20% 时，工作流报错、自动开 Issue，并保留上一次成功版本。
+- DeepSeek 调用次数和 token 用量会写在 Actions 日志里。
 
 如果第一次构建时提示 Pages 项目不存在，回到第 2 步确认项目名与 `CLOUDFLARE_PROJECT_NAME` 一致。
 
@@ -255,7 +264,7 @@ AI 只读取仓库的 description、topics 和 README 摘录，不允许编造 R
 ## 常见问题
 
 **本地没有 key 能跑吗？**  
-可以。`make small` 使用 fixture + mock，不联网、不调用 Anthropic。生产构建没有 key 时会使用保守回退，但摘要质量会下降。
+可以。`make small` 使用 fixture + mock，不联网、不调用 DeepSeek。生产构建没有 key 时会直接失败（保留上一版网站），这样不会把模板内容当成 AI 结果发布。
 
 **为什么本周榜是“数据积累中”？**  
 新站第一天没有历史快照，约连续采集 7 天后 7 日榜才完整；30 日榜需要约 30 天。

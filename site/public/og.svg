@@ -3,8 +3,8 @@
   <circle cx="1030" cy="96" r="210" fill="none" stroke="#d6532c" stroke-width="2" opacity=".35"/>
   <circle cx="1030" cy="96" r="145" fill="none" stroke="#d6532c" stroke-width="2" opacity=".22"/>
   <path d="M1030 96L1160 -20" stroke="#d6532c" stroke-width="3" opacity=".55"/>
-  <text x="72" y="145" fill="#d6532c" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="5">OPEN SOURCE RADAR</text>
-  <text x="72" y="280" fill="#1d1a16" font-family="serif" font-size="72" font-weight="700">开源好物雷达</text>
+  <text x="72" y="145" fill="#d6532c" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="5">GITHUB RADAR</text>
+  <text x="72" y="280" fill="#1d1a16" font-family="serif" font-size="72" font-weight="700">GitHub雷达</text>
   <text x="72" y="350" fill="#6e675c" font-family="sans-serif" font-size="27">每天发现能解决实际问题的 GitHub 工具</text>
   <rect x="72" y="410" width="470" height="3" fill="#1d1a16" opacity=".18"/>
   <text x="72" y="475" fill="#6e675c" font-family="sans-serif" font-size="21">AI 摘要 · 用途分类 · 每日更新</text>

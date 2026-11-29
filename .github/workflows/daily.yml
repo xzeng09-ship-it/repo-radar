@@ -9,7 +9,7 @@ on:
       limit:
         description: "Candidate limit (use 20 for a smoke test)"
         required: false
-        default: "240"
+        default: "500"
 
 permissions:
   contents: write
@@ -25,7 +25,7 @@ env:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -39,8 +39,8 @@ jobs:
       - name: Collect data and generate site JSON
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/pipeline.py --limit "${{ inputs.limit || '240' }}"
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python scripts/pipeline.py --limit "${{ inputs.limit || '500' }}"
 
       - uses: actions/setup-node@v4
         with:

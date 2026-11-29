@@ -5,7 +5,6 @@ import CategoryCard from "../components/CategoryCard.astro";
 import {
   site,
   categories,
-  board,
   boardProjects,
   formatNumber,
   formatGrowth,
@@ -17,17 +16,11 @@ import {
 const today = boardProjects("today").slice(0, 8);
 const weekly = boardProjects("weekly").slice(0, 5);
 const visibleCategories = categories.filter((category) => category.count > 0);
-const cold = Boolean(board("today")?.cold_start || site.meta.cold_start);
 ---
 
 <BaseLayout path="/">
   <section class="hero">
     <p class="kicker">每天更新 · {formatDate(site.meta.data_date)}</p>
-    <h1>GitHub 上，<br /><span class="accent">今天有什么好用的？</span></h1>
-    <p class="lede">
-      面向不写代码的人，挑出能真正解决问题的开源工具。
-      每个项目用一两句话说明它帮你做什么，再按用途分类，不用先懂技术名词。
-    </p>
     <div class="daily-line">
       <span aria-hidden="true">◉</span>
       <span><strong>今日一句话：</strong>{site.daily_line}</span>
@@ -35,34 +28,28 @@ const cold = Boolean(board("today")?.cold_start || site.meta.cold_start);
     <div class="stats">
       <span><strong>{formatNumber(site.meta.stats.projects)}</strong> 个项目</span>
       <span><strong>{formatNumber(site.meta.stats.categories)}</strong> 个用途分类</span>
-      <span><strong>{formatNumber(site.meta.stats.today)}</strong> 个今日热门</span>
+      <span><strong>{formatNumber(site.meta.stats.today)}</strong> 个今日新增</span>
       <span>更新于 {formatDate(site.meta.data_date)}</span>
     </div>
     <div class="hero-actions">
-      <a class="button primary" href="/today">看今日热门</a>
+      <a class="button primary" href="/today">看今日新增</a>
       <a class="button" href="/categories">按用途找工具</a>
       <a class="button" href="/stars">总榜 Top 100</a>
     </div>
   </section>
 
-  {cold && (
-    <p class="notice">
-      <strong>冷启动阶段：</strong>这是第一批快照，增长数据会显示“数据积累中”。
-      连续采集约 7 天后，今日/7 日/30 日榜会逐渐有完整的趋势。
-    </p>
-  )}
-
   <section class="section no-border" aria-labelledby="today-title">
     <div class="section-head">
       <div>
-        <p class="kicker">01 / TODAY</p>
-        <h2 id="today-title">今日热门</h2>
+        <p class="kicker">01 / NEW TODAY</p>
+        <h2 id="today-title">今日新增</h2>
       </div>
-      <a class="section-link" href="/today">全部今日热门 →</a>
+      <p class="section-note">过去 {site.boards.today.window_hours} 小时创建、按 stars 排序的新项目。</p>
+      <a class="section-link" href="/today">全部今日新增 →</a>
     </div>
     <div class="card-grid">
       {today.map((item, index) => (
-        <ProjectCard project={item} rank={index + 1} metricKey="today" />
+        <ProjectCard project={item} rank={index + 1} metricKey="stars" />
       ))}
     </div>
   </section>

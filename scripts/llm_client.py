@@ -1,8 +1,8 @@
-"""Anthropic summaries/categories with a conservative offline fallback.
+"""DeepSeek summaries and categories with loud, non-cached fallback.
 
-The public pipeline should never fail just because the LLM is unavailable.
-All generated text is validated against a small schema; invalid output falls
-back to a description-derived, clearly low-confidence summary.
+The model is called through DeepSeek's OpenAI-compatible
+`/chat/completions` endpoint with JSON output mode. One call returns both the
+summary fields and the category ids.
 """
 
 from __future__ import annotations
@@ -11,15 +11,15 @@ import hashlib
 import json
 import os
 import re
-from dataclasses import dataclass, field
+import time
+from dataclasses import dataclass
 from typing import Any
 
-try:
-    from anthropic import Anthropic
-except ImportError:  # pragma: no cover - dependency is in requirements.txt
-    Anthropic = None  # type: ignore[assignment]
+import requests
 
 DIFFICULTIES = ("直接下载使用", "需要简单配置", "需要懂技术")
+DEEPSEEK_BASE = "https://api.deepseek.com"
+DEEPSEEK_DEFAULT_MODEL = "deepseek-flash"
 
 AUDIENCE = {
     "ai-chat": "想让 AI 帮自己处理日常事情的人",
@@ -38,188 +38,110 @@ AUDIENCE = {
     "developer": "有技术基础、要搭开发环境的人",
 }
 
-# Coarse keyword matching is only a fallback/mock and a cross-check for the
-# model. The model remains the primary classifier when an API key is present.
+# Used only for the deliberately visible fallback, never written to cache.
 CATEGORY_RULES: dict[str, tuple[str, ...]] = {
     "collections": (
-        "awesome",
-        "awesome-list",
-        "collection",
-        "collections",
-        "list of",
-        "resources",
-        "free-apis",
-        "fonts",
-        "icons",
-        "cheatsheet",
+        "awesome", "awesome-list", "collection", "collections", "list of",
+        "resources", "free-apis", "fonts", "icons", "cheatsheet",
     ),
     "ai-coding": (
-        "agent",
-        "agentic",
-        "claude-code",
-        "codex",
-        "cursor",
-        "mcp",
-        "prompt",
-        "skill",
-        "coding-agent",
-        "ai-coding",
+        "agent", "agentic", "claude-code", "codex", "cursor", "mcp",
+        "prompt", "skill", "coding-agent", "ai-coding",
     ),
     "ai-create": (
-        "image-generation",
-        "stable-diffusion",
-        "comfyui",
-        "video-generation",
-        "text-to-speech",
-        "text-to-video",
-        "music-generation",
-        "powerpoint",
-        "ppt",
-        "ai-video",
-        "ai-image",
-        "design",
+        "image-generation", "stable-diffusion", "comfyui", "video-generation",
+        "text-to-speech", "text-to-video", "music-generation", "powerpoint",
+        "ppt", "ai-video", "ai-image", "design",
     ),
     "ai-chat": (
-        "chatgpt",
-        "chatbot",
-        "local-llm",
-        "ollama",
-        "assistant",
-        "llm",
-        "ai",
-        "openai",
-        "claude",
-        "gemini",
+        "chatgpt", "chatbot", "local-llm", "ollama", "assistant", "llm",
+        "ai", "openai", "claude", "gemini",
     ),
     "office-tools": (
-        "pdf",
-        "ocr",
-        "converter",
-        "screenshot",
-        "screen-recorder",
-        "translation",
-        "translate",
-        "file-converter",
+        "pdf", "ocr", "converter", "screenshot", "screen-recorder",
+        "translation", "translate", "file-converter",
     ),
     "media": (
-        "video",
-        "music",
-        "player",
-        "downloader",
-        "streaming",
-        "subtitle",
-        "yt-dlp",
-        "media",
-        "anime",
+        "video", "music", "player", "downloader", "streaming", "subtitle",
+        "yt-dlp", "media", "anime",
     ),
     "privacy": (
-        "password",
-        "vpn",
-        "proxy",
-        "adblock",
-        "encryption",
-        "encrypt",
-        "security",
-        "privacy",
-        "2fa",
-        "firewall",
+        "password", "vpn", "proxy", "adblock", "encryption", "encrypt",
+        "security", "privacy", "2fa", "firewall",
     ),
     "selfhost": (
-        "self-hosted",
-        "selfhosted",
-        "homelab",
-        "nas",
-        "nextcloud",
-        "home-assistant",
-        "smart-home",
-        "photo-gallery",
-        "immich",
+        "self-hosted", "selfhosted", "homelab", "nas", "nextcloud",
+        "home-assistant", "smart-home", "photo-gallery", "immich",
     ),
     "notes": (
-        "note",
-        "notes",
-        "markdown",
-        "obsidian",
-        "notion",
-        "knowledge-base",
-        "wiki",
-        "writing",
+        "note", "notes", "markdown", "obsidian", "notion", "knowledge-base",
+        "wiki", "writing",
     ),
     "productivity": (
-        "workflow",
-        "automation",
-        "n8n",
-        "task",
-        "calendar",
-        "productivity",
-        "browser-automation",
-        "rpa",
+        "workflow", "automation", "n8n", "task", "calendar", "productivity",
+        "browser-automation", "rpa",
     ),
     "games": ("game", "gaming", "emulator", "mod", "minecraft", "steam"),
     "desktop": (
-        "linux",
-        "windows",
-        "macos",
-        "theme",
-        "dotfiles",
-        "launcher",
-        "terminal",
-        "input-method",
-        "wallpaper",
-        "file-manager",
+        "linux", "windows", "macos", "theme", "dotfiles", "launcher",
+        "terminal", "input-method", "wallpaper", "file-manager",
     ),
     "learning": (
-        "tutorial",
-        "course",
-        "roadmap",
-        "interview",
-        "books",
-        "education",
-        "learning",
-        "curriculum",
+        "tutorial", "course", "roadmap", "interview", "books", "education",
+        "learning", "curriculum",
     ),
     "developer": (
-        "framework",
-        "library",
-        "database",
-        "programming",
-        "language",
-        "api",
-        "sdk",
-        "devtools",
-        "compiler",
-        "devops",
+        "framework", "library", "database", "programming", "language", "api",
+        "sdk", "devtools", "compiler", "devops",
     ),
 }
 
 
+class LLMError(RuntimeError):
+    pass
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
 @dataclass
 class CostTracker:
+    max_calls: int = 80
     calls: int = 0
-    input_tokens: int = 0
-    output_tokens: int = 0
-    estimated_usd: float = 0.0
-    max_calls: int = 24
-
-    def add(self, usage: Any, input_price: float, output_price: float) -> None:
-        self.calls += 1
-        self.input_tokens += int(getattr(usage, "input_tokens", 0) or 0)
-        self.output_tokens += int(getattr(usage, "output_tokens", 0) or 0)
-        self.estimated_usd += (
-            (getattr(usage, "input_tokens", 0) or 0) / 1_000_000 * input_price
-            + (getattr(usage, "output_tokens", 0) or 0) / 1_000_000 * output_price
-        )
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    total_tokens: int = 0
+    succeeded_projects: int = 0
+    failed_projects: int = 0
+    limited_projects: int = 0
+    overview_failed: bool = False
 
     @property
     def budget_left(self) -> bool:
         return self.calls < self.max_calls
 
+    @property
+    def attempted_projects(self) -> int:
+        return self.succeeded_projects + self.failed_projects
+
+    @property
+    def failure_rate(self) -> float:
+        attempted = self.attempted_projects
+        return (self.failed_projects / attempted) if attempted else 0.0
+
     def as_dict(self) -> dict[str, Any]:
         return {
             "calls": self.calls,
-            "input_tokens": self.input_tokens,
-            "output_tokens": self.output_tokens,
-            "estimated_usd": round(self.estimated_usd, 6),
+            "prompt_tokens": self.prompt_tokens,
+            "completion_tokens": self.completion_tokens,
+            "total_tokens": self.total_tokens,
+            "attempted_projects": self.attempted_projects,
+            "succeeded_projects": self.succeeded_projects,
+            "failed_projects": self.failed_projects,
+            "limited_projects": self.limited_projects,
+            "failure_rate": round(self.failure_rate, 4),
+            "overview_failed": self.overview_failed,
             "max_calls": self.max_calls,
         }
 
@@ -230,9 +152,7 @@ def text_hash(value: str) -> str:
 
 def _clean_text(value: Any, limit: int = 0) -> str:
     text = re.sub(r"\s+", " ", str(value or "")).strip()
-    if limit and len(text) > limit:
-        return text[:limit].rstrip()
-    return text
+    return text[:limit].rstrip() if limit and len(text) > limit else text
 
 
 def _json_from_text(text: str) -> Any:
@@ -253,8 +173,7 @@ def _json_from_text(text: str) -> Any:
 
 
 def _category_hits(text: str, category_id: str) -> int:
-    words = CATEGORY_RULES.get(category_id, ())
-    return sum(1 for word in words if word in text)
+    return sum(1 for word in CATEGORY_RULES.get(category_id, ()) if word in text)
 
 
 def heuristic_categories(project: dict[str, Any]) -> tuple[str, list[str]]:
@@ -265,11 +184,7 @@ def heuristic_categories(project: dict[str, Any]) -> tuple[str, list[str]]:
             " ".join(str(topic) for topic in (project.get("topics") or [])),
         ]
     ).lower()
-    scores = {
-        category_id: _category_hits(text, category_id)
-        for category_id in CATEGORY_RULES
-    }
-    # Resource lists should win over a generic language tag.
+    scores = {key: _category_hits(text, key) for key in CATEGORY_RULES}
     if "awesome" in text or "awesome-list" in text:
         scores["collections"] += 3
     ordered = sorted(scores, key=lambda key: (scores[key], key), reverse=True)
@@ -294,6 +209,7 @@ def heuristic_summary(
     project: dict[str, Any],
     category_defs: dict[str, dict[str, Any]],
 ) -> dict[str, Any]:
+    """Visible fallback for failed items. Never written to summaries.json."""
     primary, secondary = heuristic_categories(project)
     description = _clean_text(project.get("description") or "", 180)
     cached_zh = _clean_text(project.get("zh") or project.get("summary_cn") or "")
@@ -317,7 +233,6 @@ def heuristic_summary(
         summary = _clean_text(description, 80)
         low_confidence = False
     elif description:
-        # Do not invent a Chinese translation or a feature list.
         summary = (
             f"这是一个{category_name}方向的工具，具体用途以仓库说明为准。"
             "点进详情页可以看原文和 README。"
@@ -335,18 +250,16 @@ def heuristic_summary(
         title_basis = description
     else:
         title_basis = f"{category_name}工具"
-    title = f"{name}：{_clean_text(title_basis, 30)}"
     return {
-        "title_cn": _clean_text(title, 50),
+        "title_cn": _clean_text(f"{name}：{_clean_text(title_basis, 30)}", 50),
         "summary_cn": _clean_text(summary, 80),
         "audience": AUDIENCE.get(primary, "想用开源工具解决实际问题的人"),
         "difficulty": heuristic_difficulty(project, primary),
         "category": primary if primary in category_defs else "developer",
-        "secondary_categories": [
-            key for key in secondary if key in category_defs
-        ][:2],
+        "secondary_categories": [key for key in secondary if key in category_defs][:2],
         "low_confidence": low_confidence,
         "model": "heuristic-fallback",
+        "provider": "fallback",
     }
 
 
@@ -357,60 +270,125 @@ class SummaryClient:
         category_defs: dict[str, dict[str, Any]],
         *,
         mock: bool = False,
+        model_name: str = "",
+        max_calls: int = 80,
     ) -> None:
         self.config = llm_config
         self.categories = category_defs
         self.mock = mock
-        self.model = os.getenv("ANTHROPIC_MODEL") or str(
-            llm_config.get("model") or "claude-haiku-5-5"
+        self.model = (
+            os.getenv("DEEPSEEK_MODEL")
+            or model_name
+            or DEEPSEEK_DEFAULT_MODEL
         )
-        self.max_output_tokens = int(llm_config.get("max_output_tokens") or 2500)
+        self.base_url = str(llm_config.get("base_url") or DEEPSEEK_BASE).rstrip("/")
+        self.api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
+        self.enabled = bool(self.api_key) and not mock
+        self.max_output_tokens = int(llm_config.get("max_output_tokens") or 4000)
+        self.thinking = bool(llm_config.get("thinking", False))
         self.batch_size = max(1, int(llm_config.get("batch_size") or 8))
-        self.tracker = CostTracker(max_calls=int(llm_config.get("max_calls") or 24))
-        self.client = None
-        if not mock and os.getenv("ANTHROPIC_API_KEY") and Anthropic is not None:
-            self.client = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
-        self.input_price = float(llm_config.get("input_usd_per_million") or 1.0)
-        self.output_price = float(llm_config.get("output_usd_per_million") or 5.0)
-
-    @property
-    def enabled(self) -> bool:
-        return self.client is not None
-
-    def _call(self, prompt: str) -> str | None:
-        if not self.client or not self.tracker.budget_left:
-            return None
-        try:
-            response = self.client.messages.create(
-                model=self.model,
-                max_tokens=self.max_output_tokens,
-                temperature=0,
-                system=(
-                    "你是中文产品编辑，面向完全不懂编程的普通用户。"
-                    "只依据输入中的 description、topics 和 README 摘录写内容，"
-                    "不得编造 README 没有的功能。输出必须严格符合要求的 JSON，"
-                    "不要 Markdown 代码块，不要额外解释。"
-                ),
-                messages=[{"role": "user", "content": prompt}],
+        self.request_timeout = int(llm_config.get("request_timeout") or 90)
+        self.max_retries = max(1, int(llm_config.get("max_retries") or 5))
+        self.retry_base = float(llm_config.get("retry_base_seconds") or 2)
+        self.request_interval = float(llm_config.get("request_interval_seconds") or 0)
+        self.tracker = CostTracker(max_calls=max(1, int(max_calls)))
+        self.limited_names: set[str] = set()
+        self.session = requests.Session()
+        if self.enabled:
+            self.session.headers.update(
+                {
+                    "Authorization": f"Bearer {self.api_key}",
+                    "Content-Type": "application/json",
+                }
             )
-            self.tracker.add(response.usage, self.input_price, self.output_price)
-            parts = [
-                str(block.text)
-                for block in (response.content or [])
-                if getattr(block, "type", "") == "text"
-            ]
-            return "\n".join(parts).strip()
-        except Exception as exc:  # noqa: BLE001 - one failed batch must not stop the build
-            print(f"[llm] call failed: {type(exc).__name__}: {exc}")
+
+    def _post(self, messages: list[dict[str, str]]) -> dict[str, Any]:
+        if not self.tracker.budget_left:
+            raise BudgetExceeded("daily LLM call budget exhausted")
+        payload = {
+            "model": self.model,
+            "messages": messages,
+            "temperature": 0,
+            "max_tokens": self.max_output_tokens,
+            "response_format": {"type": "json_object"},
+            "thinking": {"type": "enabled" if self.thinking else "disabled"},
+            "stream": False,
+        }
+        last_error = ""
+        for attempt in range(self.max_retries):
+            if not self.tracker.budget_left:
+                raise BudgetExceeded("daily LLM call budget exhausted")
+            try:
+                response = self.session.post(
+                    f"{self.base_url}/chat/completions",
+                    json=payload,
+                    timeout=self.request_timeout,
+                )
+            except requests.RequestException as exc:
+                last_error = f"{type(exc).__name__}: {exc}"
+            else:
+                if response.status_code in (429, 500, 502, 503, 504):
+                    last_error = f"HTTP {response.status_code}: {response.text[:200]}"
+                elif response.status_code >= 400:
+                    raise LLMError(
+                        f"HTTP {response.status_code}: {response.text[:300]}"
+                    )
+                else:
+                    try:
+                        data = response.json()
+                        usage = data.get("usage") or {}
+                        self.tracker.calls += 1
+                        self.tracker.prompt_tokens += int(usage.get("prompt_tokens") or 0)
+                        self.tracker.completion_tokens += int(
+                            usage.get("completion_tokens") or 0
+                        )
+                        self.tracker.total_tokens += int(usage.get("total_tokens") or 0)
+                        content = (
+                            (data.get("choices") or [{}])[0]
+                            .get("message", {})
+                            .get("content", "")
+                        )
+                        if not content:
+                            raise LLMError("empty model response")
+                        return {"content": content, "usage": usage}
+                    except (ValueError, KeyError, TypeError) as exc:
+                        last_error = f"response parse: {exc}"
+            wait = min(30, self.retry_base * (2 ** attempt))
+            print(f"[deepseek] retry {attempt + 1}/{self.max_retries} in {wait:.1f}s: {last_error}")
+            time.sleep(wait)
+        raise LLMError(last_error or "DeepSeek request failed")
+
+    def _json_call(self, user_prompt: str) -> Any:
+        if not self.enabled:
             return None
+        system = (
+            "你是中文产品编辑，面向完全不懂编程的普通人。"
+            "只依据输入中的 description、topics 和 README 摘录写内容，"
+            "不得编造 README 没有的功能。只输出合法 JSON，不要 Markdown。"
+        )
+        messages = [
+            {"role": "system", "content": system},
+            {"role": "user", "content": user_prompt},
+        ]
+        for attempt in range(2):
+            result = self._post(messages)
+            parsed = _json_from_text(str(result.get("content") or ""))
+            if parsed is not None:
+                return parsed
+            print("[deepseek] JSON parse failed; retrying with repair instruction")
+            messages = [
+                {"role": "system", "content": system},
+                {
+                    "role": "user",
+                    "content": user_prompt
+                    + "\n上次输出不是合法 JSON。请只返回合法 JSON，不要解释。",
+                },
+            ]
+        return None
 
     def _prompt_for_batch(self, batch: list[dict[str, Any]]) -> str:
         category_menu = [
-            {
-                "id": key,
-                "name": value["name"],
-                "description": value.get("description", ""),
-            }
+            {"id": key, "name": value["name"], "description": value.get("description", "")}
             for key, value in self.categories.items()
         ]
         payload = []
@@ -420,26 +398,24 @@ class SummaryClient:
                     "full_name": project.get("full_name"),
                     "description": project.get("description", ""),
                     "topics": (project.get("topics") or [])[:20],
-                    "readme_excerpt": _clean_text(
-                        project.get("readme_excerpt", ""), 4000
-                    ),
+                    "readme_excerpt": _clean_text(project.get("readme_excerpt", ""), 3000),
                 }
             )
         return (
+            "请为每个项目写简介和分类，并返回一个 JSON 对象，"
+            '格式为 {"items":[...]}。\n'
             "分类只能从下面的 id 里选：\n"
             + json.dumps(category_menu, ensure_ascii=False)
-            + "\n\n为每个项目输出一个对象。title_cn 格式为“项目名：一句话定位”；"
+            + "\n每个 item 必须包含：full_name、title_cn、summary_cn、audience、"
+            "difficulty、category、secondary_categories、low_confidence。\n"
+            "title_cn 格式为“项目名：一句话定位”；"
             "summary_cn 用 1-2 句中文回答“普通人用它能做什么/解决什么问题”，"
             "不超过 80 个汉字，禁止“强大的开源项目”这类空话；"
             "awesome/清单/教程合集必须明确说这是清单或合集，并说明里面大概有什么；"
-            "信息不足时写保守表述，并把 low_confidence 设为 true。"
+            "信息不足时保守表述并把 low_confidence 设为 true。"
             "difficulty 只能是：直接下载使用、需要简单配置、需要懂技术。"
             "category 选 1 个主分类，secondary_categories 最多 2 个。\n"
-            "只输出 JSON 数组，格式："
-            '[{"full_name":"owner/repo","title_cn":"...","summary_cn":"...",'
-            '"audience":"...","difficulty":"直接下载使用","category":"ai-chat",'
-            '"secondary_categories":[],"low_confidence":false}]\n\n'
-            "项目：\n"
+            "不得编造 README 没有的功能。只输出 JSON。\n\n项目：\n"
             + json.dumps(payload, ensure_ascii=False)
         )
 
@@ -463,8 +439,7 @@ class SummaryClient:
         secondary = [
             str(value).strip()
             for value in secondary
-            if str(value).strip() in self.categories
-            and str(value).strip() != category
+            if str(value).strip() in self.categories and str(value).strip() != category
         ][:2]
         if len(summary) > 80:
             summary = summary[:78].rstrip() + "…"
@@ -477,33 +452,36 @@ class SummaryClient:
             "secondary_categories": secondary,
             "low_confidence": bool(item.get("low_confidence", False)),
             "model": self.model,
+            "provider": "deepseek",
         }
 
     def summaries_for(
         self, projects: list[dict[str, Any]]
     ) -> dict[str, dict[str, Any]]:
-        """Return fields keyed by full_name; missing/failed items use fallback."""
         result: dict[str, dict[str, Any]] = {}
         if not self.enabled:
-            for project in projects:
-                result[str(project["full_name"])] = heuristic_summary(
-                    project, self.categories
-                )
+            if not self.mock:
+                self.tracker.failed_projects += len(projects)
             return result
-
         for start in range(0, len(projects), self.batch_size):
             batch = projects[start : start + self.batch_size]
             if not self.tracker.budget_left:
-                print("[llm] call budget exhausted; using fallback for the rest")
-                for project in batch:
-                    result[str(project["full_name"])] = heuristic_summary(
-                        project, self.categories
-                    )
+                self.tracker.limited_projects += len(batch)
+                self.limited_names.update(project["full_name"] for project in batch)
+                print(f"[deepseek] budget exhausted; {len(batch)} projects deferred")
                 continue
-            prompt = self._prompt_for_batch(batch)
-            raw = self._call(prompt)
-            parsed = _json_from_text(raw or "")
-            items = parsed if isinstance(parsed, list) else []
+            parsed = None
+            try:
+                parsed = self._json_call(self._prompt_for_batch(batch))
+            except BudgetExceeded:
+                self.tracker.limited_projects += len(batch)
+                self.limited_names.update(project["full_name"] for project in batch)
+                continue
+            except LLMError as exc:
+                print(f"[deepseek] batch failed: {exc}")
+            items = parsed.get("items") if isinstance(parsed, dict) else parsed
+            if not isinstance(items, list):
+                items = []
             by_name = {
                 str(item.get("full_name", "")).lower(): item
                 for item in items
@@ -511,39 +489,48 @@ class SummaryClient:
             }
             missing: list[dict[str, Any]] = []
             for project in batch:
-                validated = self._validate_item(
-                    by_name.get(str(project["full_name"]).lower()), project
-                )
+                item = by_name.get(str(project["full_name"]).lower())
+                validated = self._validate_item(item, project)
                 if validated:
                     result[str(project["full_name"])] = validated
+                    self.tracker.succeeded_projects += 1
                 else:
                     missing.append(project)
-            if missing:
-                # One repair attempt with the failed subset, still bounded.
-                if self.tracker.budget_left:
-                    raw = self._call(self._prompt_for_batch(missing))
-                    parsed = _json_from_text(raw or "")
-                    repaired = parsed if isinstance(parsed, list) else []
-                    repaired_by_name = {
-                        str(item.get("full_name", "")).lower(): item
-                        for item in repaired
-                        if isinstance(item, dict)
-                    }
-                    for project in missing:
-                        validated = self._validate_item(
-                            repaired_by_name.get(str(project["full_name"]).lower()),
-                            project,
-                        )
-                        if validated:
-                            result[str(project["full_name"])] = validated
+            if missing and self.tracker.budget_left:
+                repair_prompt = self._prompt_for_batch(missing) + (
+                    "\n上一批有项目缺失或字段不合规。请只返回这些项目，且必须全部包含。"
+                )
+                try:
+                    repaired = self._json_call(repair_prompt)
+                except (BudgetExceeded, LLMError):
+                    repaired = None
+                repaired_items = (
+                    repaired.get("items") if isinstance(repaired, dict) else repaired
+                )
+                repaired_by_name = {
+                    str(item.get("full_name", "")).lower(): item
+                    for item in (repaired_items or [])
+                    if isinstance(item, dict)
+                }
+                still_missing = []
                 for project in missing:
-                    result.setdefault(
-                        str(project["full_name"]),
-                        heuristic_summary(project, self.categories),
+                    validated = self._validate_item(
+                        repaired_by_name.get(str(project["full_name"]).lower()), project
                     )
+                    if validated:
+                        result[str(project["full_name"])] = validated
+                        self.tracker.succeeded_projects += 1
+                    else:
+                        still_missing.append(project)
+                missing = still_missing
+            for _project in missing:
+                self.tracker.failed_projects += 1
+            if self.request_interval:
+                time.sleep(self.request_interval)
             print(
-                f"[llm] summaries {min(start + len(batch), len(projects))}/"
-                f"{len(projects)}"
+                f"[deepseek] summaries {min(start + len(batch), len(projects))}/"
+                f"{len(projects)} calls={self.tracker.calls} "
+                f"failed_projects={self.tracker.failed_projects}"
             )
         return result
 
@@ -552,7 +539,6 @@ class SummaryClient:
         categories: list[dict[str, Any]],
         daily_context: dict[str, Any],
     ) -> tuple[str, dict[str, str]]:
-        """Generate daily line and category overviews in one bounded call."""
         fallback_overviews = {
             category["id"]: (
                 f"本周{category['name']}分类收录 {category['count']} 个项目，"
@@ -563,10 +549,11 @@ class SummaryClient:
             for category in categories
         }
         fallback_line = (
-            f"今天收录 {daily_context.get('total', 0)} 个项目，"
+            f"今天收录 {daily_context.get('today_count', 0)} 个今日新增项目，"
             f"{daily_context.get('hot_category', '多个分类')}有值得关注的变化。"
         )
         if not self.enabled or not self.tracker.budget_left:
+            self.tracker.overview_failed = True
             return fallback_line, fallback_overviews
         payload = {
             "daily_context": daily_context,
@@ -584,18 +571,20 @@ class SummaryClient:
             ],
         }
         prompt = (
-            "根据下面的真实榜单数据写两样东西：\n"
-            "1. daily_line：一句今天的一句话点评，不超过 45 个汉字，"
-            "只能提到数据中真实存在的项目或分类；\n"
-            "2. categories：每个分类 3-5 句“本分类本周概览”，"
-            "说明本周什么在火、有什么趋势，并给新手一条选择建议。"
-            "只能引用输入中真实存在的项目，不得编造项目或功能。\n"
-            "只输出 JSON 对象：{\"daily_line\":\"...\",\"categories\":{\"id\":\"...\"}}。\n\n"
+            '返回 JSON 对象 {"daily_line":"...","categories":{"id":"..."}}。\n'
+            "daily_line：一句今天的一句话点评，不超过 45 个汉字，"
+            "只能提到数据中真实存在的项目或分类；"
+            "categories：每个分类 3-5 句本周概览，说明什么在火、趋势、"
+            "并给新手一条选择建议。只能引用输入中真实存在的项目，不得编造。\n\n"
             + json.dumps(payload, ensure_ascii=False)
         )
-        raw = self._call(prompt)
-        parsed = _json_from_text(raw or "")
+        try:
+            parsed = self._json_call(prompt)
+        except (BudgetExceeded, LLMError) as exc:
+            print(f"[deepseek] overview failed: {exc}")
+            parsed = None
         if not isinstance(parsed, dict):
+            self.tracker.overview_failed = True
             return fallback_line, fallback_overviews
         daily_line = _clean_text(parsed.get("daily_line"), 80) or fallback_line
         raw_categories = parsed.get("categories")

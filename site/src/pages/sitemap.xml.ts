@@ -18,6 +18,10 @@ export const GET: APIRoute = () => {
     "/weekly",
     "/monthly",
     "/stars",
+    ...Array.from(
+      { length: Math.max(0, Math.ceil(site.boards.stars.items.length / 20) - 1) },
+      (_, index) => `/stars/${index + 2}`,
+    ),
     "/new",
     "/categories",
     "/search",

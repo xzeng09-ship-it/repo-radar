@@ -30,9 +30,13 @@ const items = pageCount > 1
   : allItems;
 const startRank = pageCount > 1 ? (page - 1) * pageSize : 0;
 const cold = Boolean(data?.cold_start);
-const isGrowthBoard = ["today", "weekly", "monthly"].includes(boardKey);
+const isGrowthBoard = ["weekly", "monthly"].includes(boardKey);
 const notice = cold && isGrowthBoard
   ? "增长数据正在积累。当前先按总 stars 展示；连续采集约 7 天后，这里会按真实增长排序。"
+  : "";
+const todayWindow = boardKey === "today" ? Number(data?.window_hours || 24) : 0;
+const windowNote = boardKey === "today"
+  ? `统计窗口：最近 ${todayWindow} 小时${todayWindow > 24 ? "（当天新增少于 10 个，已自动放宽到 48 小时）" : ""}。`
   : "";
 const pages = Array.from({ length: pageCount }, (_, index) => index + 1);
 const pageHref = (value: number) => value === 1 ? "/stars" : `/stars/${value}`;
@@ -50,6 +54,7 @@ const pageHref = (value: number) => value === 1 ? "/stars" : `/stars/${value}`;
 </div>
 
 {notice && <p class="notice"><strong>数据积累中：</strong>{notice}</p>}
+{windowNote && <p class="notice"><strong>今日新增口径：</strong>{windowNote}</p>}
 {boardKey === "stars" && <p class="notice">按 GitHub 当前 stars 排序，展示前 100 个；分页每页 20 个。</p>}
 
 <div data-filter-scope>
