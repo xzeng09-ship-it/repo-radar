@@ -1,5 +1,5 @@
 # Change this one value after Cloudflare Pages gives you a project URL or domain.
-SITE_URL: "https://repo-radar.pages.dev"
+SITE_URL: "https://repo-radar-3vj.pages.dev"
 
 site:
   name: "开源好物雷达"
