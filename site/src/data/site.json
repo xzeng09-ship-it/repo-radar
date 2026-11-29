@@ -7,7 +7,7 @@
     "language": "zh-CN",
     "author": "repo-radar",
     "og_image": "/og.svg",
-    "generated_at": "2026-11-29T08:05:28+00:00",
+    "generated_at": "2026-11-29T08:44:30+00:00",
     "data_date": "2026-11-29",
     "ai_model": "heuristic-fallback",
     "cold_start": true,
@@ -28,7 +28,7 @@
       "categories": 14,
       "today": 20,
       "weekly": 20,
-      "new": 0
+      "new": 4
     }
   },
   "daily_line": "今天收录 20 个项目，开发者基础设施有值得关注的变化。",
@@ -52,8 +52,8 @@
         "mattpocock/skills",
         "obra/superpowers",
         "affaan-m/ECC",
-        "deepseek-ai/deepseek-harness",
-        "NousResearch/hermes-agent"
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri"
       ],
       "weekly_ids": [
         "morluto/rea",
@@ -63,8 +63,8 @@
         "mattpocock/skills",
         "obra/superpowers",
         "affaan-m/ECC",
-        "deepseek-ai/deepseek-harness",
-        "NousResearch/hermes-agent"
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri"
       ],
       "new_ids": [],
       "weekly_cold_start": true,
@@ -107,29 +107,27 @@
         "aider",
         "superpowers"
       ],
-      "count": 6,
+      "count": 5,
       "top_ids": [
         "morluto/rea",
         "mattpocock/skills",
         "obra/superpowers",
         "affaan-m/ECC",
-        "deepseek-ai/deepseek-harness",
-        "NousResearch/hermes-agent"
+        "deepseek-ai/dsh-superagent-prototype"
       ],
       "weekly_ids": [
         "morluto/rea",
         "mattpocock/skills",
         "obra/superpowers",
         "affaan-m/ECC",
-        "deepseek-ai/deepseek-harness",
-        "NousResearch/hermes-agent"
+        "deepseek-ai/dsh-superagent-prototype"
       ],
       "new_ids": [],
       "weekly_cold_start": true,
       "new_cold_start": true,
       "weekly_hot": "morluto/rea",
       "weekly_hot_name": "morluto/rea",
-      "overview": "本周AI 编程与 Agent分类收录 6 个项目，最受关注的是 morluto/rea。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
+      "overview": "本周AI 编程与 Agent分类收录 5 个项目，最受关注的是 morluto/rea。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
     },
     {
       "id": "productivity",
@@ -229,23 +227,21 @@
         "uBlock",
         "age"
       ],
-      "count": 3,
+      "count": 2,
       "top_ids": [
         "morluto/rea",
-        "awesome-selfhosted/awesome-selfhosted",
-        "trimstray/the-book-of-secret-knowledge"
+        "awesome-selfhosted/awesome-selfhosted"
       ],
       "weekly_ids": [
         "morluto/rea",
-        "awesome-selfhosted/awesome-selfhosted",
-        "trimstray/the-book-of-secret-knowledge"
+        "awesome-selfhosted/awesome-selfhosted"
       ],
       "new_ids": [],
       "weekly_cold_start": true,
       "new_cold_start": true,
       "weekly_hot": "morluto/rea",
       "weekly_hot_name": "morluto/rea",
-      "overview": "本周隐私与安全分类收录 3 个项目，最受关注的是 morluto/rea。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
+      "overview": "本周隐私与安全分类收录 2 个项目，最受关注的是 morluto/rea。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
     },
     {
       "id": "selfhost",
@@ -337,15 +333,19 @@
         "AutoHotkey",
         "Files"
       ],
-      "count": 0,
-      "top_ids": [],
-      "weekly_ids": [],
+      "count": 1,
+      "top_ids": [
+        "libracoder/kiri"
+      ],
+      "weekly_ids": [
+        "libracoder/kiri"
+      ],
       "new_ids": [],
       "weekly_cold_start": true,
       "new_cold_start": true,
-      "weekly_hot": null,
-      "weekly_hot_name": "暂无",
-      "overview": "本周系统与桌面美化分类收录 0 个项目，最受关注的是 暂无。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
+      "weekly_hot": "libracoder/kiri",
+      "weekly_hot_name": "libracoder/kiri",
+      "overview": "本周系统与桌面美化分类收录 1 个项目，最受关注的是 libracoder/kiri。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
     },
     {
       "id": "collections",
@@ -357,15 +357,14 @@
         "public-apis",
         "awesome-selfhosted"
       ],
-      "count": 7,
+      "count": 6,
       "top_ids": [
         "codecrafters-io/build-your-own-x",
         "sindresorhus/awesome",
         "public-apis/public-apis",
         "awesome-selfhosted/awesome-selfhosted",
         "vinta/awesome-python",
-        "practical-tutorials/project-based-learning",
-        "trimstray/the-book-of-secret-knowledge"
+        "practical-tutorials/project-based-learning"
       ],
       "weekly_ids": [
         "codecrafters-io/build-your-own-x",
@@ -373,15 +372,14 @@
         "public-apis/public-apis",
         "awesome-selfhosted/awesome-selfhosted",
         "vinta/awesome-python",
-        "practical-tutorials/project-based-learning",
-        "trimstray/the-book-of-secret-knowledge"
+        "practical-tutorials/project-based-learning"
       ],
       "new_ids": [],
       "weekly_cold_start": true,
       "new_cold_start": true,
       "weekly_hot": "codecrafters-io/build-your-own-x",
       "weekly_hot_name": "codecrafters-io/build-your-own-x",
-      "overview": "本周资源清单与合集分类收录 7 个项目，最受关注的是 codecrafters-io/build-your-own-x。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
+      "overview": "本周资源清单与合集分类收录 6 个项目，最受关注的是 codecrafters-io/build-your-own-x。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
     },
     {
       "id": "developer",
@@ -404,8 +402,8 @@
         "jwasham/coding-interview-university",
         "vinta/awesome-python",
         "obra/superpowers",
-        "996icu/996.ICU",
-        "trimstray/the-book-of-secret-knowledge"
+        "storytold/craft-anything",
+        "Marvisak/VIctory"
       ],
       "weekly_ids": [
         "codecrafters-io/build-your-own-x",
@@ -417,11 +415,13 @@
         "jwasham/coding-interview-university",
         "vinta/awesome-python",
         "obra/superpowers",
-        "996icu/996.ICU"
+        "storytold/craft-anything"
       ],
-      "new_ids": [],
+      "new_ids": [
+        "Marvisak/VIctory"
+      ],
       "weekly_cold_start": true,
-      "new_cold_start": true,
+      "new_cold_start": false,
       "weekly_hot": "codecrafters-io/build-your-own-x",
       "weekly_hot_name": "codecrafters-io/build-your-own-x",
       "overview": "本周开发者基础设施分类收录 11 个项目，最受关注的是 codecrafters-io/build-your-own-x。建议先看本周飙升榜，再按自己的使用场景挑选；增长数据仍在积累时，先以总榜和简介作为判断依据。"
@@ -433,7 +433,7 @@
       "slug": "codecrafters-io--build-your-own-x",
       "owner": "codecrafters-io",
       "name": "build-your-own-x",
-      "avatar_url": "https://github.com/codecrafters-io.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58904235?v=4",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "topics": [
         "awesome-list",
@@ -445,15 +445,15 @@
       ],
       "language": "Markdown",
       "license": "",
-      "stars": 566262,
-      "forks": 52892,
+      "stars": 566275,
+      "forks": 52893,
       "open_issues": 647,
-      "created_at": "2018-05-09T12:03:18+00:00",
-      "pushed_at": "2026-11-19T05:32:02+00:00",
+      "created_at": "2018-05-09T12:03:18Z",
+      "pushed_at": "2026-11-19T05:32:02Z",
       "html_url": "https://github.com/codecrafters-io/build-your-own-x",
       "is_fork": false,
       "archived": false,
-      "title_cn": "build-your-own-x：通过动手复刻常见技术来学编程，适合想真正理解原理的自学者。",
+      "title_cn": "build-your-own-x：资源清单与合集工具",
       "summary_cn": "这是一个资源清单/合集，收录与资源清单与合集相关的项目；具体内容和筛选标准见仓库 README。",
       "audience": "想找资源清单和合集的人",
       "difficulty": "需要简单配置",
@@ -472,7 +472,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 566262
+          "stars": 566275
         }
       ],
       "is_new": false
@@ -482,7 +482,7 @@
       "slug": "sindresorhus--awesome",
       "owner": "sindresorhus",
       "name": "awesome",
-      "avatar_url": "https://github.com/sindresorhus.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/170270?v=4",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "topics": [
         "awesome",
@@ -492,16 +492,16 @@
         "unicorns"
       ],
       "language": "",
-      "license": "",
-      "stars": 544578,
-      "forks": 38745,
+      "license": "CC0-1.0",
+      "stars": 544612,
+      "forks": 38749,
       "open_issues": 103,
-      "created_at": "2014-07-11T13:42:37+00:00",
-      "pushed_at": "2026-09-02T02:10:47+00:00",
+      "created_at": "2014-07-11T13:42:37Z",
+      "pushed_at": "2026-09-02T02:10:47Z",
       "html_url": "https://github.com/sindresorhus/awesome",
       "is_fork": false,
       "archived": false,
-      "title_cn": "awesome：汇集各类主题的优质资源清单，适合按兴趣查找学习资料。",
+      "title_cn": "awesome：资源清单与合集工具",
       "summary_cn": "这是一个资源清单/合集，收录与资源清单与合集相关的项目；具体内容和筛选标准见仓库 README。",
       "audience": "想找资源清单和合集的人",
       "difficulty": "需要简单配置",
@@ -519,7 +519,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 544578
+          "stars": 544612
         }
       ],
       "is_new": false
@@ -529,7 +529,7 @@
       "slug": "public-apis--public-apis",
       "owner": "public-apis",
       "name": "public-apis",
-      "avatar_url": "https://github.com/public-apis.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51121562?v=4",
       "description": "A collective list of free APIs",
       "topics": [
         "api",
@@ -547,24 +547,24 @@
         "software"
       ],
       "language": "Python",
-      "license": "",
-      "stars": 501980,
-      "forks": 56541,
-      "open_issues": 3042,
-      "created_at": "2016-03-20T23:49:42+00:00",
-      "pushed_at": "2026-11-29T05:16:42+00:00",
+      "license": "MIT",
+      "stars": 501992,
+      "forks": 56543,
+      "open_issues": 3043,
+      "created_at": "2016-03-20T23:49:42Z",
+      "pushed_at": "2026-11-29T05:16:42Z",
       "html_url": "https://github.com/public-apis/public-apis",
       "is_fork": false,
       "archived": false,
-      "title_cn": "public-apis：汇总免费公开的 API 接口，方便开发者查找可用数据源。",
-      "summary_cn": "汇总免费公开的 API 接口，方便开发者查找可用数据源。",
+      "title_cn": "public-apis：资源清单与合集工具",
+      "summary_cn": "这是一个资源清单与合集方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想找资源清单和合集的人",
       "difficulty": "需要简单配置",
       "category": "collections",
       "secondary_categories": [
         "developer"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -574,7 +574,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 501980
+          "stars": 501992
         }
       ],
       "is_new": false
@@ -584,7 +584,7 @@
       "slug": "morluto--rea",
       "owner": "morluto",
       "name": "rea",
-      "avatar_url": "https://github.com/morluto.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76467478?v=4",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "topics": [
         "agent-skills",
@@ -609,17 +609,17 @@
         "typescript"
       ],
       "language": "TypeScript",
-      "license": "",
-      "stars": 482491,
-      "forks": 117099,
-      "open_issues": 1115,
-      "created_at": "2026-04-14T00:51:32+00:00",
-      "pushed_at": "2026-11-29T03:05:33+00:00",
+      "license": "MIT",
+      "stars": 482571,
+      "forks": 117118,
+      "open_issues": 1119,
+      "created_at": "2026-04-14T00:51:32Z",
+      "pushed_at": "2026-11-29T03:05:33Z",
       "html_url": "https://github.com/morluto/rea",
       "is_fork": false,
       "archived": false,
-      "title_cn": "rea：用智能体逆向分析应用行为乃至原生二进制文件。",
-      "summary_cn": "用智能体逆向分析应用行为乃至原生二进制文件。",
+      "title_cn": "rea：AI 编程与 Agent工具",
+      "summary_cn": "这是一个AI 编程与 Agent方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想让 AI 帮自己写代码或做自动化的人",
       "difficulty": "需要简单配置",
       "category": "ai-coding",
@@ -627,7 +627,7 @@
         "ai-chat",
         "privacy"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -637,7 +637,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 482491
+          "stars": 482571
         }
       ],
       "is_new": false
@@ -647,7 +647,7 @@
       "slug": "freeCodeCamp--freeCodeCamp",
       "owner": "freeCodeCamp",
       "name": "freeCodeCamp",
-      "avatar_url": "https://github.com/freeCodeCamp.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9892522?v=4",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "topics": [
         "careers",
@@ -667,24 +667,24 @@
         "teachers"
       ],
       "language": "TypeScript",
-      "license": "",
+      "license": "BSD-3-Clause",
       "stars": 459714,
-      "forks": 47345,
+      "forks": 47346,
       "open_issues": 147,
-      "created_at": "2014-12-24T17:49:19+00:00",
-      "pushed_at": "2026-11-27T12:00:14+00:00",
+      "created_at": "2014-12-24T17:49:19Z",
+      "pushed_at": "2026-11-27T12:00:14Z",
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "is_fork": false,
       "archived": false,
-      "title_cn": "freeCodeCamp：免费学习数学、编程与计算机科学的开源课程平台，并提供认证。",
-      "summary_cn": "免费学习数学、编程与计算机科学的开源课程平台，并提供认证。",
+      "title_cn": "freeCodeCamp：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
       "secondary_categories": [
         "developer"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -704,7 +704,7 @@
       "slug": "EbookFoundation--free-programming-books",
       "owner": "EbookFoundation",
       "name": "free-programming-books",
-      "avatar_url": "https://github.com/EbookFoundation.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14127308?v=4",
       "description": ":books: Freely available programming books",
       "topics": [
         "books",
@@ -714,17 +714,17 @@
         "resource"
       ],
       "language": "Python",
-      "license": "",
-      "stars": 402435,
-      "forks": 67284,
-      "open_issues": 124,
-      "created_at": "2013-10-11T06:50:37+00:00",
-      "pushed_at": "2026-11-27T01:01:33+00:00",
+      "license": "CC-BY-4.0",
+      "stars": 402436,
+      "forks": 67287,
+      "open_issues": 125,
+      "created_at": "2013-10-11T06:50:37Z",
+      "pushed_at": "2026-11-27T01:01:33Z",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "is_fork": false,
       "archived": false,
-      "title_cn": "free-programming-books：免费编程书籍资源清单，适合自学编程的人查找读物。",
-      "summary_cn": "免费编程书籍资源清单，适合自学编程的人查找读物。",
+      "title_cn": "free-programming-books：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
@@ -732,7 +732,7 @@
         "developer",
         "ai-chat"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -742,7 +742,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 402435
+          "stars": 402436
         }
       ],
       "is_new": false
@@ -752,7 +752,7 @@
       "slug": "openclaw--openclaw",
       "owner": "openclaw",
       "name": "openclaw",
-      "avatar_url": "https://github.com/openclaw.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/252820863?v=4",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "topics": [
         "ai",
@@ -764,22 +764,22 @@
         "personal"
       ],
       "language": "TypeScript",
-      "license": "",
-      "stars": 395413,
-      "forks": 83025,
-      "open_issues": 9511,
-      "created_at": "2025-11-24T10:16:47+00:00",
-      "pushed_at": "2026-11-29T07:16:43+00:00",
+      "license": "MIT",
+      "stars": 395421,
+      "forks": 83026,
+      "open_issues": 9526,
+      "created_at": "2025-11-24T10:16:47Z",
+      "pushed_at": "2026-11-29T08:44:06Z",
       "html_url": "https://github.com/openclaw/openclaw",
       "is_fork": false,
       "archived": false,
-      "title_cn": "openclaw：可在任意系统运行的个人 AI 助手，强调数据由自己掌控。",
-      "summary_cn": "可在任意系统运行的个人 AI 助手，强调数据由自己掌控。",
+      "title_cn": "openclaw：AI 聊天与智能助手工具",
+      "summary_cn": "这是一个AI 聊天与智能助手方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想让 AI 帮自己处理日常事情的人",
       "difficulty": "需要简单配置",
       "category": "ai-chat",
       "secondary_categories": [],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -789,7 +789,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 395413
+          "stars": 395421
         }
       ],
       "is_new": false
@@ -799,7 +799,7 @@
       "slug": "donnemartin--system-design-primer",
       "owner": "donnemartin",
       "name": "system-design-primer",
-      "avatar_url": "https://github.com/donnemartin.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5458997?v=4",
       "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
       "topics": [
         "design",
@@ -817,17 +817,17 @@
         "webapp"
       ],
       "language": "Python",
-      "license": "",
-      "stars": 379658,
-      "forks": 59422,
+      "license": "NOASSERTION",
+      "stars": 379663,
+      "forks": 59423,
       "open_issues": 647,
-      "created_at": "2017-02-26T16:15:28+00:00",
-      "pushed_at": "2026-09-15T01:10:09+00:00",
+      "created_at": "2017-02-26T16:15:28Z",
+      "pushed_at": "2026-09-15T01:10:09Z",
       "html_url": "https://github.com/donnemartin/system-design-primer",
       "is_fork": false,
       "archived": false,
-      "title_cn": "system-design-primer：讲解大型系统设计并附面试题与记忆卡片，适合准备面试。",
-      "summary_cn": "讲解大型系统设计并附面试题与记忆卡片，适合准备面试。",
+      "title_cn": "system-design-primer：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
@@ -835,7 +835,7 @@
         "developer",
         "ai-create"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -845,7 +845,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 379658
+          "stars": 379663
         }
       ],
       "is_new": false
@@ -855,7 +855,7 @@
       "slug": "nilbuild--developer-roadmap",
       "owner": "nilbuild",
       "name": "developer-roadmap",
-      "avatar_url": "https://github.com/nilbuild.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4921183?v=4",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "topics": [
         "angular-roadmap",
@@ -878,17 +878,17 @@
         "vue-roadmap"
       ],
       "language": "TypeScript",
-      "license": "",
-      "stars": 372997,
-      "forks": 45524,
+      "license": "NOASSERTION",
+      "stars": 373000,
+      "forks": 45523,
       "open_issues": 9,
-      "created_at": "2017-03-15T13:45:52+00:00",
-      "pushed_at": "2026-11-27T18:47:20+00:00",
+      "created_at": "2017-03-15T13:45:52Z",
+      "pushed_at": "2026-11-27T18:47:20Z",
       "html_url": "https://github.com/nilbuild/developer-roadmap",
       "is_fork": false,
       "archived": false,
-      "title_cn": "developer-roadmap：交互式开发者学习路线图，帮你看清从入门到进阶的路径。",
-      "summary_cn": "交互式开发者学习路线图，帮你看清从入门到进阶的路径。",
+      "title_cn": "developer-roadmap：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
@@ -896,7 +896,7 @@
         "developer",
         "ai-chat"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -906,7 +906,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 372997
+          "stars": 373000
         }
       ],
       "is_new": false
@@ -916,7 +916,7 @@
       "slug": "jwasham--coding-interview-university",
       "owner": "jwasham",
       "name": "coding-interview-university",
-      "avatar_url": "https://github.com/jwasham.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3771963?v=4",
       "description": "A complete computer science study plan to become a software engineer.",
       "topics": [
         "algorithm",
@@ -933,24 +933,24 @@
         "study-plan"
       ],
       "language": "",
-      "license": "",
+      "license": "CC-BY-SA-4.0",
       "stars": 365186,
       "forks": 85294,
       "open_issues": 27,
-      "created_at": "2016-06-06T02:34:12+00:00",
-      "pushed_at": "2026-11-07T16:03:02+00:00",
+      "created_at": "2016-06-06T02:34:12Z",
+      "pushed_at": "2026-11-07T16:03:02Z",
       "html_url": "https://github.com/jwasham/coding-interview-university",
       "is_fork": false,
       "archived": false,
-      "title_cn": "coding-interview-university：一份完整的计算机科学自学计划，面向想成为软件",
-      "summary_cn": "一份完整的计算机科学自学计划，面向想成为软件工程师的人。",
+      "title_cn": "coding-interview-university：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
       "secondary_categories": [
         "developer"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -970,7 +970,7 @@
       "slug": "awesome-selfhosted--awesome-selfhosted",
       "owner": "awesome-selfhosted",
       "name": "awesome-selfhosted",
-      "avatar_url": "https://github.com/awesome-selfhosted.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24270415?v=4",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "topics": [
         "awesome",
@@ -983,16 +983,16 @@
         "selfhosted"
       ],
       "language": "",
-      "license": "",
-      "stars": 341501,
-      "forks": 15982,
+      "license": "NOASSERTION",
+      "stars": 341517,
+      "forks": 15983,
       "open_issues": 0,
-      "created_at": "2015-06-01T02:33:17+00:00",
-      "pushed_at": "2026-11-28T14:55:37+00:00",
+      "created_at": "2015-06-01T02:33:17Z",
+      "pushed_at": "2026-11-28T14:55:37Z",
       "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "is_fork": false,
       "archived": false,
-      "title_cn": "awesome-selfhosted：可自托管的免费软件与网络服务精选清单",
+      "title_cn": "awesome-selfhosted：资源清单与合集工具",
       "summary_cn": "这是一个资源清单/合集，收录与资源清单与合集相关的项目；具体内容和筛选标准见仓库 README。",
       "audience": "想找资源清单和合集的人",
       "difficulty": "需要简单配置",
@@ -1011,7 +1011,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 341501
+          "stars": 341517
         }
       ],
       "is_new": false
@@ -1021,7 +1021,7 @@
       "slug": "vinta--awesome-python",
       "owner": "vinta",
       "name": "awesome-python",
-      "avatar_url": "https://github.com/vinta.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/652070?v=4",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "topics": [
         "awesome",
@@ -1032,16 +1032,16 @@
         "python-tools"
       ],
       "language": "Python",
-      "license": "",
-      "stars": 337812,
+      "license": "NOASSERTION",
+      "stars": 337820,
       "forks": 29160,
       "open_issues": 18,
-      "created_at": "2014-06-27T21:00:06+00:00",
-      "pushed_at": "2026-11-28T23:04:26+00:00",
+      "created_at": "2014-06-27T21:00:06Z",
+      "pushed_at": "2026-11-28T23:04:26Z",
       "html_url": "https://github.com/vinta/awesome-python",
       "is_fork": false,
       "archived": false,
-      "title_cn": "awesome-python：Python 工具与库的精选清单，帮你为具体需求挑到合适工具",
+      "title_cn": "awesome-python：资源清单与合集工具",
       "summary_cn": "这是一个资源清单/合集，收录与资源清单与合集相关的项目；具体内容和筛选标准见仓库 README。",
       "audience": "想找资源清单和合集的人",
       "difficulty": "需要简单配置",
@@ -1059,7 +1059,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 337812
+          "stars": 337820
         }
       ],
       "is_new": false
@@ -1069,16 +1069,16 @@
       "slug": "mattpocock--skills",
       "owner": "mattpocock",
       "name": "skills",
-      "avatar_url": "https://github.com/mattpocock.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28293365?v=4",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "topics": [],
       "language": "Shell",
-      "license": "",
-      "stars": 334993,
-      "forks": 28205,
+      "license": "MIT",
+      "stars": 335035,
+      "forks": 28209,
       "open_issues": 261,
-      "created_at": "2026-02-03T11:15:53+00:00",
-      "pushed_at": "2026-11-27T17:07:54+00:00",
+      "created_at": "2026-02-03T11:15:53Z",
+      "pushed_at": "2026-11-27T17:07:54Z",
       "html_url": "https://github.com/mattpocock/skills",
       "is_fork": false,
       "archived": false,
@@ -1100,7 +1100,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 334993
+          "stars": 335035
         }
       ],
       "is_new": false
@@ -1110,7 +1110,7 @@
       "slug": "obra--superpowers",
       "owner": "obra",
       "name": "superpowers",
-      "avatar_url": "https://github.com/obra.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45416?v=4",
       "description": "An agentic skills framework & software development methodology that works.",
       "topics": [
         "ai",
@@ -1123,17 +1123,17 @@
         "superpowers"
       ],
       "language": "Shell",
-      "license": "",
-      "stars": 329311,
-      "forks": 29304,
+      "license": "MIT",
+      "stars": 329353,
+      "forks": 29315,
       "open_issues": 377,
-      "created_at": "2025-10-09T19:45:18+00:00",
-      "pushed_at": "2026-11-28T05:13:56+00:00",
+      "created_at": "2025-10-09T19:45:18Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "html_url": "https://github.com/obra/superpowers",
       "is_fork": false,
       "archived": false,
-      "title_cn": "superpowers：面向 AI 编程代理的技能框架与开发方法，帮助规范编码流程。",
-      "summary_cn": "面向 AI 编程代理的技能框架与开发方法，帮助规范编码流程。",
+      "title_cn": "superpowers：AI 编程与 Agent工具",
+      "summary_cn": "这是一个AI 编程与 Agent方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想让 AI 帮自己写代码或做自动化的人",
       "difficulty": "需要简单配置",
       "category": "ai-coding",
@@ -1141,7 +1141,7 @@
         "developer",
         "ai-chat"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -1151,7 +1151,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 329311
+          "stars": 329353
         }
       ],
       "is_new": false
@@ -1161,7 +1161,7 @@
       "slug": "affaan-m--ECC",
       "owner": "affaan-m",
       "name": "ECC",
-      "avatar_url": "https://github.com/affaan-m.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "topics": [
         "ai-agents",
@@ -1174,17 +1174,17 @@
         "productivity"
       ],
       "language": "JavaScript",
-      "license": "",
-      "stars": 312615,
+      "license": "MIT",
+      "stars": 312644,
       "forks": 45913,
       "open_issues": 246,
-      "created_at": "2026-01-18T00:51:51+00:00",
-      "pushed_at": "2026-11-23T04:55:48+00:00",
+      "created_at": "2026-01-18T00:51:51Z",
+      "pushed_at": "2026-11-23T04:55:48Z",
       "html_url": "https://github.com/affaan-m/ECC",
       "is_fork": false,
       "archived": false,
-      "title_cn": "ECC：为 Claude Code 等编码代理提供技能、记忆与安全优",
-      "summary_cn": "为 Claude Code 等编码代理提供技能、记忆与安全优化的性能增强系统",
+      "title_cn": "ECC：AI 编程与 Agent工具",
+      "summary_cn": "这是一个AI 编程与 Agent方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想让 AI 帮自己写代码或做自动化的人",
       "difficulty": "需要简单配置",
       "category": "ai-coding",
@@ -1192,7 +1192,7 @@
         "ai-chat",
         "productivity"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -1202,7 +1202,7 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 312615
+          "stars": 312644
         }
       ],
       "is_new": false
@@ -1212,7 +1212,7 @@
       "slug": "practical-tutorials--project-based-learning",
       "owner": "practical-tutorials",
       "name": "project-based-learning",
-      "avatar_url": "https://github.com/practical-tutorials.png?size=96",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89421154?v=4",
       "description": "Curated list of project-based tutorials",
       "topics": [
         "beginner-project",
@@ -1225,24 +1225,24 @@
         "webdevelopment"
       ],
       "language": "Python",
-      "license": "",
-      "stars": 290656,
-      "forks": 36890,
+      "license": "MIT",
+      "stars": 290660,
+      "forks": 36889,
       "open_issues": 215,
-      "created_at": "2017-04-12T05:07:46+00:00",
-      "pushed_at": "2026-11-23T06:41:02+00:00",
+      "created_at": "2017-04-12T05:07:46Z",
+      "pushed_at": "2026-11-23T06:41:02Z",
       "html_url": "https://github.com/practical-tutorials/project-based-learning",
       "is_fork": false,
       "archived": false,
-      "title_cn": "project-based-learning：按项目实战整理的编程教程合集，适合想通过动手做项目入门",
-      "summary_cn": "按项目实战整理的编程教程合集，适合想通过动手做项目入门或进阶的学习者。",
+      "title_cn": "project-based-learning：学习成长工具",
+      "summary_cn": "这是一个学习成长方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "想系统学习一项技能的人",
       "difficulty": "直接下载使用",
       "category": "learning",
       "secondary_categories": [
         "collections"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -1252,76 +1252,30 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 290656
+          "stars": 290660
         }
       ],
       "is_new": false
     },
-    "deepseek-ai/deepseek-harness": {
-      "full_name": "deepseek-ai/deepseek-harness",
-      "slug": "deepseek-ai--deepseek-harness",
-      "owner": "deepseek-ai",
-      "name": "deepseek-harness",
-      "avatar_url": "https://github.com/deepseek-ai.png?size=96",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "topics": [
-        "ai-agents",
-        "cordis",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "language": "TypeScript",
-      "license": "",
-      "stars": 288524,
-      "forks": 36053,
-      "open_issues": 0,
-      "created_at": "2026-08-13T11:56:32+00:00",
-      "pushed_at": "2026-11-28T12:36:09+00:00",
-      "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "is_fork": false,
-      "archived": false,
-      "title_cn": "deepseek-harness：DeepSeek 的代理运行框架，所有功能都以插件形式实现",
-      "summary_cn": "DeepSeek 的代理运行框架，所有功能都以插件形式实现",
-      "audience": "想让 AI 帮自己写代码或做自动化的人",
-      "difficulty": "需要简单配置",
-      "category": "ai-coding",
-      "secondary_categories": [
-        "ai-chat"
-      ],
-      "low_confidence": false,
-      "model": "heuristic-fallback",
-      "growth": {
-        "today": null,
-        "week": null,
-        "month": null
-      },
-      "star_history": [
-        {
-          "date": "2026-11-29",
-          "stars": 288524
-        }
-      ],
-      "is_new": false
-    },
-    "996icu/996.ICU": {
-      "full_name": "996icu/996.ICU",
-      "slug": "996icu--996.ICU",
-      "owner": "996icu",
-      "name": "996.ICU",
-      "avatar_url": "https://github.com/996icu.png?size=96",
-      "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
+    "storytold/craft-anything": {
+      "full_name": "storytold/craft-anything",
+      "slug": "storytold--craft-anything",
+      "owner": "storytold",
+      "name": "craft-anything",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76897702?v=4",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
       "topics": [],
-      "language": "",
-      "license": "",
-      "stars": 277257,
-      "forks": 20609,
-      "open_issues": 16682,
-      "created_at": "2019-03-26T07:31:14+00:00",
-      "pushed_at": "2025-08-22T06:01:29+00:00",
-      "html_url": "https://github.com/996icu/996.ICU",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 45363,
+      "forks": 8965,
+      "open_issues": 443,
+      "created_at": "2026-10-31T14:50:00Z",
+      "pushed_at": "2026-11-29T08:18:56Z",
+      "html_url": "https://github.com/storytold/craft-anything",
       "is_fork": false,
       "archived": false,
-      "title_cn": "996.ICU：开发者基础设施工具",
+      "title_cn": "craft-anything：开发者基础设施工具",
       "summary_cn": "这是一个开发者基础设施方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
       "audience": "有技术基础、要搭开发环境的人",
       "difficulty": "需要懂技术",
@@ -1337,50 +1291,36 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 277257
+          "stars": 45363
         }
       ],
-      "is_new": false
+      "is_new": true
     },
-    "NousResearch/hermes-agent": {
-      "full_name": "NousResearch/hermes-agent",
-      "slug": "NousResearch--hermes-agent",
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "avatar_url": "https://github.com/NousResearch.png?size=96",
-      "description": "The agent that grows with you",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "language": "Python",
-      "license": "",
-      "stars": 266839,
-      "forks": 60614,
-      "open_issues": 54478,
-      "created_at": "2025-07-22T22:22:28+00:00",
-      "pushed_at": "2026-11-29T07:15:16+00:00",
-      "html_url": "https://github.com/NousResearch/hermes-agent",
+    "deepseek-ai/dsh-superagent-prototype": {
+      "full_name": "deepseek-ai/dsh-superagent-prototype",
+      "slug": "deepseek-ai--dsh-superagent-prototype",
+      "owner": "deepseek-ai",
+      "name": "dsh-superagent-prototype",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4",
+      "description": "Towards a More Autonomous Agent System",
+      "topics": [],
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 24801,
+      "forks": 3128,
+      "open_issues": 0,
+      "created_at": "2026-10-31T09:32:46Z",
+      "pushed_at": "2026-11-03T09:29:14Z",
+      "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
       "is_fork": false,
       "archived": false,
-      "title_cn": "hermes-agent：AI 聊天与智能助手工具",
-      "summary_cn": "这是一个AI 聊天与智能助手方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
-      "audience": "想让 AI 帮自己处理日常事情的人",
+      "title_cn": "dsh-superagent-prototype：AI 编程与 Agent工具",
+      "summary_cn": "这是一个AI 编程与 Agent方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
+      "audience": "想让 AI 帮自己写代码或做自动化的人",
       "difficulty": "需要简单配置",
-      "category": "ai-chat",
+      "category": "ai-coding",
       "secondary_categories": [
-        "ai-coding"
+        "ai-chat"
       ],
       "low_confidence": true,
       "model": "heuristic-fallback",
@@ -1392,59 +1332,46 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 266839
+          "stars": 24801
         }
       ],
-      "is_new": false
+      "is_new": true
     },
-    "trimstray/the-book-of-secret-knowledge": {
-      "full_name": "trimstray/the-book-of-secret-knowledge",
-      "slug": "trimstray--the-book-of-secret-knowledge",
-      "owner": "trimstray",
-      "name": "the-book-of-secret-knowledge",
-      "avatar_url": "https://github.com/trimstray.png?size=96",
-      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+    "libracoder/kiri": {
+      "full_name": "libracoder/kiri",
+      "slug": "libracoder--kiri",
+      "owner": "libracoder",
+      "name": "kiri",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32944039?v=4",
+      "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
       "topics": [
-        "awesome",
-        "awesome-list",
-        "bsd",
-        "cheatsheets",
-        "devops",
-        "guidelines",
-        "hacking",
-        "hacks",
-        "howtos",
+        "containers",
+        "docker",
+        "kubernetes",
         "linux",
-        "lists",
-        "manuals",
-        "one-liners",
-        "pentesters",
-        "resources",
-        "search-engines",
-        "security",
-        "security-researchers",
-        "sysops"
+        "macos",
+        "oci",
+        "windows"
       ],
-      "language": "",
-      "license": "",
-      "stars": 262206,
-      "forks": 15008,
-      "open_issues": 189,
-      "created_at": "2018-06-23T10:43:14+00:00",
-      "pushed_at": "2024-11-19T14:00:38+00:00",
-      "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 14254,
+      "forks": 690,
+      "open_issues": 65,
+      "created_at": "2026-11-02T16:11:30Z",
+      "pushed_at": "2026-11-29T01:59:39Z",
+      "html_url": "https://github.com/libracoder/kiri",
       "is_fork": false,
       "archived": false,
-      "title_cn": "the-book-of-secret-knowledge：汇集命令行技巧、速查表、手册与实用工具的合",
-      "summary_cn": "这是一个资源清单/合集，收录与资源清单与合集相关的项目；具体内容和筛选标准见仓库 README。",
-      "audience": "想找资源清单和合集的人",
-      "difficulty": "需要简单配置",
-      "category": "collections",
+      "title_cn": "kiri：系统与桌面美化工具",
+      "summary_cn": "这是一个系统与桌面美化方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
+      "audience": "想优化电脑桌面和系统的人",
+      "difficulty": "需要懂技术",
+      "category": "desktop",
       "secondary_categories": [
-        "privacy",
-        "developer"
+        "ai-chat"
       ],
-      "low_confidence": false,
+      "low_confidence": true,
       "model": "heuristic-fallback",
       "growth": {
         "today": null,
@@ -1454,10 +1381,49 @@
       "star_history": [
         {
           "date": "2026-11-29",
-          "stars": 262206
+          "stars": 14254
         }
       ],
-      "is_new": false
+      "is_new": true
+    },
+    "Marvisak/VIctory": {
+      "full_name": "Marvisak/VIctory",
+      "slug": "Marvisak--VIctory",
+      "owner": "Marvisak",
+      "name": "VIctory",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60314886?v=4",
+      "description": "An attempt at running GTA VI on PC",
+      "topics": [],
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "stars": 14228,
+      "forks": 2550,
+      "open_issues": 2411,
+      "created_at": "2026-11-23T21:47:25Z",
+      "pushed_at": "2026-11-25T23:27:48Z",
+      "html_url": "https://github.com/Marvisak/VIctory",
+      "is_fork": false,
+      "archived": false,
+      "title_cn": "VIctory：开发者基础设施工具",
+      "summary_cn": "这是一个开发者基础设施方向的工具，具体用途以仓库说明为准。点进详情页可以看原文和 README。",
+      "audience": "有技术基础、要搭开发环境的人",
+      "difficulty": "需要懂技术",
+      "category": "developer",
+      "secondary_categories": [],
+      "low_confidence": true,
+      "model": "heuristic-fallback",
+      "growth": {
+        "today": null,
+        "week": null,
+        "month": null
+      },
+      "star_history": [
+        {
+          "date": "2026-11-29",
+          "stars": 14228
+        }
+      ],
+      "is_new": true
     }
   },
   "boards": {
@@ -1481,10 +1447,10 @@
         "obra/superpowers",
         "affaan-m/ECC",
         "practical-tutorials/project-based-learning",
-        "deepseek-ai/deepseek-harness",
-        "996icu/996.ICU",
-        "NousResearch/hermes-agent",
-        "trimstray/the-book-of-secret-knowledge"
+        "storytold/craft-anything",
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri",
+        "Marvisak/VIctory"
       ],
       "cold_start": true,
       "metric": "today"
@@ -1509,10 +1475,10 @@
         "obra/superpowers",
         "affaan-m/ECC",
         "practical-tutorials/project-based-learning",
-        "deepseek-ai/deepseek-harness",
-        "996icu/996.ICU",
-        "NousResearch/hermes-agent",
-        "trimstray/the-book-of-secret-knowledge"
+        "storytold/craft-anything",
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri",
+        "Marvisak/VIctory"
       ],
       "cold_start": true,
       "metric": "week"
@@ -1537,10 +1503,10 @@
         "obra/superpowers",
         "affaan-m/ECC",
         "practical-tutorials/project-based-learning",
-        "deepseek-ai/deepseek-harness",
-        "996icu/996.ICU",
-        "NousResearch/hermes-agent",
-        "trimstray/the-book-of-secret-knowledge"
+        "storytold/craft-anything",
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri",
+        "Marvisak/VIctory"
       ],
       "cold_start": true,
       "metric": "month"
@@ -1565,10 +1531,10 @@
         "obra/superpowers",
         "affaan-m/ECC",
         "practical-tutorials/project-based-learning",
-        "deepseek-ai/deepseek-harness",
-        "996icu/996.ICU",
-        "NousResearch/hermes-agent",
-        "trimstray/the-book-of-secret-knowledge"
+        "storytold/craft-anything",
+        "deepseek-ai/dsh-superagent-prototype",
+        "libracoder/kiri",
+        "Marvisak/VIctory"
       ],
       "cold_start": false,
       "metric": "stars"
@@ -1576,8 +1542,13 @@
     "new": {
       "title": "新项目",
       "path": "/new",
-      "items": [],
-      "cold_start": true,
+      "items": [
+        "Marvisak/VIctory",
+        "libracoder/kiri",
+        "storytold/craft-anything",
+        "deepseek-ai/dsh-superagent-prototype"
+      ],
+      "cold_start": false,
       "metric": "stars"
     }
   }
