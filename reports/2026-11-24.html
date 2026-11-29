@@ -1,0 +1,1859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GitHub 雷达：总星 Top 20、今日新增、高星作者新项目与星速榜单。">
+  <meta name="color-scheme" content="light dark">
+  <title>GitHub 雷达 · 2026-11-24</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f9f9f7;
+      --surface: #fcfcfb;
+      --ink: #0b0b0b;
+      --ink-2: #52514e;
+      --muted: #6f6d67;
+      --line: #e1e0d9;
+      --baseline: #c3c2b7;
+      --series-1: #2a78d6;
+      --track: #e8f1fb;
+      --highlight-bg: #fbf2da;
+      --highlight-line: #e0b55a;
+      --highlight-ink: #5c3b00;
+      --good: #006300;
+      --border: rgba(11, 11, 11, 0.10);
+      --shadow: 0 1px 2px rgba(11, 11, 11, 0.04), 0 14px 32px rgba(11, 11, 11, 0.05);
+      --brand-surface: #0b0b0b;
+      --brand-ink: #fcfcfb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:where(:not([data-theme="light"])) {
+        color-scheme: dark;
+        --page: #0d0d0d;
+        --surface: #1a1a19;
+        --ink: #f0efec;
+        --ink-2: #c3c2b7;
+        --muted: #a6a49b;
+        --line: #2c2c2a;
+        --baseline: #383835;
+        --series-1: #3987e5;
+        --track: #102b4f;
+        --highlight-bg: #2a210d;
+        --highlight-line: #6b4f12;
+        --highlight-ink: #f0c04a;
+        --good: #0ca30c;
+        --border: rgba(255, 255, 255, 0.10);
+        --shadow: none;
+        --brand-surface: #f0efec;
+        --brand-ink: #0d0d0d;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --page: #0d0d0d;
+      --surface: #1a1a19;
+      --ink: #f0efec;
+      --ink-2: #c3c2b7;
+      --muted: #a6a49b;
+      --line: #2c2c2a;
+      --baseline: #383835;
+      --series-1: #3987e5;
+      --track: #102b4f;
+      --highlight-bg: #2a210d;
+      --highlight-line: #6b4f12;
+      --highlight-ink: #f0c04a;
+      --good: #0ca30c;
+      --border: rgba(255, 255, 255, 0.10);
+      --shadow: none;
+      --brand-surface: #f0efec;
+      --brand-ink: #0d0d0d;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--page);
+      background-image: radial-gradient(1100px 520px at 78% -12%, color-mix(in srgb, var(--series-1) 8%, transparent), transparent 64%);
+      background-repeat: no-repeat;
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    svg { display: block; }
+    button { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 100;
+      padding: 8px 12px; border-radius: 8px; background: var(--ink); color: var(--surface);
+      text-decoration: none; font-size: 13px;
+    }
+    .skip-link:focus { top: 12px; }
+    .visually-hidden {
+      position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+    :focus-visible { outline: 2px solid var(--series-1); outline-offset: 3px; border-radius: 4px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 30;
+      border-bottom: 1px solid var(--line);
+      background: var(--page);
+    }
+    @supports (backdrop-filter: blur(1px)) {
+      .site-header { background: color-mix(in srgb, var(--page) 86%, transparent); backdrop-filter: blur(14px); }
+    }
+    .header-inner { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+    .brand-mark {
+      width: 30px; height: 30px; flex: 0 0 auto; border-radius: 9px;
+      display: grid; place-items: center; background: var(--brand-surface); color: var(--brand-ink);
+    }
+    .brand-mark svg { width: 20px; height: 20px; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand-name { font-size: 14px; font-weight: 750; letter-spacing: -0.02em; }
+    .brand-sub { margin-top: 4px; font-size: 9px; font-weight: 650; letter-spacing: 0.16em; color: var(--ink-2); }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+    .icon-button, .copy-button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      min-height: 34px; padding: 0 11px; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); color: var(--ink); cursor: pointer; text-decoration: none;
+      font-size: 12px; font-weight: 600; transition: border-color .18s ease, background .18s ease;
+    }
+    .icon-button { width: 34px; padding: 0; }
+    .icon-button:hover, .copy-button:hover { border-color: var(--baseline); background: var(--page); }
+    .icon-button svg, .copy-button svg { width: 14px; height: 14px; }
+    .theme-glyph { font-size: 15px; line-height: 1; }
+    .copy-button.is-copied { border-color: var(--good); color: var(--good); }
+    .js-only { display: none; }
+    .js .js-only { display: inline-flex; }
+
+    .hero { padding: clamp(48px, 8vw, 92px) 0 0; }
+    .kicker {
+      margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--ink-2);
+    }
+    .hero h1 {
+      margin: 16px 0 0; max-width: 15ch;
+      font-size: clamp(44px, 7.2vw, 86px); line-height: 1.02;
+      letter-spacing: -0.045em; font-weight: 700; text-wrap: balance;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(transparent 70%, var(--track) 70%);
+      background: linear-gradient(transparent 70%, color-mix(in srgb, var(--series-1) 26%, transparent) 70%);
+      padding: 0 0.04em;
+    }
+    .lede { margin: 22px 0 0; max-width: 58ch; color: var(--ink-2); font-size: clamp(16px, 2vw, 19px); line-height: 1.6; }
+    .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 18px; color: var(--ink-2); font-size: 12px; }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; background: var(--good); flex: 0 0 auto; }
+    .status-dot.warn { background: var(--highlight-line); }
+    .token-line { display: inline-flex; align-items: center; gap: 7px; }
+
+    .kpis {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin: 34px 0 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .kpi { min-width: 0; padding: 18px 18px 18px 0; border-right: 1px solid var(--line); }
+    .kpi + .kpi { padding-left: 18px; }
+    .kpi:last-child { border-right: 0; }
+    .kpi-value { font-size: clamp(26px, 3.4vw, 38px); font-weight: 650; letter-spacing: -0.03em; line-height: 1; }
+    .kpi-label { margin-top: 8px; color: var(--ink-2); font-size: 12px; line-height: 1.4; }
+
+    .section-nav {
+      position: sticky; top: 64px; z-index: 20;
+      display: flex; gap: 6px; overflow-x: auto; padding: 10px 0;
+      border-bottom: 1px solid var(--line); background: var(--page);
+      scrollbar-width: none;
+    }
+    @supports (backdrop-filter: blur(1px)) {
+      .section-nav { background: color-mix(in srgb, var(--page) 88%, transparent); backdrop-filter: blur(14px); }
+    }
+    .section-nav::-webkit-scrollbar { display: none; }
+    .section-nav a {
+      flex: 0 0 auto; padding: 6px 10px; border: 1px solid transparent; border-radius: 999px;
+      color: var(--ink-2); font-size: 12px; text-decoration: none;
+    }
+    .section-nav a:hover { border-color: var(--line); color: var(--ink); }
+
+    .section { padding-top: 72px; scroll-margin-top: 132px; }
+    .section-head {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 420px);
+      gap: 24px; align-items: end; padding-top: 18px; border-top: 1px solid var(--line);
+    }
+    .section-head h2 { margin: 6px 0 0; font-size: clamp(28px, 4vw, 44px); line-height: 1.08; letter-spacing: -0.035em; }
+    .section-note { margin: 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.65; text-align: right; }
+    .chart-caption { margin: 10px 0 0; color: var(--muted); font-size: 11.5px; }
+
+    .top-list { list-style: none; margin: 24px 0 0; padding: 0; }
+    .top-row {
+      display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 14px;
+      padding: 18px 0 16px; border-bottom: 1px solid var(--line);
+    }
+    .top-row:hover { background: color-mix(in srgb, var(--series-1) 3%, transparent); }
+    .rank { padding-top: 4px; color: var(--ink-2); font-size: 13px; font-variant-numeric: tabular-nums; }
+    .rank-top { color: var(--ink); font-weight: 750; }
+    .top-main { min-width: 0; }
+    .repo-line { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .repo-name { color: var(--ink); font-size: 17px; font-weight: 650; letter-spacing: -0.01em; text-decoration: none; overflow-wrap: anywhere; }
+    .repo-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .repo-name.small { font-size: 15px; }
+    .stars { display: inline-flex; align-items: center; gap: 5px; color: var(--ink-2); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .icon-star { width: 13px; height: 13px; opacity: 0.65; }
+    .summary { margin: 7px 0 0; color: var(--ink); font-size: 15px; line-height: 1.65; max-width: 82ch; overflow-wrap: anywhere; }
+    .summary.compact { font-size: 13.5px; margin-top: 4px; }
+    .original {
+      margin: 4px 0 0; max-width: 92ch; color: var(--ink-2); font-size: 12.5px; line-height: 1.55;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; color: var(--ink-2); font-size: 12px; }
+    .meta a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line); }
+    .meta a:hover { color: var(--ink); border-color: var(--baseline); }
+    .owner-type { color: var(--muted); font-size: 11px; }
+    .chip { display: inline-flex; align-items: center; padding: 2px 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); font-size: 10.5px; line-height: 1.5; white-space: nowrap; }
+    .bar-track { height: 5px; margin-top: 12px; background: var(--track); border-radius: 0 4px 4px 0; overflow: hidden; }
+    .bar-fill { display: block; height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; min-width: 2px; }
+
+    .daily-summary {
+      display: flex; align-items: flex-start; gap: 10px; margin: 22px 0 0;
+      padding: 13px 15px; border: 1px solid var(--line); border-radius: 12px;
+      background: var(--surface); color: var(--ink-2); font-size: 13px; line-height: 1.6;
+    }
+    .daily-summary strong { color: var(--ink); }
+    .subhead { display: flex; align-items: baseline; gap: 8px; margin: 30px 0 0; font-size: 14px; font-weight: 700; letter-spacing: -0.01em; }
+    .subhead .count { color: var(--ink-2); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+    .card {
+      display: flex; flex-direction: column; gap: 9px; min-width: 0;
+      padding: 18px; border: 1px solid var(--line); border-radius: 14px;
+      background: var(--surface); box-shadow: var(--shadow);
+      transition: border-color .18s ease, transform .18s ease;
+    }
+    .card:hover { border-color: var(--baseline); transform: translateY(-1px); }
+    .card.is-highlight { border-color: var(--highlight-line); background: linear-gradient(180deg, var(--surface) 0%, var(--surface) 70%, var(--highlight-bg) 100%); }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .card .repo-name { font-size: 16px; }
+    .owner-line { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; color: var(--ink-2); font-size: 12px; }
+    .avatar {
+      width: 24px; height: 24px; flex: 0 0 auto; border-radius: 50%;
+      display: grid; place-items: center; background: var(--track); color: var(--series-1);
+      font-size: 10.5px; font-weight: 750;
+    }
+    .owner { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line); }
+    .owner:hover { color: var(--ink); }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px;
+      border: 1px solid var(--highlight-line); border-radius: 999px;
+      background: var(--highlight-bg); color: var(--highlight-ink);
+      font-size: 10.5px; font-weight: 700; line-height: 1.5;
+    }
+    .icon-crown { width: 11px; height: 11px; flex: 0 0 auto; }
+    .card .summary { font-size: 14px; }
+    .card .original { font-size: 12px; }
+    .card .meta { margin-top: 0; }
+    .prior {
+      display: flex; align-items: flex-start; gap: 7px; margin-top: auto;
+      padding: 9px 10px; border-radius: 9px;
+      background: var(--highlight-bg); color: var(--highlight-ink);
+      font-size: 11.5px; line-height: 1.5;
+    }
+    .prior a { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+    .prior .icon-crown { margin-top: 1px; }
+
+    .tabs-wrap { margin-top: 24px; }
+    .tabs { display: none; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+    .tabs-ready .tabs { display: flex; }
+    .tab {
+      appearance: none; border: 0; background: transparent; color: var(--ink-2);
+      padding: 10px 12px; border-bottom: 2px solid transparent; cursor: pointer;
+      font-size: 13px; font-weight: 600;
+    }
+    .tab:hover { color: var(--ink); }
+    .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--series-1); }
+    .panel { padding-top: 16px; }
+    .panel-note { margin: 0 0 4px; color: var(--ink-2); font-size: 12px; line-height: 1.6; }
+    .tabs-ready .panel { display: none; }
+    .tabs-ready .panel.is-active { display: block; }
+    .compact-list { list-style: none; margin: 0; padding: 0; }
+    .compact-row { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .compact-row:last-child { border-bottom: 0; }
+    .compact-head { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .compact-metric { color: var(--ink-2); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .compact-bar { height: 4px; margin-top: 9px; background: var(--track); border-radius: 0 4px 4px 0; overflow: hidden; }
+    .compact-bar span { display: block; height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; min-width: 2px; }
+    .empty { margin: 16px 0; color: var(--ink-2); font-size: 13px; }
+
+    .method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+    .method-card { padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .method-card h3 { margin: 0 0 6px; font-size: 13.5px; letter-spacing: -0.01em; }
+    .method-card p { margin: 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.65; }
+    .method-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 34px;
+      padding: 0 12px; border: 1px solid var(--line); border-radius: 999px;
+      background: var(--surface); color: var(--ink); text-decoration: none; font-size: 12px; font-weight: 600;
+    }
+    .button:hover { border-color: var(--baseline); }
+    .note-warn {
+      margin-top: 18px; padding: 12px 14px; border-left: 2px solid var(--highlight-line);
+      background: var(--highlight-bg); color: var(--highlight-ink); font-size: 12px; line-height: 1.6; border-radius: 0 8px 8px 0;
+    }
+    .site-footer {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      margin-top: 70px; padding: 22px 0 40px; border-top: 1px solid var(--line);
+      color: var(--ink-2); font-size: 11.5px; line-height: 1.6;
+    }
+    .site-footer a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line); }
+
+    @media (max-width: 900px) {
+      .section-head { grid-template-columns: 1fr; gap: 10px; }
+      .section-note { text-align: left; max-width: 76ch; }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(1120px, calc(100% - 28px)); }
+      .header-inner { min-height: 56px; }
+      .brand-sub { display: none; }
+      .section-nav { top: 56px; }
+      .hero { padding-top: 42px; }
+      .hero h1 { letter-spacing: -0.035em; }
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi { padding: 16px 14px 16px 0; border-bottom: 1px solid var(--line); }
+      .kpi + .kpi { padding-left: 14px; }
+      .kpi:nth-child(2) { border-right: 0; }
+      .kpi:nth-child(3) { padding-left: 0; }
+      .kpi:nth-child(3), .kpi:nth-child(4) { border-bottom: 0; }
+      .kpi:nth-child(4) { border-right: 0; }
+      .cards { grid-template-columns: 1fr; }
+      .method-grid { grid-template-columns: 1fr; }
+      .top-row { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+      .top-row .rank { font-size: 12px; }
+      .daily-summary { flex-direction: column; gap: 4px; }
+      .copy-button .copy-label { display: none; }
+      .copy-button { width: 34px; padding: 0; }
+    }
+    @media (max-width: 440px) {
+      .hero h1 { font-size: clamp(37px, 12vw, 54px); }
+      .card-top { flex-direction: column; gap: 5px; }
+      .stars { white-space: normal; }
+      .compact-head { align-items: flex-start; flex-direction: column; gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+    @media print {
+      .site-header, .section-nav, .header-actions, .tabs, .method-links, .hero-meta, .site-footer { display: none !important; }
+      body { background: #fff; color: #000; }
+      .card, .top-row, .method-card { break-inside: avoid; }
+      .bar-track, .bar-fill, .compact-bar, .compact-bar span { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top20" aria-label="GitHub 雷达首页">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.2" opacity=".45"/><circle cx="12" cy="12" r="4.2" opacity=".7"/><path d="M12 12l5.8-5.8"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">GitHub 雷达</span>
+          <span class="brand-sub">REPO RADAR</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="copy-button js-only" id="copy-share" type="button" aria-label="复制分享文案">
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="5" width="8" height="9" rx="1.5"/><path d="M3 11V3.5A1.5 1.5 0 014.5 2H10"/></svg><span class="copy-label">复制分享文案</span>
+        </button>
+        <button class="icon-button js-only" id="theme-toggle" type="button" aria-label="切换深色模式" aria-pressed="false">
+          <span class="theme-glyph" aria-hidden="true">◐</span><span class="theme-label visually-hidden">深色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="kicker">DAILY GITHUB RADAR · 2026-11-24</p>
+        <h1 id="page-title">今天 GitHub 上<br><span class="accent">值得看的东西</span></h1>
+        <p class="lede">总星 Top 20、今日新增，以及发布者此前有高星项目的团队。少一点信息噪音，多一点可以直接点开的东西。</p>
+        <div class="hero-meta">
+          <span><span class="token-line"><span class="status-dot warn" aria-hidden="true"></span>未设置 GITHUB_TOKEN：星速使用快照 / 事件采样，作者 API 查询最多 10 位</span></span>
+          <span>生成于 2026-11-24T15:48:24+00:00 UTC</span>
+        </div>
+
+        <div class="kpis" aria-label="关键数字">
+          <div class="kpi">
+            <div class="kpi-value">942</div>
+            <div class="kpi-label">本次扫描仓库</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-value">100</div>
+            <div class="kpi-label">今日新增入榜</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-value">1</div>
+            <div class="kpi-label">高星作者新项目</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-value">18</div>
+            <div class="kpi-label">星速样本</div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="section-nav" aria-label="页面目录">
+        <a href="#top20">总星 Top 20</a>
+        <a href="#daily">今日新增</a>
+        <a href="#boards">更多雷达</a>
+        <a href="#method">数据说明</a>
+      </nav>
+
+      <section class="section" id="top20" aria-labelledby="top-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">01 / ALL-TIME</p>
+            <h2 id="top-title">总星 Top 20</h2>
+          </div>
+          <p class="section-note">全 GitHub 当前 stars 最多的 20 个仓库（排除 fork 与归档）。条形长度相对第 1 名，数值已直接标注。</p>
+        </div>
+        <ol class="top-list">
+          
+        <li class="top-row">
+          <div class="rank rank-top" aria-hidden="true">01</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener noreferrer">codecrafters-io/build-your-own-x</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>565,219</span>
+            </div>
+            <p class="summary">Master programming by recreating your favorite technologies from scratch.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/codecrafters-io" target="_blank" rel="noopener noreferrer">@codecrafters-io</a><span class="owner-type">组织</span></span>
+              <span>Markdown</span>
+              <span>创建 2018-05-09</span>
+              <span>Forks 52,817</span>
+              <span class="chip">开发工具</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:100.0%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank rank-top" aria-hidden="true">02</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer">sindresorhus/awesome</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>542,114</span>
+            </div>
+            <p class="summary">😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/sindresorhus" target="_blank" rel="noopener noreferrer">@sindresorhus</a><span class="owner-type">用户</span></span>
+              
+              <span>创建 2014-07-11</span>
+              <span>Forks 38,652</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:95.9%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank rank-top" aria-hidden="true">03</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener noreferrer">public-apis/public-apis</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>501,162</span>
+            </div>
+            <p class="summary">A collective list of free APIs</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/public-apis" target="_blank" rel="noopener noreferrer">@public-apis</a><span class="owner-type">组织</span></span>
+              <span>Python</span>
+              <span>创建 2016-03-20</span>
+              <span>Forks 56,326</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:88.7%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">04</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/morluto/rea" target="_blank" rel="noopener noreferrer">morluto/rea</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>476,649</span>
+            </div>
+            <p class="summary">用智能体逆向分析应用行为乃至原生二进制文件。</p>
+            <p class="original">Reverse engineer anything with agents, from app behavior down to native binaries.</p>
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/morluto" target="_blank" rel="noopener noreferrer">@morluto</a><span class="owner-type">用户</span></span>
+              <span>TypeScript</span>
+              <span>创建 2026-04-14</span>
+              <span>Forks 116,071</span>
+              <span class="chip">开发工具</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:84.3%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">05</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/freeCodeCamp/freeCodeCamp" target="_blank" rel="noopener noreferrer">freeCodeCamp/freeCodeCamp</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>459,568</span>
+            </div>
+            <p class="summary">freeCodeCamp.org&#x27;s open-source codebase and curriculum. Learn math, programming, and computer science for free.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/freeCodeCamp" target="_blank" rel="noopener noreferrer">@freeCodeCamp</a><span class="owner-type">组织</span></span>
+              <span>TypeScript</span>
+              <span>创建 2014-12-24</span>
+              <span>Forks 47,395</span>
+              <span class="chip">开发工具</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:81.3%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">06</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/EbookFoundation/free-programming-books" target="_blank" rel="noopener noreferrer">EbookFoundation/free-programming-books</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>402,184</span>
+            </div>
+            <p class="summary">:books: Freely available programming books</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/EbookFoundation" target="_blank" rel="noopener noreferrer">@EbookFoundation</a><span class="owner-type">组织</span></span>
+              <span>Python</span>
+              <span>创建 2013-10-11</span>
+              <span>Forks 67,227</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:71.2%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">07</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener noreferrer">openclaw/openclaw</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>395,147</span>
+            </div>
+            <p class="summary">The AI that really does things. Any OS. Any Platform. The lobster way. 🦞</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/openclaw" target="_blank" rel="noopener noreferrer">@openclaw</a><span class="owner-type">组织</span></span>
+              <span>TypeScript</span>
+              <span>创建 2025-11-24</span>
+              <span>Forks 82,964</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:69.9%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">08</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreferrer">donnemartin/system-design-primer</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>379,017</span>
+            </div>
+            <p class="summary">Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/donnemartin" target="_blank" rel="noopener noreferrer">@donnemartin</a><span class="owner-type">用户</span></span>
+              <span>Python</span>
+              <span>创建 2017-02-26</span>
+              <span>Forks 59,352</span>
+              <span class="chip">设计/多媒体</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:67.1%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">09</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/nilbuild/developer-roadmap" target="_blank" rel="noopener noreferrer">nilbuild/developer-roadmap</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>372,682</span>
+            </div>
+            <p class="summary">Interactive roadmaps, guides and other educational content to help developers grow in their careers.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/nilbuild" target="_blank" rel="noopener noreferrer">@nilbuild</a><span class="owner-type">用户</span></span>
+              <span>TypeScript</span>
+              <span>创建 2017-03-15</span>
+              <span>Forks 45,386</span>
+              <span class="chip">开发工具</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:65.9%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">10</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/jwasham/coding-interview-university" target="_blank" rel="noopener noreferrer">jwasham/coding-interview-university</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>364,968</span>
+            </div>
+            <p class="summary">A complete computer science study plan to become a software engineer.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/jwasham" target="_blank" rel="noopener noreferrer">@jwasham</a><span class="owner-type">用户</span></span>
+              
+              <span>创建 2016-06-06</span>
+              <span>Forks 85,216</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:64.6%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">11</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/awesome-selfhosted/awesome-selfhosted" target="_blank" rel="noopener noreferrer">awesome-selfhosted/awesome-selfhosted</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>340,090</span>
+            </div>
+            <p class="summary">可自托管的免费软件与网络服务精选清单</p>
+            <p class="original">A list of Free Software network services and web applications which can be hosted on your own servers</p>
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/awesome-selfhosted" target="_blank" rel="noopener noreferrer">@awesome-selfhosted</a><span class="owner-type">组织</span></span>
+              
+              <span>创建 2015-06-01</span>
+              <span>Forks 15,922</span>
+              <span class="chip">自托管</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:60.2%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">12</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/vinta/awesome-python" target="_blank" rel="noopener noreferrer">vinta/awesome-python</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>336,856</span>
+            </div>
+            <p class="summary">The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/vinta" target="_blank" rel="noopener noreferrer">@vinta</a><span class="owner-type">用户</span></span>
+              <span>Python</span>
+              <span>创建 2014-06-27</span>
+              <span>Forks 29,139</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:59.6%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">13</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>331,957</span>
+            </div>
+            <p class="summary">Skills for Real Engineers. Straight from my .agents directory.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/mattpocock" target="_blank" rel="noopener noreferrer">@mattpocock</a><span class="owner-type">用户</span></span>
+              <span>Shell</span>
+              <span>创建 2026-02-03</span>
+              <span>Forks 27,893</span>
+              <span class="chip">Skills</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:58.7%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">14</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>325,694</span>
+            </div>
+            <p class="summary">An agentic skills framework &amp; software development methodology that works.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/obra" target="_blank" rel="noopener noreferrer">@obra</a><span class="owner-type">用户</span></span>
+              <span>Shell</span>
+              <span>创建 2025-10-09</span>
+              <span>Forks 28,884</span>
+              <span class="chip">Skills</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:57.6%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">15</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>309,997</span>
+            </div>
+            <p class="summary">为 Claude Code 等编码代理提供技能、记忆与安全优化的性能增强系统</p>
+            <p class="original">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/affaan-m" target="_blank" rel="noopener noreferrer">@affaan-m</a><span class="owner-type">用户</span></span>
+              <span>JavaScript</span>
+              <span>创建 2026-01-18</span>
+              <span>Forks 45,576</span>
+              <span class="chip">AI Agent</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:54.8%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">16</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/practical-tutorials/project-based-learning" target="_blank" rel="noopener noreferrer">practical-tutorials/project-based-learning</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>290,384</span>
+            </div>
+            <p class="summary">Curated list of project-based tutorials</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/practical-tutorials" target="_blank" rel="noopener noreferrer">@practical-tutorials</a><span class="owner-type">组织</span></span>
+              <span>Python</span>
+              <span>创建 2017-04-12</span>
+              <span>Forks 36,856</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:51.4%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">17</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener noreferrer">deepseek-ai/deepseek-harness</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>286,478</span>
+            </div>
+            <p class="summary">DeepSeek 的代理运行框架，所有功能都以插件形式实现</p>
+            <p class="original">DeepSeek Harness: Everything is a Plugin.</p>
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/deepseek-ai" target="_blank" rel="noopener noreferrer">@deepseek-ai</a><span class="owner-type">组织</span></span>
+              <span>TypeScript</span>
+              <span>创建 2026-08-13</span>
+              <span>Forks 35,688</span>
+              <span class="chip">AI Agent</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:50.7%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">18</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/996icu/996.ICU" target="_blank" rel="noopener noreferrer">996icu/996.ICU</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>277,259</span>
+            </div>
+            <p class="summary">Repo for counting stars and contributing. Press F to pay respect to glorious developers.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/996icu" target="_blank" rel="noopener noreferrer">@996icu</a><span class="owner-type">用户</span></span>
+              
+              <span>创建 2019-03-26</span>
+              <span>Forks 20,620</span>
+              <span class="chip">其他</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:49.1%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">19</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>265,823</span>
+            </div>
+            <p class="summary">The agent that grows with you</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/NousResearch" target="_blank" rel="noopener noreferrer">@NousResearch</a><span class="owner-type">组织</span></span>
+              <span>Python</span>
+              <span>创建 2025-07-22</span>
+              <span>Forks 60,193</span>
+              <span class="chip">AI Agent</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:47.0%"></span></div>
+          </div>
+        </li>
+        <li class="top-row">
+          <div class="rank" aria-hidden="true">20</div>
+          <div class="top-main">
+            <div class="repo-line">
+              <a class="repo-name" href="https://github.com/trimstray/the-book-of-secret-knowledge" target="_blank" rel="noopener noreferrer">trimstray/the-book-of-secret-knowledge</a>
+              <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>260,999</span>
+            </div>
+            <p class="summary">A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</p>
+            
+            <div class="meta">
+              <span>发布者 <a href="https://github.com/trimstray" target="_blank" rel="noopener noreferrer">@trimstray</a><span class="owner-type">用户</span></span>
+              
+              <span>创建 2018-06-23</span>
+              <span>Forks 14,956</span>
+              <span class="chip">开发工具</span>
+            </div>
+            <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:46.2%"></span></div>
+          </div>
+        </li>
+        </ol>
+        <p class="chart-caption">条形长度相对第 1 名；stars 数值已直接标注。数据为 2026-11-24 快照。</p>
+      </section>
+
+      <section class="section" id="daily" aria-labelledby="daily-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">02 / TODAY</p>
+            <h2 id="daily-title">今日新增</h2>
+          </div>
+          <p class="section-note">最近 2 个自然日（UTC）创建、stars ≥ 10；共 100 个入榜，按高星作者优先、stars 排序。👑 表示发布者此前最高项目 ≥ 10000 stars；作者历史为本地匹配 + 抽样查询，未标注不代表没有高星项目。</p>
+        </div>
+        <div class="daily-summary">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>共 <strong>100</strong> 个今日新增入榜，其中 <strong>1</strong> 个来自高星作者。当前展示 <strong>18</strong> 个，完整数据见 JSON。</span>
+        </div>
+
+        <h3 class="subhead">👑 高星作者的新项目 <span class="count">展示 1 个</span></h3>
+        <div class="cards">
+          
+        <article class="card is-highlight">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/boykopovar/AnyBox" target="_blank" rel="noopener noreferrer">boykopovar/AnyBox</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>209</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">B</span>
+            <a class="owner" href="https://github.com/boykopovar" target="_blank" rel="noopener noreferrer">@boykopovar</a>
+            <span class="owner-type">用户</span>
+            <span class="badge"><svg class="icon-crown" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M1.8 4.7l3.1 2.2L8 2.6l3.1 4.3 3.1-2.2-1.1 7H2.9L1.8 4.7zm2 8.1h8.4v1.2H3.8z"/></svg>高星作者</span>
+          </div>
+          <p class="summary">Compatibility layer for Xbox Series apps on Windows</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>C++</span>
+            <span>Forks 10</span>
+            <span class="chip">其他</span>
+          </div>
+          <div class="prior"><svg class="icon-crown" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M1.8 4.7l3.1 2.2L8 2.6l3.1 4.3 3.1-2.2-1.1 7H2.9L1.8 4.7zm2 8.1h8.4v1.2H3.8z"/></svg><span>发布者此前最高：<a href="https://github.com/boykopovar/AnyPS5" target="_blank" rel="noopener noreferrer">boykopovar/AnyPS5</a> · 61,216 stars</span></div>
+        </article>
+        </div>
+
+        <h3 class="subhead">其他今日新增 <span class="count">展示 17 个</span></h3>
+        <div class="cards">
+          
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/Marvisak/VIctory" target="_blank" rel="noopener noreferrer">Marvisak/VIctory</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>9,567</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">M</span>
+            <a class="owner" href="https://github.com/Marvisak" target="_blank" rel="noopener noreferrer">@Marvisak</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">尝试在 PC 上运行 GTA VI 的项目</p>
+          <p class="original">An attempt at running GTA VI on PC</p>
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>Rust</span>
+            <span>Forks 1,330</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/ubiquitarianism/leonida" target="_blank" rel="noopener noreferrer">ubiquitarianism/leonida</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>1,407</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">U</span>
+            <a class="owner" href="https://github.com/ubiquitarianism" target="_blank" rel="noopener noreferrer">@ubiquitarianism</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">GTA VI 的 Xbox 转 PC 移植接口 Leonida 的延续项目</p>
+          <p class="original">A continuation of Leonida, the Xbox &gt; PC port interface of GTA VI</p>
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>Python</span>
+            <span>Forks 297</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/LeonidaReforge/Leonida" target="_blank" rel="noopener noreferrer">LeonidaReforge/Leonida</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>407</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">L</span>
+            <a class="owner" href="https://github.com/LeonidaReforge" target="_blank" rel="noopener noreferrer">@LeonidaReforge</a>
+            <span class="owner-type">组织</span>
+            
+          </div>
+          <p class="summary">Community-driven continuation of the Leonida project</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>Python</span>
+            <span>Forks 53</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/chanke17/KuroCat" target="_blank" rel="noopener noreferrer">chanke17/KuroCat</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>353</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">C</span>
+            <a class="owner" href="https://github.com/chanke17" target="_blank" rel="noopener noreferrer">@chanke17</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">macOS 与 Windows 桌面猫咪宠物，响应键鼠输入并有 2.5D 头部追踪</p>
+          <p class="original">🐱 Native macOS &amp; Windows desktop cat pet with full-state keyboard/mouse capture (typing &amp; gaming), 2.5D head tracking, hunting boba eyes, and Black/Siamese skins</p>
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>C++</span>
+            <span>Forks 40</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/lenguyenkhang816792-arch/gta-6-pc-emulator" target="_blank" rel="noopener noreferrer">lenguyenkhang816792-arch/gta-6-pc-emulator</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>340</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">L</span>
+            <a class="owner" href="https://github.com/lenguyenkhang816792-arch" target="_blank" rel="noopener noreferrer">@lenguyenkhang816792-arch</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">GTA 6 PC Emulator: Your Portal to Grand Theft Auto VI on Windows</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/ProjectLeonidaL/leonida" target="_blank" rel="noopener noreferrer">ProjectLeonidaL/leonida</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>273</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">P</span>
+            <a class="owner" href="https://github.com/ProjectLeonidaL" target="_blank" rel="noopener noreferrer">@ProjectLeonidaL</a>
+            <span class="owner-type">组织</span>
+            
+          </div>
+          <p class="summary">Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>Python</span>
+            <span>Forks 31</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/SulphurS16/Regaliant" target="_blank" rel="noopener noreferrer">SulphurS16/Regaliant</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>262</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">S</span>
+            <a class="owner" href="https://github.com/SulphurS16" target="_blank" rel="noopener noreferrer">@SulphurS16</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Unofficial Windows PC port of Demon&#x27;s Souls (2020), Bluepoint&#x27;s PS5 remake. Runs your own copy of the PS5 game (PPSA01341, version 1.07). No game files included.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>Rust</span>
+            <span>Forks 1</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/rambailiffhaul/sims4-updater-unlocker-dlc" target="_blank" rel="noopener noreferrer">rambailiffhaul/sims4-updater-unlocker-dlc</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>221</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">R</span>
+            <a class="owner" href="https://github.com/rambailiffhaul" target="_blank" rel="noopener noreferrer">@rambailiffhaul</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">（暂无描述）</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            
+            <span>Forks 0</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/GleamThunder/fortnite-pirate-chest-map" target="_blank" rel="noopener noreferrer">GleamThunder/fortnite-pirate-chest-map</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>213</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">G</span>
+            <a class="owner" href="https://github.com/GleamThunder" target="_blank" rel="noopener noreferrer">@GleamThunder</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">（暂无描述）</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            
+            <span>Forks 0</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/duwqijlk/browser-capture" target="_blank" rel="noopener noreferrer">duwqijlk/browser-capture</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>188</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">D</span>
+            <a class="owner" href="https://github.com/duwqijlk" target="_blank" rel="noopener noreferrer">@duwqijlk</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Zero-dependency browser CDP + stealth Hook capture &amp; reverse-engineering AI Skill / CLI for BitBrowser, AdsPower, and Chrome/VisibleV8</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>JavaScript</span>
+            <span>Forks 94</span>
+            <span class="chip">Skills</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/tanthgyvfhn/rob-run-mod-trainer" target="_blank" rel="noopener noreferrer">tanthgyvfhn/rob-run-mod-trainer</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>178</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">T</span>
+            <a class="owner" href="https://github.com/tanthgyvfhn" target="_blank" rel="noopener noreferrer">@tanthgyvfhn</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Play Rob Run with a mod trainer that surfaces live tips and status panels.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-23</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/isadhanjana-cpu/gta-5-enhanced-mod-menu" target="_blank" rel="noopener noreferrer">isadhanjana-cpu/gta-5-enhanced-mod-menu</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>178</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">I</span>
+            <a class="owner" href="https://github.com/isadhanjana-cpu" target="_blank" rel="noopener noreferrer">@isadhanjana-cpu</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">In-game tools and live stats for GTA 5 Enhanced, built for quick access.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">设计/多媒体</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/injectingon5m-alt/pubg-map-hack" target="_blank" rel="noopener noreferrer">injectingon5m-alt/pubg-map-hack</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>178</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">I</span>
+            <a class="owner" href="https://github.com/injectingon5m-alt" target="_blank" rel="noopener noreferrer">@injectingon5m-alt</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Live map intel and HUD overlays that keep PUBG squad decisions sharp.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">其他</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/zdffdffs/polar-client-skyblock-mining-tafalin" target="_blank" rel="noopener noreferrer">zdffdffs/polar-client-skyblock-mining-tafalin</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>177</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">Z</span>
+            <a class="owner" href="https://github.com/zdffdffs" target="_blank" rel="noopener noreferrer">@zdffdffs</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Polar Client: Skyblock mining workflows with live stat tracking for Tafalin.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">设计/多媒体</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/yessinefaires/slay-the-spire-2-trainer" target="_blank" rel="noopener noreferrer">yessinefaires/slay-the-spire-2-trainer</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>177</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">Y</span>
+            <a class="owner" href="https://github.com/yessinefaires" target="_blank" rel="noopener noreferrer">@yessinefaires</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Live combat aids and readable status panels for Slay the Spire 2 runs.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">设计/多媒体</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/velorcolllections/capcut-pro-jafalor-video-editor" target="_blank" rel="noopener noreferrer">velorcolllections/capcut-pro-jafalor-video-editor</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>177</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">V</span>
+            <a class="owner" href="https://github.com/velorcolllections" target="_blank" rel="noopener noreferrer">@velorcolllections</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Video editing workspace with multi-track timeline, effects, and export controls.</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">设计/多媒体</span>
+          </div>
+          
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="https://github.com/saravanan1219/marvel-rivals-cheat-download" target="_blank" rel="noopener noreferrer">saravanan1219/marvel-rivals-cheat-download</a>
+            <span class="stars"><svg class="icon-star" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z"/></svg>177</span>
+          </div>
+          <div class="owner-line">
+            <span class="avatar" aria-hidden="true">S</span>
+            <a class="owner" href="https://github.com/saravanan1219" target="_blank" rel="noopener noreferrer">@saravanan1219</a>
+            <span class="owner-type">用户</span>
+            
+          </div>
+          <p class="summary">Marvel Rivals tooling that puts live match intel and aim support right where you need</p>
+          
+          <div class="meta">
+            <span>创建 2026-11-24</span>
+            <span>HTML</span>
+            <span>Forks 0</span>
+            <span class="chip">设计/多媒体</span>
+          </div>
+          
+        </article>
+        </div>
+      </section>
+
+      <section class="section" id="boards" aria-labelledby="boards-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">03 / SIGNALS</p>
+            <h2 id="boards-title">更多雷达</h2>
+          </div>
+          <p class="section-note">星速、最近 30 天新项目、100–3,000 stars 的潜力股，以及 AI Agent / Skills / MCP 专题。每个榜单取前 8 个。</p>
+        </div>
+        
+        <div class="tabs-wrap" data-tabs>
+          <div class="tabs tabs-nav" role="tablist" aria-label="更多榜单">
+            <button class="tab" id="tab-speed" role="tab" aria-selected="true" aria-controls="panel-speed" data-tab="speed">星速榜</button><button class="tab" id="tab-new" role="tab" aria-selected="false" aria-controls="panel-new" data-tab="new">新项目</button><button class="tab" id="tab-gems" role="tab" aria-selected="false" aria-controls="panel-gems" data-tab="gems">潜力股</button><button class="tab" id="tab-ai" role="tab" aria-selected="false" aria-controls="panel-ai" data-tab="ai">AI 专题</button>
+          </div>
+          <div class="panels">
+        <div class="panel" id="panel-speed" data-panel="speed" role="tabpanel" aria-labelledby="tab-speed">
+          <p class="panel-note">按近期日均净增 stars 排序。带 * 的事件采样为估算值；繁忙仓库误差较大。</p>
+          <ul class="compact-list">
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+                <span class="compact-metric">近期约 +930/天*</span>
+              </div>
+              <p class="summary compact">为 Claude Code 等编码代理提供技能、记忆与安全优化的性能增强系统</p>
+              <div class="meta">
+                <span>@affaan-m</span>
+                <span>⭐ 309,997</span>
+                <span class="chip">AI Agent</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:100.0%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">DietrichGebert/ponytail</a>
+                <span class="compact-metric">近期约 +640/天*</span>
+              </div>
+              <p class="summary compact">让 AI 编码代理少写代码、优先选择最简方案</p>
+              <div class="meta">
+                <span>@DietrichGebert</span>
+                <span>⭐ 197,868</span>
+                <span class="chip">Skills</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:68.8%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener noreferrer">deepseek-ai/deepseek-harness</a>
+                <span class="compact-metric">近期约 +622/天*</span>
+              </div>
+              <p class="summary compact">DeepSeek 的代理运行框架，所有功能都以插件形式实现</p>
+              <div class="meta">
+                <span>@deepseek-ai</span>
+                <span>⭐ 286,478</span>
+                <span class="chip">AI Agent</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:66.9%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/awesome-selfhosted/awesome-selfhosted" target="_blank" rel="noopener noreferrer">awesome-selfhosted/awesome-selfhosted</a>
+                <span class="compact-metric">近期约 +369/天*</span>
+              </div>
+              <p class="summary compact">可自托管的免费软件与网络服务精选清单</p>
+              <div class="meta">
+                <span>@awesome-selfhosted</span>
+                <span>⭐ 340,090</span>
+                <span class="chip">自托管</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:39.7%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener noreferrer">Ebony-Vinyl/dsh-our-free-model</a>
+                <span class="compact-metric">近期约 +348/天*</span>
+              </div>
+              <p class="summary compact">为 dsh 提供免登录、免 API Key 的模型接入插件。</p>
+              <div class="meta">
+                <span>@Ebony-Vinyl</span>
+                <span>⭐ 85,783</span>
+                <span class="chip">LLM 工具</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:37.4%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener noreferrer">Gathin23/cleanyourtv</a>
+                <span class="compact-metric">近期约 +243/天*</span>
+              </div>
+              <p class="summary compact">通过 Wi-Fi 精简 Android/Google TV 预装应用，并换成 Apple TV 风格主页</p>
+              <div class="meta">
+                <span>@Gathin23</span>
+                <span>⭐ 60,724</span>
+                <span class="chip">其他</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:26.1%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/ivall/xcl" target="_blank" rel="noopener noreferrer">ivall/xcl</a>
+                <span class="compact-metric">近期约 +212/天*</span>
+              </div>
+              <p class="summary compact">在 Windows 上提供 Xbox Series 兼容层，原生运行主机游戏代码</p>
+              <div class="meta">
+                <span>@ivall</span>
+                <span>⭐ 6,894</span>
+                <span class="chip">其他</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:22.8%"></span></div>
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener noreferrer">deepseek-ai/dsh-superagent-prototype</a>
+                <span class="compact-metric">近期约 +159/天*</span>
+              </div>
+              <p class="summary compact">探索更自主的代理系统的原型实现</p>
+              <div class="meta">
+                <span>@deepseek-ai</span>
+                <span>⭐ 24,450</span>
+                <span class="chip">AI Agent</span>
+              </div>
+              <div class="compact-bar" aria-hidden="true"><span style="width:17.1%"></span></div>
+            </div>
+          </li></ul>
+        </div>
+        <div class="panel" id="panel-new" data-panel="new" role="tabpanel" aria-labelledby="tab-new">
+          <p class="panel-note">创建于最近 30 天内，按 stars / 年龄（自创建日均）排序。</p>
+          <ul class="compact-list">
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/storytold/craft-anything" target="_blank" rel="noopener noreferrer">storytold/craft-anything</a>
+                <span class="compact-metric">自创建日均 +1,776/天</span>
+              </div>
+              <p class="summary compact">理解任意软件如何运作，并打造自己的版本</p>
+              <div class="meta">
+                <span>@storytold</span>
+                <span>⭐ 42,634</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/ubiquitarianism/leonida" target="_blank" rel="noopener noreferrer">ubiquitarianism/leonida</a>
+                <span class="compact-metric">自创建日均 +1,407/天</span>
+              </div>
+              <p class="summary compact">GTA VI 的 Xbox 转 PC 移植接口 Leonida 的延续项目</p>
+              <div class="meta">
+                <span>@ubiquitarianism</span>
+                <span>⭐ 1,407</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener noreferrer">erkamyaman/rust-anything</a>
+                <span class="compact-metric">自创建日均 +1,135/天</span>
+              </div>
+              <p class="summary compact">把 TypeScript、Python、C、Go、Ruby、Java 应用逐步重写为 Rust，每步对照原行为验证</p>
+              <div class="meta">
+                <span>@erkamyaman</span>
+                <span>⭐ 9,083</span>
+                <span class="chip">开发工具</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener noreferrer">ccch1mneyyy/dsh-Go</a>
+                <span class="compact-metric">自创建日均 +1,041/天</span>
+              </div>
+              <p class="summary compact">在手机上本机运行 DeepSeek Harness，并可远程控制电脑</p>
+              <div class="meta">
+                <span>@ccch1mneyyy</span>
+                <span>⭐ 31,218</span>
+                <span class="chip">AI Agent</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/os6/nospeaker" target="_blank" rel="noopener noreferrer">os6/nospeaker</a>
+                <span class="compact-metric">自创建日均 +831/天</span>
+              </div>
+              <p class="summary compact">让 MacBook 触控板用振动马达“说话”</p>
+              <div class="meta">
+                <span>@os6</span>
+                <span>⭐ 1,662</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/heydamir/unslop" target="_blank" rel="noopener noreferrer">heydamir/unslop</a>
+                <span class="compact-metric">自创建日均 +813/天</span>
+              </div>
+              <p class="summary compact">将 AI 生成的粗糙界面改造为有设计感的界面</p>
+              <div class="meta">
+                <span>@heydamir</span>
+                <span>⭐ 21,139</span>
+                <span class="chip">Skills</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/AFK-surf/xnulinux" target="_blank" rel="noopener noreferrer">AFK-surf/xnulinux</a>
+                <span class="compact-metric">自创建日均 +753/天</span>
+              </div>
+              <p class="summary compact">在 Linux 中以内核模块运行 XNU，为 arm64 提供 macOS 兼容环境</p>
+              <div class="meta">
+                <span>@AFK-surf</span>
+                <span>⭐ 3,013</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/4lwayz/portwatch-vi" target="_blank" rel="noopener noreferrer">4lwayz/portwatch-vi</a>
+                <span class="compact-metric">自创建日均 +683/天</span>
+              </div>
+              <p class="summary compact">每日更新，追踪 GTA VI 在 PC 上的社区重编译与模拟进展</p>
+              <div class="meta">
+                <span>@4lwayz</span>
+                <span>⭐ 2,048</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li></ul>
+        </div>
+        <div class="panel" id="panel-gems" data-panel="gems" role="tabpanel" aria-labelledby="tab-gems">
+          <p class="panel-note">100–3000 stars，最近 14 天有更新；优先看星速，其次看创建期增速与 fork 互动。</p>
+          <ul class="compact-list">
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/omonkeyz/xbox-emulator" target="_blank" rel="noopener noreferrer">omonkeyz/xbox-emulator</a>
+                <span class="compact-metric">自创建日均 +589/天</span>
+              </div>
+              <p class="summary compact">记录在 PC 上运行 Xbox Series X|S 游戏的进展笔记</p>
+              <div class="meta">
+                <span>@omonkeyz</span>
+                <span>⭐ 1,767</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/iamajmeena/neonclipping" target="_blank" rel="noopener noreferrer">iamajmeena/neonclipping</a>
+                <span class="compact-metric">自创建日均 +481/天</span>
+              </div>
+              <p class="summary compact">粘贴链接，约两分钟生成带字幕的 9:16 竖屏切片，本地开源运行</p>
+              <div class="meta">
+                <span>@iamajmeena</span>
+                <span>⭐ 2,406</span>
+                <span class="chip">设计/多媒体</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/R0Y00/Xbox2Windows" target="_blank" rel="noopener noreferrer">R0Y00/Xbox2Windows</a>
+                <span class="compact-metric">自创建日均 +456/天</span>
+              </div>
+              <p class="summary compact">研究把 Xbox Series X|S 软件静态重编译到 x64 Windows，完整游戏启动未验证</p>
+              <div class="meta">
+                <span>@R0Y00</span>
+                <span>⭐ 1,824</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/LeonidaReforge/Leonida" target="_blank" rel="noopener noreferrer">LeonidaReforge/Leonida</a>
+                <span class="compact-metric">自创建日均 +407/天</span>
+              </div>
+              <p class="summary compact">Community-driven continuation of the Leonida project</p>
+              <div class="meta">
+                <span>@LeonidaReforge</span>
+                <span>⭐ 407</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/chanke17/KuroCat" target="_blank" rel="noopener noreferrer">chanke17/KuroCat</a>
+                <span class="compact-metric">自创建日均 +353/天</span>
+              </div>
+              <p class="summary compact">macOS 与 Windows 桌面猫咪宠物，响应键鼠输入并有 2.5D 头部追踪</p>
+              <div class="meta">
+                <span>@chanke17</span>
+                <span>⭐ 353</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/lenguyenkhang816792-arch/gta-6-pc-emulator" target="_blank" rel="noopener noreferrer">lenguyenkhang816792-arch/gta-6-pc-emulator</a>
+                <span class="compact-metric">自创建日均 +340/天</span>
+              </div>
+              <p class="summary compact">GTA 6 PC Emulator: Your Portal to Grand Theft Auto VI on Windows</p>
+              <div class="meta">
+                <span>@lenguyenkhang816792-arch</span>
+                <span>⭐ 340</span>
+                <span class="chip">其他</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop" target="_blank" rel="noopener noreferrer">Avaneesh-Inamdar/Stream-Tube-Desktop</a>
+                <span class="compact-metric">自创建日均 +313/天</span>
+              </div>
+              <p class="summary compact">Rust 编写的 Windows 原生 YouTube 客户端，内置 SponsorBlock 等扩展</p>
+              <div class="meta">
+                <span>@Avaneesh-Inamdar</span>
+                <span>⭐ 626</span>
+                <span class="chip">设计/多媒体</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/sybil-solutions/inference-optimisation-skill" target="_blank" rel="noopener noreferrer">sybil-solutions/inference-optimisation-skill</a>
+                <span class="compact-metric">自创建日均 +306/天</span>
+              </div>
+              <p class="summary compact">用于逐步调优本地 LLM 推理速度的 Agent 技能，覆盖解码与 KV 缓存</p>
+              <div class="meta">
+                <span>@sybil-solutions</span>
+                <span>⭐ 2,450</span>
+                <span class="chip">Skills</span>
+              </div>
+              
+            </div>
+          </li></ul>
+        </div>
+        <div class="panel" id="panel-ai" data-panel="ai" role="tabpanel" aria-labelledby="tab-ai">
+          <p class="panel-note">按 topics 与描述识别；前几榜已出现的不重复。</p>
+          <ul class="compact-list">
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/yetone/magpie" target="_blank" rel="noopener noreferrer">yetone/magpie</a>
+                <span class="compact-metric">自创建日均 +660/天</span>
+              </div>
+              <p class="summary compact">macOS 菜单栏工具，可为 Codex、Claude Code 等智能体切换模型。</p>
+              <div class="meta">
+                <span>@yetone</span>
+                <span>⭐ 40,939</span>
+                <span class="chip">LLM 工具</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener noreferrer">janestreet/agent_skills</a>
+                <span class="compact-metric">自创建日均 +549/天</span>
+              </div>
+              <p class="summary compact">Agent skills</p>
+              <div class="meta">
+                <span>@janestreet</span>
+                <span>⭐ 11,532</span>
+                <span class="chip">Skills</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener noreferrer">JuneYaooo/rea-video</a>
+                <span class="compact-metric">自创建日均 +497/天</span>
+              </div>
+              <p class="summary compact">逐镜头拆解视频，判断拍摄、AI 生成还是代码制作，并给出复刻方法。</p>
+              <div class="meta">
+                <span>@JuneYaooo</span>
+                <span>⭐ 12,930</span>
+                <span class="chip">设计/多媒体</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/deepseek-ai/chat-demo" target="_blank" rel="noopener noreferrer">deepseek-ai/chat-demo</a>
+                <span class="compact-metric">自创建日均 +449/天</span>
+              </div>
+              <p class="summary compact">Chat Demo</p>
+              <div class="meta">
+                <span>@deepseek-ai</span>
+                <span>⭐ 5,390</span>
+                <span class="chip">LLM 工具</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/wangzan101/Mika" target="_blank" rel="noopener noreferrer">wangzan101/Mika</a>
+                <span class="compact-metric">自创建日均 +379/天</span>
+              </div>
+              <p class="summary compact">Android 上的本地 AI 智能体，可操作应用与网页完成任务。</p>
+              <div class="meta">
+                <span>@wangzan101</span>
+                <span>⭐ 9,845</span>
+                <span class="chip">AI Agent</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener noreferrer">patch-gg/pixelfx</a>
+                <span class="compact-metric">自创建日均 +360/天</span>
+              </div>
+              <p class="summary compact">收录 244 种像素特效代码，并提供自制特效的 Claude Code 技能。</p>
+              <div class="meta">
+                <span>@patch-gg</span>
+                <span>⭐ 8,997</span>
+                <span class="chip">设计/多媒体</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener noreferrer">lemomo-ai/lemo-opuscar</a>
+                <span class="compact-metric">自创建日均 +348/天</span>
+              </div>
+              <p class="summary compact">Claude Code 的短片风格工具箱，内置 99 种风格，纯代码生成演示片。</p>
+              <div class="meta">
+                <span>@lemomo-ai</span>
+                <span>⭐ 20,551</span>
+                <span class="chip">设计/多媒体</span>
+              </div>
+              
+            </div>
+          </li>
+          <li class="compact-row">
+            <div class="compact-main">
+              <div class="compact-head">
+                <a class="repo-name small" href="https://github.com/Lee-xeo/Claude-Cage" target="_blank" rel="noopener noreferrer">Lee-xeo/Claude-Cage</a>
+                <span class="compact-metric">自创建日均 +345/天</span>
+              </div>
+              <p class="summary compact">为 Claude 打造的轻量虚拟机沙箱，隔离网络防泄露，支持多账号与远程部署。</p>
+              <div class="meta">
+                <span>@Lee-xeo</span>
+                <span>⭐ 8,286</span>
+                <span class="chip">开发工具</span>
+              </div>
+              
+            </div>
+          </li></ul>
+        </div></div>
+        </div>
+      </section>
+
+      <section class="section" id="method" aria-labelledby="method-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">04 / METHOD</p>
+            <h2 id="method-title">数据口径</h2>
+          </div>
+          <p class="section-note">这是发现工具，不是质量背书。发布前建议点开仓库看代码、提交和 issue。</p>
+        </div>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>总星 Top 20</h3>
+            <p>全 GitHub 当前 stars 最多的仓库，按 Search API 的 stars 排序；排除 fork 和归档仓库。条形长度相对第 1 名，数值已标注。</p>
+          </div>
+          <div class="method-card">
+            <h3>今日新增</h3>
+            <p>最近 2 个自然日（UTC）创建、stars ≥ 10 的项目，按高星作者优先、stars 排序。页面上展示前 18 个。</p>
+          </div>
+          <div class="method-card">
+            <h3>高星作者徽章</h3>
+            <p>发布者此前最高项目 ≥ 10,000 stars 时标记。此前项目需创建于至少 2 天前；作者历史来自本地数据匹配 + GitHub 搜索抽样，不是完整审计。</p>
+          </div>
+          <div class="method-card">
+            <h3>星速</h3>
+            <p>有 token 时用 stargazer 时间戳精确测近 7 天；否则用每日快照净增；首日没有历史时用 GitHub 事件采样。带 * 的数值是估算，繁忙仓库误差较大。</p>
+          </div>
+        </div>
+        <div class="note-warn"><strong>关于 token：</strong>没有 token 时，工具是以匿名方式调用 GitHub 公共 API：搜索 10 次/分钟、核心接口 60 次/小时，也拿不到 stargazer 时间戳。设置一个只读的 GITHUB_TOKEN 后，搜索提高到 30 次/分钟，并可用 stargazers 精确计算近 7 天星速。不设置也能用，只是星速是采样/快照估算。</div>
+        <div class="method-links">
+          <a class="button" href="2026-11-24.md">完整 Markdown 报告</a>
+          <a class="button" href="2026-11-24-share.md">分享帖 Markdown</a>
+          <a class="button" href="2026-11-24.json">JSON 数据</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+      <span>GitHub 雷达 · 数据来自 GitHub Search API · 生成于 2026-11-24T15:48:24+00:00 UTC</span>
+      <span>star 可以刷，榜单只是发现入口。 · <a href="#top20">回到顶部</a></span>
+    </div>
+  </footer>
+
+  <script id="share-data" type="application/json">{"text": "最近 GitHub 上值得关注的 10 个项目，按今日新增、星速和潜力整理：\n\n1. **boykopovar/AnyBox** — Compatibility layer for Xbox Series apps on Windows\n   https://github.com/boykopovar/AnyBox\n   ⭐ 209 · 发布者 @boykopovar · 自创建日均 +209/天 · 其他\n   👑 高星作者 · 此前最高：https://github.com/boykopovar/AnyPS5（61,216 stars）\n\n2. **affaan-m/ECC** — 为 Claude Code 等编码代理提供技能、记忆与安全优化的性能增强系统\n   https://github.com/affaan-m/ECC\n   ⭐ 309,997 · 发布者 @affaan-m · 近期约 +930/天* · AI Agent\n\n3. **storytold/craft-anything** — 理解任意软件如何运作，并打造自己的版本\n   https://github.com/storytold/craft-anything\n   ⭐ 42,634 · 发布者 @storytold · 自创建日均 +1,776/天 · 其他\n\n4. **omonkeyz/xbox-emulator** — 记录在 PC 上运行 Xbox Series X|S 游戏的进展笔记\n   https://github.com/omonkeyz/xbox-emulator\n   ⭐ 1,767 · 发布者 @omonkeyz · 自创建日均 +589/天 · 其他\n\n5. **yetone/magpie** — macOS 菜单栏工具，可为 Codex、Claude Code 等智能体切换模型。\n   https://github.com/yetone/magpie\n   ⭐ 40,939 · 发布者 @yetone · 自创建日均 +660/天 · LLM 工具\n\n6. **Marvisak/VIctory** — 尝试在 PC 上运行 GTA VI 的项目\n   https://github.com/Marvisak/VIctory\n   ⭐ 9,567 · 发布者 @Marvisak · 自创建日均 +9,567/天 · 其他\n\n7. **DietrichGebert/ponytail** — 让 AI 编码代理少写代码、优先选择最简方案\n   https://github.com/DietrichGebert/ponytail\n   ⭐ 197,868 · 发布者 @DietrichGebert · 近期约 +640/天* · Skills\n\n8. **ubiquitarianism/leonida** — GTA VI 的 Xbox 转 PC 移植接口 Leonida 的延续项目\n   https://github.com/ubiquitarianism/leonida\n   ⭐ 1,407 · 发布者 @ubiquitarianism · 自创建日均 +1,407/天 · 其他\n\n9. **LeonidaReforge/Leonida** — Community-driven continuation of the Leonida project\n   https://github.com/LeonidaReforge/Leonida\n   ⭐ 407 · 发布者 @LeonidaReforge · 自创建日均 +407/天 · 其他\n\n10. **deepseek-ai/deepseek-harness** — DeepSeek 的代理运行框架，所有功能都以插件形式实现\n   https://github.com/deepseek-ai/deepseek-harness\n   ⭐ 286,478 · 发布者 @deepseek-ai · 近期约 +622/天* · AI Agent\n\n* 部分星速来自 GitHub 近期事件统计/采样，仅供参考。\n\n链接都在上面，先收藏再慢慢试。\n"}</script>
+  <script>
+    document.documentElement.classList.add('js');
+
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      const mq = window.matchMedia('(prefers-color-scheme: dark)');
+      const stored = localStorage.getItem('radar-theme');
+      if (stored === 'light' || stored === 'dark') root.dataset.theme = stored;
+      function current() {
+        return root.dataset.theme || (mq.matches ? 'dark' : 'light');
+      }
+      function sync() {
+        const dark = current() === 'dark';
+        btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+        btn.setAttribute('aria-label', dark ? '切换到浅色模式' : '切换到深色模式');
+        const label = btn.querySelector('.theme-label');
+        if (label) label.textContent = dark ? '浅色' : '深色';
+      }
+      btn.addEventListener('click', function () {
+        const next = current() === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        localStorage.setItem('radar-theme', next);
+        sync();
+      });
+      if (mq.addEventListener) mq.addEventListener('change', sync);
+      sync();
+    })();
+
+    (function () {
+      document.querySelectorAll('[data-tabs]').forEach(function (wrap) {
+        const tabs = Array.from(wrap.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(wrap.querySelectorAll('[data-panel]'));
+        if (!tabs.length) return;
+        wrap.classList.add('tabs-ready');
+        function select(name) {
+          tabs.forEach(function (tab) {
+            tab.setAttribute('aria-selected', tab.dataset.tab === name ? 'true' : 'false');
+          });
+          panels.forEach(function (panel) {
+            panel.classList.toggle('is-active', panel.dataset.panel === name);
+          });
+        }
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () { select(tab.dataset.tab); });
+          tab.addEventListener('keydown', function (event) {
+            if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+            event.preventDefault();
+            const index = tabs.indexOf(tab);
+            const next = event.key === 'ArrowRight'
+              ? tabs[(index + 1) % tabs.length]
+              : tabs[(index - 1 + tabs.length) % tabs.length];
+            next.focus();
+            select(next.dataset.tab);
+          });
+        });
+        select(tabs[0].dataset.tab);
+      });
+    })();
+
+    (function () {
+      const btn = document.getElementById('copy-share');
+      const payload = document.getElementById('share-data');
+      if (!btn || !payload) return;
+      btn.addEventListener('click', async function () {
+        let text = '';
+        try { text = JSON.parse(payload.textContent).text; } catch (error) { return; }
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (error) {
+          const area = document.createElement('textarea');
+          area.value = text;
+          area.setAttribute('readonly', '');
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          try { document.execCommand('copy'); } catch (copyError) {}
+          area.remove();
+        }
+        const label = btn.querySelector('.copy-label');
+        if (!label) return;
+        const old = label.textContent;
+        label.textContent = '已复制';
+        btn.classList.add('is-copied');
+        setTimeout(function () {
+          label.textContent = old;
+          btn.classList.remove('is-copied');
+        }, 1800);
+      });
+    })();
+</script>
+</body>
+</html>

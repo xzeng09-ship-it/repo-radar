@@ -1,0 +1,41 @@
+name: github-radar
+
+on:
+  schedule:
+    # 01:00 UTC = 09:00 北京时间；GitHub 的定时任务可能延迟几分钟到几十分钟
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect and generate report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python radar.py run --no-enrich
+
+      - name: Commit report and snapshot database
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update GitHub radar $(date -u +%F)"
+            git push
+          fi
