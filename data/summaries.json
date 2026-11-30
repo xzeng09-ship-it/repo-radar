@@ -2009,11 +2009,11 @@
   },
   "JuliusBrussee/caveman": {
     "desc_hash": "223ae5a6c65cf76a4d46c73ecbf16e1249af17fdb0d3c6cfe0c025d44172ee46",
-    "readme_hash": "c998feb33ba4e6d23f796ace3e5612344407736886d9411859b4cfe5830f130d",
-    "title_cn": "Caveman：让 AI 编程助手少说废话省 token",
-    "summary_cn": "给 AI 编程助手加一个技能和本地代理，让回答和工具输出更短，从而减少 token 消耗，原始内容仍可找回。",
-    "audience": "使用 Claude Code 等 AI 编程助手的人",
-    "difficulty": "需要简单配置",
+    "readme_hash": "56b2920be9504bcbd2ad8b91f281612d3a1a4bc8ffdebc498c0e91eab3884bf0",
+    "title_cn": "Caveman：让 AI 编程助手少说废话的技能与代理",
+    "summary_cn": "给 AI 编程助手加一层本地代理和技能，让回答和工具输出更短，从而省下 token 费用。",
+    "audience": "常用 Claude Code 等 AI 编程助手的人",
+    "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
       "productivity"
@@ -2022,7 +2022,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-11-30T05:01:57+00:00"
   },
   "Leonxlnx/taste-skill": {
     "desc_hash": "4df70089be2cffd3eeea38b37740d7f02a09fe168b1b4dfdda5f06840535454e",
@@ -3779,10 +3779,10 @@
   },
   "erkamyaman/rust-anything": {
     "desc_hash": "281aa68b240556a9b618688067639f36f2f148b75a2cc7fd44df253f599f47ac",
-    "readme_hash": "1d2dc134c5c79da25d6f4eb693f02f91eff88d7d7cb33622ed207ff178a36369",
-    "title_cn": "Rust Anything：把项目逐步改写成 Rust 并验证行为一致",
-    "summary_cn": "帮开发者把 TypeScript、Python、Go 等代码一块块改写成 Rust，每一步都和原版对比验证行为是否一致。",
-    "audience": "考虑把项目迁移到 Rust 的开发者",
+    "readme_hash": "f059706783fe99b2da2f447ee8e46282470fae0dcb773596e435753e953dfce7",
+    "title_cn": "Rust Anything：把现有项目逐步改写成 Rust 的迁移工具",
+    "summary_cn": "帮开发者把 TypeScript、Python、Go 等代码一块块改写成 Rust，并在每一步对照原程序检查行为是否一致。",
+    "audience": "做性能优化或语言迁移的工程师",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
@@ -3792,7 +3792,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-11-30T05:01:57+00:00"
   },
   "zortos293/Lichii": {
     "desc_hash": "49bf63e81245b6f34421771bdc4debd836adcbae8179fc1e52b2c065471df3c2",
@@ -5522,20 +5522,21 @@
   },
   "ersinkoc/phonebox": {
     "desc_hash": "26c4f850847cdbd3386d9721b8aba5ec3bb17ab5c03b9744bd7e8f4a0cd2363d",
-    "readme_hash": "461bcaa1dfcca08f707eea0b5600b13bfb5f5d95459915aa723d4b37d5298aa2",
+    "readme_hash": "cc129f10233427e976d24844c29fd8b2f6e598e046ce17d9b4520a54c799741d",
     "title_cn": "PhoneBox：把旧安卓手机变成电脑桌面控制面板",
-    "summary_cn": "用旧安卓手机当电脑副屏，显示 CPU、内存等系统状态，还能控制音乐和自动化，支持 USB 或 Wi-Fi 连接。",
-    "audience": "有闲置安卓手机的用户",
+    "summary_cn": "让闲置安卓手机显示电脑 CPU、内存等状态，还能当触控面板控制音乐和自动化，USB 或 Wi-Fi 连接，无需云端。",
+    "audience": "有旧手机、想折腾桌面控制台的人",
     "difficulty": "需要简单配置",
-    "category": "productivity",
+    "category": "desktop",
     "secondary_categories": [
-      "desktop"
+      "productivity",
+      "selfhost"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-11-30T05:01:57+00:00"
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "desc_hash": "79f0c1bef27083c28926f1a98c37e4dd2197f72f4a31ebc43f450841be3f570d",
@@ -8345,5 +8346,1545 @@
     "provider": "deepseek",
     "llm_success": true,
     "updated_at": "2026-11-29T13:04:07+00:00"
+  },
+  "chunkbuffer/gemma-3-local-ai-win64": {
+    "desc_hash": "e5b8c1af8688dfb02657b411c6cffaf4ff5163717afd4f443715050f7fb02645",
+    "readme_hash": "a8643e5e47550212ff1e4f70f58b865a327a431e2457a7dae962a956d23d474e",
+    "title_cn": "Gemma 3：Windows 本地大模型一键运行包",
+    "summary_cn": "在 Windows 电脑上离线运行 Gemma 3 大模型，自带浏览器界面和接口，低显存显卡也能用。",
+    "audience": "想在本地跑大模型的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "sparktart87/localsend-pro": {
+    "desc_hash": "33103cd4a7cdbfdac06b15143bf12f871b01c1b2af21b2e56782c3e2178440db",
+    "readme_hash": "b2e1f4ace9bf250ef341ffc5ce9e156446fd84384a893000ca9467c94c87d985",
+    "title_cn": "LocalSend：Windows 便携版局域网传文件工具",
+    "summary_cn": "在 Windows 上便携运行 LocalSend，用于局域网内设备之间传文件，配置和缓存都放在本地文件夹。",
+    "audience": "需要在电脑和手机间传文件的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "statorwander4815/reaper-daw": {
+    "desc_hash": "5671287a21c7bd72ad4f511bb17b95c40375fcc006552a97f816b23e840abe3f",
+    "readme_hash": "aebbe8ac4968f90bb16523569004e53d323bc1c3e87e89c98e1cbc4bd076ce47",
+    "title_cn": "Reaper：Windows 便携版音频工作站",
+    "summary_cn": "在 Windows 上便携运行 Reaper 音频工作站，用于录音和音乐制作，设置与预设保存在本地目录。",
+    "audience": "做音乐录音的 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "mays69426/oobabooga-webui": {
+    "desc_hash": "145ad44d45ff648f713195d3ed97e4453cc5509ea670cd81137dd0ee5bed3cf7",
+    "readme_hash": "063c53907cb206d7e0b7933a9915419a042613faf31399061d58b0ad83b74406",
+    "title_cn": "Oobabooga：Windows 本地大模型网页界面",
+    "summary_cn": "在 Windows 上离线运行本地大模型，提供浏览器操作界面和兼容 OpenAI 的接口，低显存显卡可量化运行。",
+    "audience": "想本地部署大模型的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Graysons504/liveportrait-webui": {
+    "desc_hash": "d16d3e119b24c8f43ce385282ae529e7dc3b6e68ed961b066c39e87b45d2c4bf",
+    "readme_hash": "e0dd5d8c26e4141ac253f367c9b5cc725db7d309584227c285eb5c21d2f45459",
+    "title_cn": "LivePortrait：Windows 本地人像动画运行包",
+    "summary_cn": "在 Windows 上本地运行 LivePortrait 人像动画模型，带浏览器界面，低显存显卡也能跑。",
+    "audience": "想做人像动画的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Nwflower/Reims-Go": {
+    "desc_hash": "fa57f1615429e3eb16a9fd8afe081edb383b5a004c7596d7c599cfa5cf819b47",
+    "readme_hash": "d747bd7518eb8ebb0103ea3eb15aa95b7d207ac66ea64641a29a625df61b8044",
+    "title_cn": "Reims-Go：Windows 上跑带显卡加速的 macOS 虚拟机",
+    "summary_cn": "在 Windows 电脑上装一个带图形加速的 macOS 虚拟机，下载 exe 即可，装系统不用敲命令。",
+    "audience": "想在 Windows 上体验 macOS 的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "fuseairflow57/codex-executor": {
+    "desc_hash": "adc1fb67ad0b6e07dd0099b8ade43859664962dd4a0cf8d3d3ed9d33f1534ea0",
+    "readme_hash": "947d13fec3dd222391788ca3cac7c9a50b5fca0849d927394c6777aaa3506037",
+    "title_cn": "Codex：Roblox 脚本执行与自动挂机工具",
+    "summary_cn": "面向 Roblox 的脚本执行工具，提供自动挂机、透视显示和传送点配置，仅支持 Windows 64 位客户端。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "hedgerowriverbed/rustdesk-pro": {
+    "desc_hash": "ca8a3d8c7d93ee13e0541cda606512e1ea180f8a928d2a2c3136444ce605ebee",
+    "readme_hash": "f9c19710447fb9adafe4b2992568101ce582d2b56d982982ab0c5e4be4acf51d",
+    "title_cn": "RustDesk：Windows 便携版远程桌面",
+    "summary_cn": "在 Windows 上便携运行 RustDesk 远程桌面，用于远程控制另一台电脑，配置保存在本地文件夹。",
+    "audience": "需要远程协助或远程办公的用户",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "cirquegilding2943/dont-splash-script-hub": {
+    "desc_hash": "9b49267c43b738922880e4ba9546821d2a7a645eadeca8a5130a509db18e05cd",
+    "readme_hash": "887b42912588aca933846d2279dc5c27e2fb38ea8f0b4849a6f1f32bd2037821",
+    "title_cn": "DONT SPLASH：Roblox 自动刷本脚本合集",
+    "summary_cn": "面向 Windows 的 Roblox Luau 脚本合集，提供自动刷本、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本自动刷本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "RogelioVillanueva93/obsidian-utility": {
+    "desc_hash": "d45b27585ce3edf10f79c922e4c6de99a5479ec9bc27cd5a4a3f4bd14dfb9801",
+    "readme_hash": "925579de3768068cca209fb06042392523d72fbc55e29a9a207e477898018b16",
+    "title_cn": "Obsidian：Windows 便携版笔记工作区",
+    "summary_cn": "把 Obsidian 笔记软件打包成 Windows 便携版，配置和缓存都放在本地文件夹，解压即可离线使用。",
+    "audience": "想在 Windows 上用便携版笔记软件的人",
+    "difficulty": "直接下载使用",
+    "category": "notes",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "vellumkilnwork9432/net-snmp-portable": {
+    "desc_hash": "a629b272e1b9361f6ad701f555373ce64633fed0dda653f93e5289a9ea52023b",
+    "readme_hash": "05716a469cb2dd4104a9c22556d9352a115671de7e65ac8b096f859ae393e8cc",
+    "title_cn": "net-snmp：Windows 便携版网络管理工具",
+    "summary_cn": "把 net-snmp 网络管理工具打包成 Windows 便携版，配置和缓存放在本地文件夹，解压即可离线运行。",
+    "audience": "需要 SNMP 网络监控的运维人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "enameldrift/gpt-fdisk-setup": {
+    "desc_hash": "3d71df079858849995fade2c1d03fbfa9e8c4c08ada05103fd6d001e65cde313",
+    "readme_hash": "0dc6b5f7b51c32f5cce08e7ff1337af5753e6fd1db59ee49824d071ba6dc3bab",
+    "title_cn": "GPT fdisk：Windows 便携版磁盘分区工具",
+    "summary_cn": "把 GPT fdisk 磁盘分区工具打包成 Windows 便携版，配置放在本地文件夹，解压即可离线使用。",
+    "audience": "需要管理磁盘分区的技术用户",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lichencove/depth-incremental-script": {
+    "desc_hash": "5c56cd41a1bf86282f373172e9bfbe42bc4014bebf0ee9b56c584b15624288d4",
+    "readme_hash": "a89ce504785711c91bab7f4c15784e8f392e85a81e13573eac2dfe78c8f83866",
+    "title_cn": "Depth Incremental：Roblox 自动刷本脚本合集",
+    "summary_cn": "面向 Windows 的 Roblox Luau 脚本合集，提供自动刷本、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本自动刷本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "forth288/code-blocks-session-manager": {
+    "desc_hash": "3f6b896e0e13fe3618f68fca08e620b5b8ba129653ff9fa850437ed7a95de865",
+    "readme_hash": "07a2e628c09f65663b895dd5cd894e54ed2f2ed0cbc7ef0ad4d3faca21340057",
+    "title_cn": "Code::Blocks：Windows 本地 AI 模型运行环境",
+    "summary_cn": "打包好 CUDA 和量化运行时的 Windows 环境，可在本地跑 GGUF/FP8 模型，并启动浏览器界面和接口服务。",
+    "audience": "想在本地电脑跑 AI 模型的技术用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lupes37511/pkg-config-lite-setup": {
+    "desc_hash": "c2ddaca20b16f33fd670bc2295678afc51bc4c3d6ee26e8eca76b7c8eb12ecd0",
+    "readme_hash": "24a83a6536fcf9bea136d81c36b8b6c58569ffbe92c0effd4945df4941f677d3",
+    "title_cn": "pkg-config-lite：Windows 便携版开发辅助工具",
+    "summary_cn": "把 pkg-config-lite 开发辅助工具打包成 Windows 便携版，配置放在本地文件夹，解压即可离线使用。",
+    "audience": "在 Windows 上编译 C/C++ 项目的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lenagoddard18/qbittorrent-pro": {
+    "desc_hash": "c6b3445a0d4b60d54298b41b5d2e88ca7b49f04f7d4d4bc01ed1b2468b029890",
+    "readme_hash": "4fa64ea9b7093f2b02134c25b9dfbde95d8dc57921670bd2a76ffca97293f724",
+    "title_cn": "qBittorrent：Windows 便携版下载工具",
+    "summary_cn": "把 qBittorrent 下载工具打包成 Windows 便携版，配置和缓存放在本地文件夹，解压即可离线使用。",
+    "audience": "需要 BT 下载工具的 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "gateway2385/7-zip-pro": {
+    "desc_hash": "67fb2be0047ed86dae4d0d2f44b7c3aaab03700d231c0cfc990164015f911fb3",
+    "readme_hash": "3e50e9fd524e7f73d386199985ee2d3c8351b810056316c7534d9237e977dbaa",
+    "title_cn": "7-Zip：Windows 便携压缩解压工具包",
+    "summary_cn": "在 Windows 10/11 上免安装地压缩和解压文件，设置和缓存都放在本地文件夹，不常驻后台。",
+    "audience": "需要解压文件的普通 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "elderrampart/automatic1111-local-ai": {
+    "desc_hash": "cd4895308610dc48a467f0eaa8996d830da6efee00feeab5589a77bd0e581e45",
+    "readme_hash": "9dfccfd21df75f647d42b2450a16f17fd15254e68cb77af98034cc1b2c9819b0",
+    "title_cn": "Automatic1111：本地 AI 绘图 WebUI 便携包",
+    "summary_cn": "在 Windows 上本地运行 AI 绘图网页界面，自带 CUDA 环境，低显存显卡也能用，无需配置 Python。",
+    "audience": "想在本地跑 AI 绘图的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "closure5573/facefusion-fp8": {
+    "desc_hash": "0743f34cec418efc73f8d47730949acda4931edda389380f101ed910b0af6716",
+    "readme_hash": "f160555ecb586d33f8c3051f2daa8d5fd2dcaeff18dc080bf4046fff20322b0e",
+    "title_cn": "FaceFusion：本地人脸替换与图像处理工具包",
+    "summary_cn": "在 Windows 本地运行人脸替换类图像处理网页界面，自带 CUDA 环境，低显存显卡也能跑。",
+    "audience": "想本地做人脸替换处理的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "bytecodeocaml/info-zip-setup": {
+    "desc_hash": "7c65c440d1a73c7770966feb99458b72af6330f27b4e250c72eb78a1a7fde546",
+    "readme_hash": "7a2c57f8f351c91881e3018dafe5ee625c4e3f9ef333c312b2b5e036d9142e10",
+    "title_cn": "Info-ZIP：Windows 便携压缩解压工具包",
+    "summary_cn": "在 Windows 10/11 上免安装地压缩和解压文件，配置和缓存保存在本地目录，不常驻后台。",
+    "audience": "需要解压文件的普通 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "PabloGriffin226/mini-war-script-hub": {
+    "desc_hash": "953fa1dd70f5263398893ee1ea1a773b5f54b0d5e950918f92a51b0702037c09",
+    "readme_hash": "6cd690ceba15e003b86c350ec9db5d2368d3b7be0e93543828d2ff855dc479cd",
+    "title_cn": "Mini War：Roblox 自动挂机脚本合集",
+    "summary_cn": "给 Roblox 游戏 Mini War 用的脚本合集，含自动刷怪、透视标记和传送点，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "naledilopez/clip-it-script": {
+    "desc_hash": "9e244d57dc153ef347e184c45d232f35c41c374cf8e91353a1acc18c41be160b",
+    "readme_hash": "3e92076421bf6d817d6cdd3b34f0a333504c719a92ad1df990c5b1cad3db5cac",
+    "title_cn": "Clip It：Roblox 自动挂机脚本合集",
+    "summary_cn": "给 Roblox 游戏 Clip It 用的脚本合集，含自动刷怪、透视标记和传送点，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "quillgauge65/runaways-script-hub": {
+    "desc_hash": "122dc7b48558f35a58b768db44888af392b0c7b343a055c71dfb1ada44e3c6c5",
+    "readme_hash": "bf1101b25e6505cd4962f4f4252defd5ff7fc4e5a0c20fa0197b0136ceb050c3",
+    "title_cn": "RUNAWAYS：Roblox 自动挂机脚本合集",
+    "summary_cn": "给 Roblox 游戏 RUNAWAYS 用的脚本合集，含自动刷怪、透视标记和传送点，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "drawbridgeoasis19/gpt-sovits-local-ai-x64": {
+    "desc_hash": "d008398a832ef657fa9208f36f990d75ad6daff7dcad1f63c083e175d732b42f",
+    "readme_hash": "7b782c70c6024992b9193eaf4ef5023344293dcf744ac4a03eec4d317c258a6f",
+    "title_cn": "GPT-SoVITS：本地 AI 语音合成工具包",
+    "summary_cn": "在 Windows 本地运行语音合成网页界面，自带 CUDA 环境，低显存显卡也能用，无需配置 Python。",
+    "audience": "想本地做 AI 配音的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "gbarnes32/100-days-at-sea-script": {
+    "desc_hash": "b524d30ab3dbf7d9110d6d2d19e451da936f6784a28c9795a3b7c02879ae0027",
+    "readme_hash": "62726b563b60a5d6f885b1f533e933cc0e28891d82c200e71c28fef16e2145b6",
+    "title_cn": "100 Days at Sea 脚本：游戏自动刷取与透视辅助",
+    "summary_cn": "这是给 Roblox 游戏《100 Days at Sea》用的脚本合集，能自动刷资源、显示物品和玩家位置、快速传送，需在 Windows 上配合脚本执行器使用",
+    "audience": "玩 Roblox 并想省去重复刷取时间的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "kavyaaguilar/flow-hub-script": {
+    "desc_hash": "4ebe2f9050c1a54b91cf7a47398a791ef93c857fcafe7287b48a9e1cef187f08",
+    "readme_hash": "8de275f7629fe1b08d0075544d4d0cc566c6a0420d42688b93a01988ad33480d",
+    "title_cn": "Flow Hub：Roblox 自动刷取与透视脚本中心",
+    "summary_cn": "这是 Roblox 用的脚本中心，提供自动刷怪刷资源、物品与玩家透视、地图传送等功能，需在 Windows 上配合脚本执行器运行。",
+    "audience": "玩 Roblox 并想自动化重复操作的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "smith6860/in-this-world-script-hub": {
+    "desc_hash": "16a5258a8109471c88877c2769a88c334009f61644d8194fafde45981f6d6c62",
+    "readme_hash": "929e17c732b91d3620874de0d1100d340a1213cb068db18747038b8c7efb5025",
+    "title_cn": "In This World 脚本中心：自动刷取与透视辅助",
+    "summary_cn": "这是 Roblox 游戏《In This World》的脚本中心，可自动刷资源、显示物品和玩家位置、快速传送，需在 Windows 上配合执行器使用。",
+    "audience": "玩 Roblox 并想减少重复刷取的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "stephennguyen93/content-deleted-script": {
+    "desc_hash": "a187385d34d67c66423b071ccf7ee19b2acb2fb67436b79209975c50e68e6750",
+    "readme_hash": "712c6527481cc794ca2d4452b0ba9b55be73d36864b173bb0e2a389667a9256c",
+    "title_cn": "Content Deleted 脚本：自动刷取与透视工具",
+    "summary_cn": "这是 Roblox 游戏《Content Deleted》的脚本，提供自动刷取、物品与玩家透视、传送点等功能，需在 Windows 上配合脚本执行器运行。",
+    "audience": "玩 Roblox 并想自动化刷取的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "echovellum/capture-one-pro-16-windows-x64": {
+    "desc_hash": "f7670b4180035d1c3c305d7645f525120bdf11af85ea70f78604bda0477aca22",
+    "readme_hash": "ff41b244561b500c5053d51ebc4058470610ec145751a098c9afdae1be9b207a",
+    "title_cn": "Capture One Pro 16：Windows 便携版安装包",
+    "summary_cn": "这是照片后期软件 Capture One Pro 16 的 Windows 64 位便携版打包，含安装说明和本地配置，方便在电脑上部署使用。",
+    "audience": "需要照片后期处理、想便携部署软件的用户",
+    "difficulty": "需要简单配置",
+    "category": "office-tools",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "coilharbor/swift-roblox-executor": {
+    "desc_hash": "d6f79e3d288a66e673b9e7854e9ff6a4078e189b767d9dc7da9602ba88d9fc03",
+    "readme_hash": "f1fa0e018d904ee70b9c850f4648ae88168c561dfbb72b16469eb81cd982fcb0",
+    "title_cn": "Swift：Roblox 脚本执行器与自动刷取套件",
+    "summary_cn": "这是 Roblox 的脚本执行器，附带自动刷取、物品与玩家透视、传送点等功能，需在 Windows 10/11 上安装配置后使用。",
+    "audience": "玩 Roblox 并想运行脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "gable81/gmgn-sniper-bot-mev-x64": {
+    "desc_hash": "0f141a264b8b104e95227ce55b58cc42556e5d4a798817f7ab62b3e8a1a81233",
+    "readme_hash": "97cabfd2dccbc0dfcd9173ef379fb8e86a3a2c70cb4626afc5cf447a3b7c3071",
+    "title_cn": "GMGN Sniper Bot：Solana 链上自动交易终端",
+    "summary_cn": "这是面向 Solana 的自动交易工具，可实时监控行情、自动止盈止损并提交交易，含模拟模式，需自行配置钱包和参数。",
+    "audience": "做加密货币短线交易、熟悉钱包操作的用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "kettlequorum/facefusion-3-cuda-x64": {
+    "desc_hash": "0607e11384148080d253ea6ebf78ff48ecebeb1cd5e542e0c6bba4feeb45c8e6",
+    "readme_hash": "a47aae779345bbc494963efa081be244be06a8a5c8c54d536506940b7511bc05",
+    "title_cn": "FaceFusion 3：Windows 本地人脸替换工具包",
+    "summary_cn": "这是预配置好 CUDA 环境的 Windows 版人脸替换工具，带本地网页界面，可在自己电脑上做换脸处理，需 NVIDIA 显卡。",
+    "audience": "想本地做换脸、有 NVIDIA 显卡的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "spindlemarble/rvc-v2-voice-changer-webui-x64": {
+    "desc_hash": "5efab61c3c2aa48ead9daaf65da701450cb61a1b7067b383ebc59ce125a29cbb",
+    "readme_hash": "d0f8661158d259b495cf1aae14c54741513477b5aab6b2d6fa11dd8bd90f3474",
+    "title_cn": "RVC v2 Voice Changer：Windows 本地变声工作台",
+    "summary_cn": "在 Windows 电脑上本地运行 RVC v2 变声，通过浏览器界面操作，自带 CUDA 环境，无需自己配 Python。",
+    "audience": "想在自己电脑上玩 AI 变声、有 NVIDIA 显卡的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "TesfayeHansen835/comfyui-triton-windows-cuda-x64": {
+    "desc_hash": "839a0f5146cf7faf114e64ff4c0ee3aeb72940783651068994e861bb5a6980a4",
+    "readme_hash": "f994d324bccbfcf04a70abdcda41e05655746ca42086feb3bc37f86d6691b6a7",
+    "title_cn": "ComfyUI Triton Windows：免配置的本地 AI 绘图环境",
+    "summary_cn": "打包好 CUDA 和 Triton 的 ComfyUI Windows 版，解压启动就能在浏览器里用节点方式生成图片。",
+    "audience": "想本地跑 ComfyUI 但不想折腾环境的 AI 绘图爱好者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "levipatterson938/sillytavern-portable-x64": {
+    "desc_hash": "c5923bf88dd9cdfde956fd9a924bfce6fccf4164a2e0dac4b719ce72676b3ca2",
+    "readme_hash": "7342b3e83d1c8c4fb7e0286555dac87108ebb63551b6661d5adbc20142967c25",
+    "title_cn": "SillyTavern：Windows 便携版 AI 角色聊天前端",
+    "summary_cn": "把 SillyTavern 打包成 Windows 便携版，启动后在浏览器里和本地大模型进行角色扮演对话。",
+    "audience": "想本地玩 AI 角色聊天、有 NVIDIA 显卡的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "piotrhanson15/stable-diffusion-webui-portable": {
+    "desc_hash": "90872f90348cdc2d3b3ed79d11b6414900ef09256aaa38aee9d028cd5342153a",
+    "readme_hash": "9acc152cc7dd274e1263b9cb4b46d02ae3890579f8456f89e908f99d9092b8fc",
+    "title_cn": "Stable Diffusion WebUI：Windows 便携版 AI 画图界面",
+    "summary_cn": "预装好 CUDA 环境的 Stable Diffusion WebUI 便携包，解压启动即可在浏览器里用文字生成图片。",
+    "audience": "想本地用 Stable Diffusion 画图、不想配环境的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "davidgentry960/flux-1-dev-gguf-portable-x64": {
+    "desc_hash": "b002c23e036914fc9649a994bb9ce2e780d1a1a3569138223922bad27883d4ff",
+    "readme_hash": "43e113c6271c6168b40f51b5af471a8a21930c5181b2bc48c54bedf63f2e7ac5",
+    "title_cn": "Flux.1 Dev GGUF：Windows 本地 Flux 画图便携包",
+    "summary_cn": "把 Flux.1 Dev 的 GGUF 量化版打包成 Windows 便携环境，低显存显卡也能在浏览器里本地生成图片。",
+    "audience": "显卡显存有限、想本地跑 Flux 模型的 AI 绘图用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "systemdpuffin6185/jellyfin-pro": {
+    "desc_hash": "d515b05573305613f56473a3f26a700c479c8692012ee9c95a7c65b022789027",
+    "readme_hash": "cba6c6303d490e27433452bbc577fda8388c59f4549dfc1357eda745456cc54d",
+    "title_cn": "Jellyfin：Windows 便携版媒体服务器",
+    "summary_cn": "Jellyfin 的 Windows 便携版，可在自己电脑上搭建影音库，集中管理和播放本地电影、剧集。",
+    "audience": "想自建家庭影音库的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "selfhost",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lantern665/meteora-dlmm-bot-cli": {
+    "desc_hash": "fb63acf308271e8b77b5dcfbab44b5b0fe16385b9c0319be5f8a0591295ed2ae",
+    "readme_hash": "9d45094209346afa9116bafd0d9d579ff0f7b1d6a3ef7508d602db3cd79a4f96",
+    "title_cn": "Meteora DLMM Bot：Solana 做市策略命令行工具",
+    "summary_cn": "面向 Solana 的 Meteora DLMM 自动交易工具，支持实时监控池子、自动止盈止损和模拟盘测试。",
+    "audience": "熟悉 Solana 和做市策略的加密货币交易者",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "marblebootloader230/f5-tts-portable-x64": {
+    "desc_hash": "8afef5c4347d41bac66afce746723b0d18b33aba3383e305f637b243f02ae4db",
+    "readme_hash": "9ec4536226837495074520f1c5afaae6183281923ec62922d1cbe00852471013",
+    "title_cn": "F5-TTS：Windows 本地语音合成便携包",
+    "summary_cn": "打包好 CUDA 环境的 F5-TTS 便携版，可在浏览器里本地做文字转语音和声音克隆。",
+    "audience": "想本地做 AI 配音、有 NVIDIA 显卡的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "bun53/ragdoll-playground-script": {
+    "desc_hash": "6791cfc724d24eeb3ff094eac65d43d1214799a9b4785f1407da4618143e09f3",
+    "readme_hash": "519888d47d6665e1ffbfb276284b11d15d826cdf4b45536f8ab6737edc5fe8b9",
+    "title_cn": "Ragdoll Playground：Roblox 自动刷取与透视脚本",
+    "summary_cn": "给 Roblox 的 Ragdoll Playground 用的 Luau 脚本，能自动刷资源、显示物品和玩家位置、快速传送。",
+    "audience": "玩 Roblox 并想省时间刷资源的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "prairiesshd93/jito-mev-shredstream-bot-trading": {
+    "desc_hash": "716dc4dd8a8ddb66b9bf6ed5ce5da10e45044a2104b3a09aff1726a25fd59bac",
+    "readme_hash": "cb0082a09f4551ca13e74d4131d9716d35280e879fb38b8cfa9505e525f6c74c",
+    "title_cn": "Jito MEV Shredstream Bot：Solana 链上自动交易终端",
+    "summary_cn": "面向 Solana 的高频交易工具，可监控链上数据、自动提交交易并设置止盈止损，附带模拟模式。",
+    "audience": "熟悉加密货币交易的进阶用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Kirkh805/roop-unleashed-local-ai-x64": {
+    "desc_hash": "f6533c5e361494fe70ff1024418b4fbd09b0dc99199427a3f3ed86f01ed3d851",
+    "readme_hash": "486561ac978a80e78991d8447a6e714a3a8b5079a34011e92d996169360731cf",
+    "title_cn": "Roop Unleashed：Windows 本地 AI 图像工作台",
+    "summary_cn": "打包好 CUDA 环境的 Windows 本地 AI 工具，解压即用，在浏览器里跑图像生成模型，低显存显卡也能用。",
+    "audience": "想在本地跑 AI 图像、又不想折腾环境的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "caddysystemd870/bullx-neo-bot-cli": {
+    "desc_hash": "b2eac7b0578736f72da702ce55f5ed01297c28ab43a6434dbd67759c554e5519",
+    "readme_hash": "4f6ecfd5877a188e060677a5579f890f5ee16cd7bc0d602c89b5a526056fee5d",
+    "title_cn": "BullX Neo Bot：Solana 自动交易命令行工具",
+    "summary_cn": "面向 Solana 的自动交易工具，可实时监控行情、自动买卖并设置止盈止损，支持模拟盘测试。",
+    "audience": "熟悉加密货币交易的进阶用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "quiverlexer12711/ragdoll-destruction-script-hub": {
+    "desc_hash": "e13bbe73f7b233a2ab9e0e5f9303676e03aeb751d6faef5dc71c8e5a7f78c950",
+    "readme_hash": "e66f1a89c65b62b20b616f664e6502268e5e6fe975f6ce08205231c71374cfaf",
+    "title_cn": "Ragdoll Destruction：Roblox 自动刷取与透视脚本",
+    "summary_cn": "给 Roblox 的 Ragdoll Destruction 用的 Luau 脚本，能自动刷资源、显示物品和玩家位置、快速传送。",
+    "audience": "玩 Roblox 并想省时间刷资源的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "protobufrafters13/fooocus-fp8": {
+    "desc_hash": "e6741f188b6f4abb53cb1b69587db1d1e1c9492a82cb7b4a5e9224c0b7ccc273",
+    "readme_hash": "bff46b3e25d93bda683ab851e0bc835007d49b6d53ffec0b42317cb4e4cb8a16",
+    "title_cn": "Fooocus：Windows 本地 AI 画图工作台",
+    "summary_cn": "打包好 CUDA 环境的 Windows 本地 AI 画图工具，解压即用，在浏览器里输入文字就能生成图片。",
+    "audience": "想在本地免费画 AI 图、不想折腾环境的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "echowheat99/koboldcpp-webui": {
+    "desc_hash": "802af241e0ee1557f1a23ed6d2eab9bc28b0ace363b1c3f17fd90314c4f148ad",
+    "readme_hash": "56958a95be54c342ef4894dcf0a9dbdd16299aebb247e955002ce683f03f3921",
+    "title_cn": "KoboldCPP：Windows 本地大模型运行工具",
+    "summary_cn": "打包好 CUDA 环境的 Windows 本地大模型工具，解压即用，在浏览器里和本地 AI 模型对话。",
+    "audience": "想在本地跑大模型、注重隐私的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "cooperpetrel/comfyui-desktop-cuda": {
+    "desc_hash": "88fb8b51f0520cdc2c3c6b68dc8390453ef3049a0e28a439d69c4658c70351e7",
+    "readme_hash": "4206919b6af94b2217ce0e487642a510d5f254e0a4464cd23ff9362f5d588d72",
+    "title_cn": "ComfyUI Desktop：Windows 本地 AI 画图工作台",
+    "summary_cn": "打包好 CUDA 环境的 Windows 本地 AI 画图工具，解压即用，用节点流程生成图片，低显存显卡也能跑。",
+    "audience": "想在本机跑 AI 画图流程的创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "anchorgauge/atlasos-playbook-setup": {
+    "desc_hash": "ea37ed479c1f768e46f698205e2839b09d3d4870181166a4d8abc65c2e7b2239",
+    "readme_hash": "b80a9b5ee423191af0ab1bc34961b8b4aa7ff92a6c6f8ea41df9e5d1f126bebf",
+    "title_cn": "AtlasOS Playbook：Windows 便携配置工作区",
+    "summary_cn": "一个 Windows 10/11 的便携工具包，把设置、预设和缓存放在本地文件夹里，免安装运行。",
+    "audience": "想给 Windows 做便携配置的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "gander889/the-great-build-script": {
+    "desc_hash": "51c7c182800affcd56b16b822307fa520578549686b51b234922c9fe7b4fba4e",
+    "readme_hash": "71d00e3036934622c5d363f7ac9fc37b421ae0044e07aa98adea17ab3f207880",
+    "title_cn": "The Great Build：Roblox 自动刷本脚本合集",
+    "summary_cn": "面向 Roblox 的 Luau 脚本合集，提供自动刷怪、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lisa35688/applio-rvc-cuda-x64": {
+    "desc_hash": "b4d32c976a19c0038e6826a4b19369a76d123e55066dd26842c025b3e8ebb56c",
+    "readme_hash": "33c845f7a83926f1f143523118e5076f46fef197d2b17bbb4447bca389e08c1e",
+    "title_cn": "Applio RVC：本地语音转换便携包",
+    "summary_cn": "打包好 CUDA 环境的 Windows 语音转换工具，可在本地浏览器界面里做变声和声音模型推理。",
+    "audience": "想本地玩 AI 变声、有 N 卡的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "dijkstra403/text-generation-webui-fp8": {
+    "desc_hash": "16cc8ff7ae70a958ad41bda6fcd724508a92aef206621acb59b535fc0c6727a6",
+    "readme_hash": "2ecdc73937dd60fbe1817db7f1a43efd95cc69f78f3dc97d7c5132bc38853cc1",
+    "title_cn": "Text Generation WebUI：本地大模型网页界面",
+    "summary_cn": "预装 CUDA 和量化运行环境的本地大模型工具，启动后在浏览器里和本地模型对话。",
+    "audience": "想在本地跑大模型的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "harborgrove32/buzz-pro": {
+    "desc_hash": "f569c5b7f74081917ee4cd0c6d3f7f7fd5cc2dc679632321368e9278d20b1882",
+    "readme_hash": "6608b1651db03f166284136ee4432f52a64b0bae55968b77d61f633446e7c367",
+    "title_cn": "Buzz：Windows 便携桌面工具包",
+    "summary_cn": "一个 Windows 10/11 的便携桌面工具，配置和缓存都放在本地目录，免安装使用。",
+    "audience": "需要便携 Windows 工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "ivory83/fisch-roblox-script": {
+    "desc_hash": "31f612585042dad2c8ca868bdc0c47fdd7c079188bfc585a937d559161baf5b0",
+    "readme_hash": "4410a993db8fe8bff249b7a1e7a0cc9e9af222c44d3de67ca091d33cb4d522e7",
+    "title_cn": "Fisch：Roblox 自动钓鱼脚本合集",
+    "summary_cn": "面向 Roblox 的 Luau 脚本合集，提供自动刷取、透视标记和传送点，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "lathe-timber/voicemod-pro-v3-vst3": {
+    "desc_hash": "43960754707c9b11f9371d97fa715b7afd24cf3a74e9584327f72de953e378bb",
+    "readme_hash": "e50211ad0c70f71b24109925fb13ca1fad7aa2ab972f2fb68a97cb7b8ce46944",
+    "title_cn": "Voicemod Pro v3：Windows 便携变声工具包",
+    "summary_cn": "一个 Windows 10/11 的便携变声工具包，设置和预设保存在本地目录，免安装运行。",
+    "audience": "想用变声工具的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "AtharvMalik87/cryptic-luau-executor": {
+    "desc_hash": "28b0d87a94721d6b5f72ebcd31698561c4e875cd2e2b743660e6f20bc592efba",
+    "readme_hash": "f3dc8eef538216db886b3db4033eb8562bf00396a51deb6c5cc3accefea1b5bf",
+    "title_cn": "Cryptic：Roblox Luau 脚本执行器",
+    "summary_cn": "面向 Roblox 的 Luau 脚本执行器与脚本合集，带自动刷取、透视和传送配置。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "erwinmccray956/hyperliquid-trading-bot-mev-x64": {
+    "desc_hash": "9f68b7c6e908ae82e59b30cde33bc0626d7752870eecb09bc044e54be1f34a46",
+    "readme_hash": "c157acb9c1738f353f5dd308fd87f72071e7476d71be30724d434a08d00893f8",
+    "title_cn": "Hyperliquid Trading Bot：Windows 交易执行终端",
+    "summary_cn": "面向 Windows 的 Hyperliquid 交易自动化工具，支持实时行情监控、自动止盈止损和模拟盘测试。",
+    "audience": "有加密货币交易经验、使用 Windows 的用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "kiln-port/gpt4all-portable": {
+    "desc_hash": "8c7ec534365e90e9a6a3a9f3c22646d9c48f38f4eb95516b65d205a54ca0672f",
+    "readme_hash": "712729b982113334ca420674e89ad3e87f6f42adf7af3f07c9f4adff15bf70be",
+    "title_cn": "GPT4All：Windows 本地大模型便携包",
+    "summary_cn": "在 Windows 电脑上本地运行大语言模型，自带浏览器界面和兼容 OpenAI 的接口，无需配置环境。",
+    "audience": "想在本地跑 AI 模型、有 NVIDIA 显卡的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Stokes916/ice-hub-luau": {
+    "desc_hash": "e6e1a4cdcbe408be5848e312ab16c0cf9cf50eae8e3022cc729be7db07d08edd",
+    "readme_hash": "9f40834804fc286fac38446ce71065b7a10a094328bc138358738393321c2aba",
+    "title_cn": "Ice Hub：Roblox 自动挂机脚本合集",
+    "summary_cn": "面向 Roblox 的 Luau 脚本工具，提供自动刷本、透视标记和传送点等功能。",
+    "audience": "玩 Roblox 并想用脚本的 Windows 用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "saddle-garden/velocity-roblox-executor": {
+    "desc_hash": "f97a3f05e902537c0dbfe5adc1aee1489b8dc131b8eb4e7a448bb3d96e7fa373",
+    "readme_hash": "0b5fd4320047e03d478e9b1ca73f3278e9be76bc301bde2a3438320b2d2da401",
+    "title_cn": "Velocity：Roblox 脚本执行与挂机工具",
+    "summary_cn": "Roblox 的 Luau 脚本工具，可自动刷本、显示透视标记和设置传送点。",
+    "audience": "玩 Roblox 并想用脚本的 Windows 用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Cem99974/steamtools-windows-x64": {
+    "desc_hash": "f7940332cb301c1bec9b71f67efa0bc5d5bbb70685c8515eecc8bf71c00c6366",
+    "readme_hash": "2cc0990772cf0b11280e900c2ffb24d701ffa2a4643d20fa9623195edd5c697a",
+    "title_cn": "SteamTools：Windows 便携工具包",
+    "summary_cn": "一个 Windows 64 位便携工具，配置和缓存都放在本地文件夹，README 未说明具体用途。",
+    "audience": "需要 Windows 便携工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "memoize48507/topaz-video-ai-local": {
+    "desc_hash": "65266c951a0e9d057783b491a2fe8e7eb85a2999691b20a91581745f328ce2e4",
+    "readme_hash": "2ca2331ba40a6080c009a8f03aaaaeedc2cd595e411399c6891832f9a6b890ac",
+    "title_cn": "Topaz Video AI：Windows 本地视频 AI 便携包",
+    "summary_cn": "在 Windows 上本地运行视频 AI 处理的便携包，自带浏览器界面和 CUDA 环境。",
+    "audience": "有 NVIDIA 显卡、想做视频 AI 处理的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "wong492/deepfacelive-portable-x64": {
+    "desc_hash": "678d5a476f8e2a91180f9791187912a84f4f48b20dbe78896e85bef3fefb2ec7",
+    "readme_hash": "3f9c89e95d3a45b8b96b06fe0a8aa0e99d7da7c75cd0d36ec7d74e5fa42baed4",
+    "title_cn": "DeepFaceLive：Windows 本地换脸便携包",
+    "summary_cn": "在 Windows 上本地运行 DeepFaceLive 的便携包，自带 CUDA 环境和浏览器界面。",
+    "audience": "有 NVIDIA 显卡、想尝试实时换脸的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "runtimesyscall/rivals-roblox-script": {
+    "desc_hash": "b00c07675d158ba5cd94da534b311d599e8dd4f17aa9d5a680a08a2f893b362e",
+    "readme_hash": "4e8c41eda0ab5fc8e6706679c76210ab8d5deea2cbbdf2b9ae20654d95e61570",
+    "title_cn": "Rivals Roblox：Roblox 自动挂机脚本",
+    "summary_cn": "面向 Roblox 的 Luau 脚本工具，提供自动刷本、透视标记和传送点等功能。",
+    "audience": "玩 Roblox 并想用脚本的 Windows 用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "rangerfable/topaz-photo-ai-local": {
+    "desc_hash": "4a18e88b616b82a7d0959c71cba9c12a1cf84af90cae46f6e1ae0b0c6a2738a8",
+    "readme_hash": "1a0c5a18baaaf8da65104bc186659f5ed077aee5b7359ba99d7c17967e6d674e",
+    "title_cn": "Topaz Photo AI：Windows 本地图片处理便携包",
+    "summary_cn": "在 Windows 上解压即用的本地图片处理工具包，自带运行环境，启动后通过浏览器界面使用，无需自己配置 Python。",
+    "audience": "想在本地处理照片、有 NVIDIA 显卡的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "glade1940/comfyui-manager-fp8-x64": {
+    "desc_hash": "ef487794ed09892a4dd33719c3588d3a2d900135f5062f7815714c9df312007f",
+    "readme_hash": "92754aea94f5b039af354c4747d5f4035072cacc4ae26837eb7d85efea70183b",
+    "title_cn": "ComfyUI Manager：Windows 便携版 AI 绘图工作台",
+    "summary_cn": "打包好运行环境的 ComfyUI 管理器便携版，解压后在浏览器里打开界面，用来管理和运行 AI 绘图工作流。",
+    "audience": "想在本机跑 AI 绘图、有 NVIDIA 显卡的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "archwayjam40/capcut-pro-desktop-portable": {
+    "desc_hash": "fb08a5ee1b91f732d4248816a42b14ea10b9e229ffb927cdefe43edbacb49bc1",
+    "readme_hash": "821bb5d0548f845bf742ef9c75bcf6f1ac39ede3af0e0c4a11913c5d18e80453",
+    "title_cn": "CapCut Pro Desktop：Windows 便携视频剪辑包",
+    "summary_cn": "号称 Windows 便携版视频剪辑工具，解压后启动浏览器界面使用；但说明内容与剪辑功能不符，下载前请谨慎核实。",
+    "audience": "想找便携视频剪辑工具的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "screedelta61/uvr5-local-ai": {
+    "desc_hash": "6f77e65b910affd5907c030845a0809c5abf9be7c749262625ee3a53acf2ddbf",
+    "readme_hash": "8302a1a2be03e15be4e408214ce6c120cb988a0db746c1271f75f8a8e8f3585f",
+    "title_cn": "UVR5：Windows 本地人声分离便携包",
+    "summary_cn": "打包好运行环境的 UVR5 便携版，用于在本地把歌曲里的人声和伴奏分开，启动后通过浏览器界面操作。",
+    "audience": "想分离人声伴奏、有 NVIDIA 显卡的音乐爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "nuthatch911/ultimate-vocal-remover-cuda": {
+    "desc_hash": "828e0fb5d28fd0e7c9f256d71a3eb80b17bf989cad6c258eb0b0228a70e009fa",
+    "readme_hash": "8dbabea8a86b56d3f37a5b58552aa7de27759b921836c4bc62c28cfd7aacd6e1",
+    "title_cn": "Ultimate Vocal Remover：Windows 本地人声分离工具",
+    "summary_cn": "Ultimate Vocal Remover 的 Windows 便携打包版，用本地显卡把歌曲拆成人声和伴奏，通过浏览器界面操作。",
+    "audience": "需要提取伴奏或人声的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "zinniaenamel16/deepseek-r1-portable-x64": {
+    "desc_hash": "e3092199c4dc169aadb185aa42c4dca01df8922c781869aeab3c02b73fd471f2",
+    "readme_hash": "d8d9b9704576471f0823b2c7ad84b273c14bd75b93e090c1be9bc1b577839d87",
+    "title_cn": "DeepSeek R1：Windows 本地大模型便携包",
+    "summary_cn": "把 DeepSeek R1 模型和运行环境打包成 Windows 便携版，解压后在本机浏览器里对话，不用联网调 API。",
+    "audience": "想在本地跑大模型、有 NVIDIA 显卡的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Deborahs30741/murder-duels-script-hub": {
+    "desc_hash": "33ab149965162fa022896c79cbacaede9c91741497250b711a3cd8f539b0a6c4",
+    "readme_hash": "d38ac493ea75aea0c5f1a3c9f4235757c150eebb9b95f7ac8ebfd44f08d1532c",
+    "title_cn": "Murder Duels：Roblox 游戏脚本合集",
+    "summary_cn": "面向 Roblox 游戏 Murder Duels 的 Luau 脚本合集，含自动刷取、透视显示和传送配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "TheronYork67/delta-luau-executor": {
+    "desc_hash": "0ae402ebe8c0fab5679d8014c2b45eca10839669a5c65f1a733d576f8056bcce",
+    "readme_hash": "99b33e0db8c7abe6b114c1cb6bc2e8311a8cfbd0d378bc12ccfd5ad78fc66d7e",
+    "title_cn": "Delta：Roblox Luau 脚本执行器",
+    "summary_cn": "面向 Roblox 的 Luau 脚本执行器与脚本合集，提供自动刷取、透视和传送模块，需在 Windows 上配置使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "timescale9883/break-and-steal-autofarm-script": {
+    "desc_hash": "147b09427bb597091999a884835d9b03066b81a96cfe16d931e403d26c1a221f",
+    "readme_hash": "bfc8c52bbdad9dca306394600c574766197f82611012c487a7978b7ca8dc7f54",
+    "title_cn": "Break and Steal：Roblox 自动刷取脚本合集",
+    "summary_cn": "面向 Windows 的 Roblox 脚本工具，提供自动刷取、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想自动化刷取的游戏玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "mking635/ronix-executor": {
+    "desc_hash": "4e3f2a4033fe601fd655f0e6d1a064e7f5ff3fb91fe411da23b0718b19e58b21",
+    "readme_hash": "3f787a41755117de2ae389be99feb95bdb1a5f29e880ced47593e5d34fcfb88c",
+    "title_cn": "Ronix：Roblox 脚本执行器与自动刷取工具",
+    "summary_cn": "Windows 上的 Roblox 脚本执行器，附带自动刷取、透视和传送模块，需自行下载配置后运行。",
+    "audience": "想用脚本自动化 Roblox 玩法的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "ishita5492/millennium-steam-utility": {
+    "desc_hash": "d4299ce3fdff84a0b193ebd357c0bee2044cb0443e4753c280db1027dc5aa89a",
+    "readme_hash": "fad7e0a7556f94ad1d6eea0b162776a933b1f6ed085c6596337bf5983b7dc367",
+    "title_cn": "Millennium Steam：Windows 便携工具包",
+    "summary_cn": "一个 Windows 便携式桌面工具包，配置和缓存都放在本地文件夹，README 未说明具体用途。",
+    "audience": "需要便携 Windows 工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Vojtechs199/deepseek-v3-webui-x64": {
+    "desc_hash": "062e4d19ae26c8b25d4a4f518c04ef16765614fd6980d40a38b268edda15ffbd",
+    "readme_hash": "dacd37ced96b6f4e347a5cd90a80d5b5a9f560566074ebb55ab451824140df07",
+    "title_cn": "DeepSeek V3：Windows 本地大模型运行包",
+    "summary_cn": "在 Windows 电脑上本地运行 DeepSeek V3 大模型，自带浏览器界面和接口，支持低显存量化。",
+    "audience": "想在本地跑大模型、有一定电脑基础的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Zachery243/soundpad-studio": {
+    "desc_hash": "0e041c384a6ff90bb50c208abae9bd71765cd13d7889843a3d408eaa9bc1c130",
+    "readme_hash": "bc4e2638fd7293aae84d3f03275113058ea28079ef559ee7e0403bae6ec4e866",
+    "title_cn": "Soundpad：Windows 便携音频工具包",
+    "summary_cn": "一个 Windows 便携式桌面工具包，配置和缓存保存在本地，README 未说明具体音频功能。",
+    "audience": "需要便携 Windows 工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "stonemill8405/brave-setup": {
+    "desc_hash": "85af7517d9f880096d8f151c20fe6674afa34618f9eb21b43e82a36399af4e27",
+    "readme_hash": "7fc54b312c81f4af9d11337c712e3f4d62aecb55f92943ae8b906a81022b46d8",
+    "title_cn": "Brave：Windows 便携安装包",
+    "summary_cn": "一个 Windows 便携式桌面工具包，配置和缓存放在本地文件夹，README 未说明具体功能。",
+    "audience": "需要便携 Windows 工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "privacy",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Sanchez175/hunyuanvideo-local-fp8-x64": {
+    "desc_hash": "271362ea7ad6d4d265355dcbc84d1aeedbe7d572455e084ca3c6bfd0ea17c924",
+    "readme_hash": "1e4924c46198bb73a89a26d70987acf6dbb29b2a58ae38d317afd735dd0530c5",
+    "title_cn": "HunyuanVideo Local：Windows 本地视频生成包",
+    "summary_cn": "在 Windows 电脑上本地运行混元视频生成模型，自带浏览器界面，支持低显存量化。",
+    "audience": "想在本地用 AI 生成视频、有独立显卡的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Fox83045/stand-out-script": {
+    "desc_hash": "b28e0f8a85b3e41d613655d8acb4e49267d2c8ae23a6782bd207bc4a6903d1ce",
+    "readme_hash": "874b164f99e83cc10826a6f9804a0f49fd8d7b4d627a951fe4f2a5f65ba8a5cb",
+    "title_cn": "STAND OUT：Roblox 自动刷取脚本合集",
+    "summary_cn": "面向 Windows 的 Roblox 脚本工具，提供自动刷取、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想自动化刷取的游戏玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "firmwareawl171/equicord-setup": {
+    "desc_hash": "926a9e521ddf93646f53e79dbf494453190003cbac8ae96ccac089d8a27439da",
+    "readme_hash": "7e27d4e6452985ec4529e353d1a14de876e5ccc8de692cf3b5b2ec2d99cddf01",
+    "title_cn": "Equicord：Windows 便携工作区安装包",
+    "summary_cn": "一个 Windows 10/11 的便携式桌面工具包，配置和缓存都放在本地文件夹，下载解压后即可运行。",
+    "audience": "想试用便携桌面工具的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "Yildiz13158/qwen-3-fp8-x64": {
+    "desc_hash": "b9ff69e593c88ad37c6ea088c46a7652cae400dcfefa1e0719d5f05ef03aeb29",
+    "readme_hash": "615efed0ce1516cc0489f6384a8eaf4479ff3b66dd2839bc1a030bc2abae9873",
+    "title_cn": "Qwen 3：Windows 本地大模型运行环境",
+    "summary_cn": "在 Windows 上预装好 CUDA 和量化运行环境，一键启动浏览器界面，本地跑 Qwen 3 模型对话。",
+    "audience": "有 NVIDIA 显卡、想本地跑大模型的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "kafkabronzework/lm-studio-webui-x64": {
+    "desc_hash": "955f554d77008a623ca6d08978431ee4c208944c94beb1f86f1d0f4acdf31ba7",
+    "readme_hash": "7309127ebdf7dddd8f6f4bc9c2e1602eba288c28c277d48fb67d62f837ad7bb5",
+    "title_cn": "LM Studio：Windows 本地模型网页界面包",
+    "summary_cn": "打包好 CUDA 与量化环境的 Windows 版本，一键打开浏览器界面，在本地加载模型对话。",
+    "audience": "有 NVIDIA 显卡、想本地跑模型的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "gateway5508/wan-2-1-video-ai-webui-x64": {
+    "desc_hash": "32d89073916d625037c5a066329735e55ca9ab3b3240235156d6fd765d6e6462",
+    "readme_hash": "418d0617e04138cd54c4af2c263026f1a175c2762080538ba455aeb67cf53fd0",
+    "title_cn": "Wan 2.1 Video AI：Windows 本地视频生成环境",
+    "summary_cn": "在 Windows 上预配置好 CUDA 和量化环境，通过浏览器界面在本地运行 Wan 2.1 视频生成模型。",
+    "audience": "有 NVIDIA 显卡、想本地生成视频的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "wilmerpollard26077/piggy-script": {
+    "desc_hash": "e5bf604ff6295ce2379d5392986a48ec69da4a33d44f9a19df5c3cc854dccb27",
+    "readme_hash": "8abb2a1295b02d91fc519719c8d6734e010b2346cdc578d16ce4e5afa99a38ab",
+    "title_cn": "Piggy：Roblox 自动刷本脚本合集",
+    "summary_cn": "面向 Roblox 的 Luau 脚本合集，提供自动刷本、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "yonderwillow/forge-hub-script": {
+    "desc_hash": "86835c5cb158f7e572b4af44e63dd9307166613f74ac46bd00156ce15ec62064",
+    "readme_hash": "881fde8f1ee6f6226d08f37383626e3cfd558e990cd3a473bed47144ba4133c7",
+    "title_cn": "Forge Hub：Roblox 自动刷本脚本合集",
+    "summary_cn": "面向 Roblox 的 Luau 脚本合集，包含自动刷本、透视标记和传送点配置，需配合脚本执行器使用。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "hardikpandya/stop-slop": {
+    "desc_hash": "15a70a197b57056f7cfc2cd2c657b949a8df321eb34b5657113ac9f691466fb5",
+    "readme_hash": "cdbff9c24657d7352fd877639a933ca5b4cfb07aebc0da47755d9d0039cd7616",
+    "title_cn": "Stop Slop：去除 AI 写作腔调的技能文件",
+    "summary_cn": "一份给 AI 的技能说明，教它识别并删掉套话、空话和固定句式，让写出来的文字更像人写的。",
+    "audience": "用 AI 写文章、想改掉 AI 腔的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "notes"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "greensock/gsap-skills": {
+    "desc_hash": "6019e2bc31fe4110d16db4c3f6eb76dcc08b4efa5883487ddf6b8b235fd4963e",
+    "readme_hash": "240c0da052db1d47f014bdb17217bb8de57a72ccace6c80d040ca9d81534cb8a",
+    "title_cn": "GSAP AI Skills：教 AI 正确写网页动画的官方技能包",
+    "summary_cn": "给 Claude、Cursor 等 AI 编程助手装上 GSAP 动画知识，让它们写出的网页动画代码更规范、少出错。",
+    "audience": "用 AI 写网页动画的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "anvaka/city-roads": {
+    "desc_hash": "5caa3b0c3a8425d579ad35c769c693b5326f010bb219bb630a940c2aa8d262c5",
+    "readme_hash": "9428f19cba087a28e9e3d4f11caa61fbbfbea1da8521191cafd0a5c04274b72c",
+    "title_cn": "city-roads：一键画出任意城市的全部道路",
+    "summary_cn": "输入城市名，就能在浏览器里看到这座城市所有道路组成的图案，可当壁纸或艺术图，也支持脚本二次开发。",
+    "audience": "喜欢地图可视化与数据艺术的人",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "openfilm/openfilm": {
+    "desc_hash": "14d3f2099f1027c7ec7365be73748a6c20cd1e6390068ead9c3f07b9f869ef3c",
+    "readme_hash": "48552dac1d321fd8b469a66ce9682a6ae743fb985df4076c356dc602fae2cc06",
+    "title_cn": "OpenFilm：让 AI 编程助手帮你剪视频的开源视频 Agent",
+    "summary_cn": "把 Claude Code、Codex 等编程助手变成视频制作助手，自动找素材、写分镜、剪成片，你还能手动改每一处细节。",
+    "audience": "想用 AI 做视频的创作者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "upgundecha/howtheysre": {
+    "desc_hash": "306be1f106b7b03f50c7d42e3af21002298b8a80d77f5add280aaae3dc5981fb",
+    "readme_hash": "4126806ce4b69d1e969aa3a7bcb9cae0eef8d2379e49cf13893badf8943e885b",
+    "title_cn": "How They SRE：各大公司站点可靠性工程实践资料合集",
+    "summary_cn": "这是一份清单合集，收录 Airbnb 等公司公开的 SRE 博客、监控告警、事故复盘和值班经验文章链接。",
+    "audience": "运维与后端工程师",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "secondary_categories": [
+      "learning",
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "labs42io/clean-code-typescript": {
+    "desc_hash": "32a38a95283dd46609319a0bcf48aa86bb8bc1393f76bf66355b16ce479bbd71",
+    "readme_hash": "c18b249cf96575a12a7b8cabf3857e8e1f2340a1be56e7325f0b7025eaebbada",
+    "title_cn": "clean-code-typescript：TypeScript 整洁代码写法指南",
+    "summary_cn": "用正反例讲解变量命名、函数、类、SOLID 等整洁代码原则，帮写 TypeScript 的人产出更好读、好维护的代码。",
+    "audience": "TypeScript 开发者",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "TNTcraftHIM/Piik": {
+    "desc_hash": "bf0abed346c75fe7d66eba064fef3bd4b264dd81d54dc5b1617601fccd97e0cb",
+    "readme_hash": "e0d031071f7199e3a398121f9dcb3ead18e15d5b707fc30d7d23f3e50c5e1760",
+    "title_cn": "Piik：和朋友私密共享屏幕一起看片打游戏",
+    "summary_cn": "免费开源屏幕共享工具，最多 20 位好友用浏览器就能看你的游戏、电影或照片，也能自己部署服务器。",
+    "audience": "想和朋友一起看片、看直播的人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "selfhost",
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
+  },
+  "arxhr007/Aliens_eye": {
+    "desc_hash": "1ae6fc9a5e410c6d05be1bd8fee01ba049b2a331911c8b3dbc30085035e730bd",
+    "readme_hash": "04950bf284b60295fc4a6fc507094eb61b2c7607e4f0d906de0718c0c55567ee",
+    "title_cn": "Aliens Eye：跨平台用户名追踪扫描器",
+    "summary_cn": "输入一个用户名，就能在 7700 多个社交平台上查找对应账号，并汇总昵称、简介和头像，适合做公开信息核查。",
+    "audience": "需要做公开信息核查的人、安全研究人员、对 OSINT 感兴趣的爱好者",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-11-30T05:01:57+00:00"
   }
 }
