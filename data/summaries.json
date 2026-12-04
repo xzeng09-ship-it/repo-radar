@@ -1437,20 +1437,20 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "desc_hash": "cbf1ccdfb3bcda400e8ae966981cf7d3f097ed5247189ad7de9e2482194ec9b1",
-    "readme_hash": "7af88da806aeb200a77c76d90254c3a585c3d9c769a79454776221021f69523c",
-    "title_cn": "UI UX Pro Max：给 AI 补上界面设计能力",
-    "summary_cn": "一个 AI 技能包，内置大量设计规则和可搜索的界面风格，让 AI 帮你做出更专业的网页和移动端界面。",
-    "audience": "用 AI 写前端、想提升界面观感的开发者",
+    "readme_hash": "5d125cd846b29b80e4c182ce6c985adca1839dc13ea59e0600c44d5466ab6608",
+    "title_cn": "UI UX Pro Max：给 AI 编程助手补设计能力的技能包",
+    "summary_cn": "给 AI 编程助手加一套界面设计规则和风格库，让它生成的网页和 App 界面更专业、更好看。",
+    "audience": "用 AI 写前端但不懂设计的开发者",
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "secondary_categories": [
-      "ai-create"
+      "collections"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-02T19:07:44+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "Graphify-Labs/graphify": {
     "desc_hash": "c7ccf748895b558bba7d60192f39d5c96461fcdfb6674e3709eabe3264d47d40",
@@ -3776,10 +3776,10 @@
   },
   "erkamyaman/rust-anything": {
     "desc_hash": "991e3a7fe33c8bd775d5928ac4cfacdbe3cd834dc76d6fc27fc24c5f757b247d",
-    "readme_hash": "3f5c85856b29b561ef9df785b6f003e1bf8854e650269b65028e638bb2355887",
-    "title_cn": "Rust Anything：把应用逐步迁移到 Rust 的迁移工具",
-    "summary_cn": "帮开发者把 TypeScript、Python、Go 等代码一块块改写成 Rust，并在每一步和原程序对比行为是否一致。",
-    "audience": "开发者",
+    "readme_hash": "d494d9d50642b7e2f5560dd9a20e6d91f737b162e0cb857400e784c000e0bc2b",
+    "title_cn": "Rust Anything：把现有项目逐步改写成 Rust 并逐步校验",
+    "summary_cn": "帮开发者把 TypeScript、Python、Go 等代码一块块迁移到 Rust，每一步都和原版对比行为是否一致。",
+    "audience": "做性能优化或语言迁移的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
@@ -3789,7 +3789,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "zortos293/Lichii": {
     "desc_hash": "49bf63e81245b6f34421771bdc4debd836adcbae8179fc1e52b2c065471df3c2",
@@ -5980,18 +5980,20 @@
   },
   "gayanvoice/top-github-users": {
     "desc_hash": "8fc116cf2b69ee6010f83c74f3cb8ebf3406b7a39108a3e65f685098add8f33c",
-    "readme_hash": "faa305b26dc0876f853407c728361483eb6b84f1780d89efd5930ea585695327",
-    "title_cn": "top-github-users：各国 GitHub 活跃用户排行榜",
-    "summary_cn": "一份按国家和城市统计的 GitHub 活跃用户榜单，可查看排名并生成徽章放到个人主页。",
-    "audience": "关注 GitHub 排名的开发者",
+    "readme_hash": "3d357a48bddce0d4f9f56812e928d60e332b7086af4e3924c6d79dd569c249be",
+    "title_cn": "Top GitHub Users：各国 GitHub 活跃用户排行榜",
+    "summary_cn": "一份按国家和城市整理的 GitHub 活跃用户榜单合集，可查自己排名，也能生成排名徽章放到主页。",
+    "audience": "想了解或展示 GitHub 排名的用户",
     "difficulty": "直接下载使用",
     "category": "collections",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "developer"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "Trinea/android-common": {
     "desc_hash": "fb2a5f0afed094841f5306024ae7987c95ba17f12c9104785a8de2530e948607",
@@ -7408,21 +7410,21 @@
   },
   "FrigadeHQ/yogurt": {
     "desc_hash": "054e166cb6b8c1987ba4a669c2ac1d3f0ba92d6136b80acb38bb2c1626627207",
-    "readme_hash": "a02fac07998174bbc09aa7ae14b1bfe98b6e507d818ef4dabbe1e30a97f7272a",
-    "title_cn": "Yogurt：本地运行的 AI 会议记录工具",
-    "summary_cn": "在电脑本地录制会议音频，自动转成文字并生成会议摘要，不用机器人加入通话，音频和 AI 处理都不上传服务器。",
-    "audience": "经常开线上会议、在意会议内容隐私的普通用户",
+    "readme_hash": "5acc2651d6ddb40147d262f607ceb7cd0b211eae357591cadabc118666710ecc",
+    "title_cn": "Yogurt：本地运行的 AI 会议笔记",
+    "summary_cn": "在电脑上录制会议音频并转写、总结，不需要会议机器人，音频和 AI 处理都留在本机。",
+    "audience": "经常开线上会议、在意隐私的人",
     "difficulty": "直接下载使用",
-    "category": "ai-chat",
+    "category": "office-tools",
     "secondary_categories": [
-      "notes",
-      "privacy"
+      "privacy",
+      "productivity"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "wquguru/cicada": {
     "desc_hash": "d064d09b038e0062b94676bb7e8dafcfc4381fbe13ae637aa544246a57fbcf07",
@@ -7560,20 +7562,21 @@
   },
   "ZiChuanLan/freebie-radar": {
     "desc_hash": "40dde0941eab81785ff280e74f1ee3b2d794043f4fbcb4846db490689e9c9af2",
-    "readme_hash": "bc1f126861b904a4a48c937fce2aa35d14bc7d5e5ea54eafb62a31aefa0eaac9",
-    "title_cn": "资源雷达：全网福利资讯聚合推送",
-    "summary_cn": "定时从上百个源采集限免福利、好价、拼车和科技资讯，用 AI 过滤假福利，再按频道推送到 Telegram。",
-    "audience": "爱蹲羊毛、关注资讯的人",
+    "readme_hash": "0d585f9c17a74d3f8b3b7cf03fa6463993caae52724fe26a730dece1f857e1dd",
+    "title_cn": "资源雷达：福利与资讯聚合推送站",
+    "summary_cn": "定时从上百个源采集免费福利、好价、开源项目和新闻，用 AI 过滤假福利并推送到 Telegram。",
+    "audience": "喜欢蹲免费福利、关注资讯的人",
     "difficulty": "需要懂技术",
     "category": "productivity",
     "secondary_categories": [
-      "selfhost"
+      "selfhost",
+      "collections"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "nexu-io/opengame": {
     "desc_hash": "42f1402f230b56437cea53e04afe0b716972a3206ab7469d47a1d37575542c4c",
@@ -8122,20 +8125,18 @@
   },
   "DeadInternetStudios/100x-engineer-skill": {
     "desc_hash": "ba6f6c566b9f4337b56b8304eb9b8576d2387d66a34d5402ee93b43801ea6eb6",
-    "readme_hash": "a57cc9c1df0c79b44d9c525e9ab62b67e62b94b87fa46e180a0c4e5c8e2e622b",
+    "readme_hash": "b54bb5501180f08c84bf4f48e21970e5d0ecf28b357e6bea548cfa89605b6dbb",
     "title_cn": "100x Engineer Skill：让 AI 写出可验证的代码",
-    "summary_cn": "一个给 AI 编程助手用的技能包，让提示词生成的代码经过形式化验证，减少“差不多能跑”的情况。",
+    "summary_cn": "一个给 AI 编程助手用的技能，把提示词变成经过形式化验证、可直接上线的代码。",
     "audience": "使用 Cursor、Claude Code 等 AI 编程工具的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
-    "secondary_categories": [
-      "developer"
-    ],
+    "secondary_categories": [],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-01T12:57:51+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "R0Y00/Xbox2Windows": {
     "desc_hash": "48f45d8bc1e3c5448b4854b956daa1b692c5ec67f67ec1800fa3ae1275539444",
@@ -10298,10 +10299,10 @@
   },
   "Robbyant/lingbot-map": {
     "desc_hash": "d085e13f543cadf00e1e0748498e5764e869ee78e0dc8c70834b240ec653b763",
-    "readme_hash": "a28c049b5c4c2f461e68057fe87727e92050663278bf9775f160e63208ea2ae7",
-    "title_cn": "LingBot-Map：流式三维重建基础模型",
-    "summary_cn": "把连续拍摄的画面实时重建成三维场景，可用于机器人、无人机等需要边拍边建图的场景。",
-    "audience": "做三维视觉、SLAM、机器人研究的技术人员",
+    "readme_hash": "11dcba18fe9ab347533eb00ee21c3d99a8fd0a5401190d5a831a399aa99b18c3",
+    "title_cn": "LingBot-Map：把视频流实时重建成 3D 场景的模型",
+    "summary_cn": "输入连续视频画面，实时重建出三维场景和相机轨迹，可用于三维扫描、SLAM 等研究场景。",
+    "audience": "三维视觉研究者、SLAM 开发者",
     "difficulty": "需要懂技术",
     "category": "developer",
     "secondary_categories": [
@@ -10311,7 +10312,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-01T12:57:51+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "LmeSzinc/AzurLaneAutoScript": {
     "desc_hash": "21c8d45d878a5a7834e50838be70172420feaa8c6a39aa97ac763d45ac3fb5a4",
@@ -12192,21 +12193,20 @@
   },
   "wrong-nebula/forma": {
     "desc_hash": "5de1ba88c1191818342a09f04adcae8401cb1e4543110828e2080bcf6315f284",
-    "readme_hash": "04075b8372e67b6de44f3718ef0784520e7c4832cf2e4d926932fc459b26042d",
+    "readme_hash": "437f3ec421bf835192737472488050102d2e5b787ade2ec4781f39282d79ad7c",
     "title_cn": "Forma：给 AI 用的轻量 3D 建模引擎",
-    "summary_cn": "一个体积很小的 3D 建模命令行工具，让 AI 助手按指令生成和修改立体模型并导出文件，适合自动化建模流程。",
-    "audience": "AI 开发者、3D 建模自动化研究者",
+    "summary_cn": "一个体积很小的命令行 3D 建模工具，让 AI 助手通过文字指令生成和修改立体模型并导出文件，适合做 CAD 类自动化。",
+    "audience": "AI 开发者、3D/CAD 自动化研究者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
-      "ai-create",
       "developer"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "luka0x12/Lyra": {
     "desc_hash": "c339143def649389a2fd3d426f887ce4519c444c310bab780ca28f560e66e2f4",
@@ -12242,37 +12242,35 @@
   },
   "MiniMax-AI/MiniMax-M4": {
     "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "readme_hash": "37f6e93afb1ec59a5f473be713c12f8c03ec143de8a21fb3cb9e58507caa73ba",
-    "title_cn": "MiniMax-M4：多模态大模型发布页",
-    "summary_cn": "MiniMax 新模型的技术介绍页，说明其多模态和长上下文能力，权重尚未放出，普通用户暂时无法直接使用。",
-    "audience": "AI 研究者、开发者",
+    "readme_hash": "5cbc77d6987e09bb7557e1873ee1b078f82d33a17a7fc059ecb57038e0af862e",
+    "title_cn": "MiniMax-M4：开源多模态大模型",
+    "summary_cn": "MiniMax 发布的开源大模型，支持超长文本和多模态输入，可用于长任务编程与智能体场景；目前权重尚未放出。",
+    "audience": "AI 研究者、模型部署者",
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "secondary_categories": [
       "developer"
     ],
-    "low_confidence": false,
+    "low_confidence": true,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "RX-003/g1-multiline-research": {
-    "desc_hash": "ae0e9b7de9638274de71951d1bb59fd3f01c5d53b3a6bf993234ab1e194ab512",
-    "readme_hash": "3477665446c8a193dc1a9396653313a0baafb9151ef63ac7227c795a98089bcb",
-    "title_cn": "g1-multiline-research：Google One 订阅链路复现笔记",
-    "summary_cn": "一份关于 Google One 多商品订阅操作步骤和常见问题的笔记，含可交给 AI 执行的流程手册，仅供技术研究。",
-    "audience": "关注订阅机制的技术研究者",
+    "desc_hash": "f341fad70ef345e65647aeb0f84ac70d006c7eedffa457a0f73462b9c0965655",
+    "readme_hash": "b559e020a47fe9be07d75d865f84ec6c55cc637cfffe7c43a52f778eb0624fd1",
+    "title_cn": "Google One 多商品订阅：复现笔记与操作手册",
+    "summary_cn": "一份记录 Google One 多商品订阅操作流程的笔记合集，含操作手册、踩坑清单和 Windows 控制台工具，仅供本人账号研究排错。",
+    "audience": "想了解订阅链路的技术研究者",
     "difficulty": "需要懂技术",
-    "category": "learning",
-    "secondary_categories": [
-      "collections"
-    ],
+    "category": "collections",
+    "secondary_categories": [],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "GTA-VI-Port-Download/.github": {
     "desc_hash": "5ce73c3557efeb972b9214305cf159af86e4d64761b612889b0e709a84df4917",
@@ -12470,10 +12468,10 @@
   },
   "qubitsolana/solanaqubit": {
     "desc_hash": "66d8b19a054cae7ea75a5e3d9d05a26297e821e07d50f9bbb10e3564f824b996",
-    "readme_hash": "1eab73016f532667f8e244ed8b3f61a00575903f394e62224d8185aec555c735",
-    "title_cn": "Solana Qubit：抗量子私密支付后端",
-    "summary_cn": "在 Solana 上开设受保护的余额，用独立密钥做私密转账，钱包被盗时还能换新钱包找回。",
-    "audience": "使用 Solana 并关注资产安全的加密用户",
+    "readme_hash": "d3804e598bc06f575a95d9b0b66a1e8ef7d1df1297cc8fa5b93ba07e9642ce9a",
+    "title_cn": "Solana Qubit：Solana 上的抗量子隐私支付后端",
+    "summary_cn": "在 Solana 上开一个受保护的余额账户，用独立的后量子密钥做私密转账，日常钱包被盗时还能用这把密钥把资产转到新钱包。",
+    "audience": "关注加密资产安全与隐私的 Solana 用户",
     "difficulty": "需要懂技术",
     "category": "privacy",
     "secondary_categories": [
@@ -12483,7 +12481,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "GordenSun/marble-drop-mv": {
     "desc_hash": "5e68dd24a78669e0dc85eac88c3cd9120b3c7e45cc1e80987459e5ae240063d6",
@@ -12555,20 +12553,20 @@
   },
   "huladabang/luci-theme-maofan": {
     "desc_hash": "991ab3823f2467aa7ea6de78e69624768020bf0f28712b1134a69a032563c65e",
-    "readme_hash": "b686f7fc8d2ffc3db75801a6389f942a76721d8e9b2e70b8a5cefa773be8467e",
-    "title_cn": "MaoFan：OpenWrt 路由器的现代主题与家庭网络仪表盘",
-    "summary_cn": "给 OpenWrt 路由器换一个清爽好看的管理界面，还能看家庭网络仪表盘、设备连接和流量统计。",
+    "readme_hash": "23943d65c53388efe00e36485a724919b46c86dfb6ba0a80e61864445d341290",
+    "title_cn": "MaoFan 猫点饭：OpenWrt 路由器主题与家庭网络仪表盘",
+    "summary_cn": "给 OpenWrt 路由器换一套现代界面，在仪表盘上查看每台设备的实时速率和流量，还能原地给设备分配静态 IP。",
     "audience": "使用 OpenWrt/ImmortalWrt 路由器的家庭用户",
     "difficulty": "需要简单配置",
-    "category": "selfhost",
+    "category": "desktop",
     "secondary_categories": [
-      "desktop"
+      "selfhost"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "DitchProviderSnap/adbelabs": {
     "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -12635,21 +12633,19 @@
     "updated_at": "2026-12-03T22:46:34+00:00"
   },
   "VRonGitHub/RustCord": {
-    "desc_hash": "c5ab7db3cc4ee4908cb944966725877f3fb34efbb477840ebdb4fdbd44f18284",
+    "desc_hash": "bcf6a72a4ae3c5bd3755bb9ce4527bfcf97e1cc3cc11c70b5fb66406d77290b5",
     "readme_hash": "02a78d656290c647f5d2c398d35d9e88414e5b8b09c16635c6e0d53e35131ca1",
-    "title_cn": "RustCord：用 Rust 重写的轻量 Discord 客户端",
-    "summary_cn": "一个不用 Electron 的原生 Discord 客户端，体积小、启动快，支持聊天和语音，但属于第三方客户端有账号风险。",
-    "audience": "想用更轻量 Discord 客户端的用户",
+    "title_cn": "RustCord：轻量原生 Discord 客户端",
+    "summary_cn": "用 Rust 写的 Discord 桌面客户端，不依赖浏览器内核，体积小、启动快，支持聊天和语音；属第三方客户端，有账号风险。",
+    "audience": "想用轻量客户端的 Discord 用户",
     "difficulty": "直接下载使用",
-    "category": "ai-chat",
-    "secondary_categories": [
-      "desktop"
-    ],
+    "category": "desktop",
+    "secondary_categories": [],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "EmberNetworkio/gcoin": {
     "desc_hash": "527e1f355610715e5a871298e5231900f11e580c2ea23e505b750a128f4ca036",
@@ -12817,21 +12813,20 @@
   },
   "AlanUncommon/anormal-vfx-pix": {
     "desc_hash": "1cabc04982ffd4201a9be29c3fa3b6467c056f7fe5b21ebe7fc99904d0a852cd",
-    "readme_hash": "889d2fbc8541b0dbf8c100d6df9e1c4cee22286bf18b95c92466ff1f7cd93287",
-    "title_cn": "Anormal VFX Pix：像素特效工作室",
-    "summary_cn": "用节点组合做像素游戏特效并配同步音效，可导出序列帧、透明视频和音频，还支持用 AI 生成特效。",
-    "audience": "做像素游戏或需要特效素材的创作者",
+    "readme_hash": "2b0ea05026f5e739ffbb7467c8921785ea2d23fabafcfb75656dbcf63816ba6f",
+    "title_cn": "Anormal VFX Pix：可组合的像素特效与音效创作工具",
+    "summary_cn": "用可视化节点编排制作像素游戏特效和配套音效，支持 AI 文字生成特效，并能导出到 Minecraft 基岩版和网易版。",
+    "audience": "像素游戏与 Minecraft 特效制作者",
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "secondary_categories": [
-      "games",
-      "ai-coding"
+      "games"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-03T22:46:34+00:00"
+    "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "cpucryomancerflue/velocity-roblox-executor": {
     "desc_hash": "8849483341cb6717edc7344704fb7b19c482928b27a84cdd569299375c166c13",
@@ -13273,5 +13268,769 @@
     "provider": "deepseek",
     "llm_success": true,
     "updated_at": "2026-12-03T22:46:34+00:00"
+  },
+  "ForceCarpenterHearth/freellmapi-hub": {
+    "desc_hash": "c18f7b79924b3a895c0ad262ea5e029d34f8b18c5f8541af56c5ad978adfd3b1",
+    "readme_hash": "b2426da45a1cc8ae359d5ead6f24cfab42598ffcbd7ec610c25265f4b14cdb58",
+    "title_cn": "FreeLLMAPI Hub：免费大模型统一接口",
+    "summary_cn": "把多个免费大模型服务聚合成一个本地接口，装好后任何支持 OpenAI 格式的软件都能直接调用，带托盘图标和用量面板。",
+    "audience": "想低成本接入大模型的普通用户和开发者",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "selfhost",
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "scarletdonorhovel/kiri-agent-extended": {
+    "desc_hash": "2d930167ce53bb9d285efcb807dccb628c167e79f12886b95d654ac76164f8c7",
+    "readme_hash": "b6f2d0766e856ec96808cf9f70a8728ab7eaaf81f6da450813579825266bc6ad",
+    "title_cn": "Kiri Agent Extended：终端 AI 编程助手",
+    "summary_cn": "在命令行里运行的 AI 编程助手，能读写代码、调用工具，这个社区版额外支持更多模型服务并提供了 Windows 便携版。",
+    "audience": "习惯命令行的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "brickpigeonport/LocalSend-Connect": {
+    "desc_hash": "1e0f15629a2d2ce398a6811b6b854a278f3e5658de870fb944337509a31d2fde",
+    "readme_hash": "e1fd4136d401602d3f939020a94e41a87d6350440307c5aebd91958a143a983b",
+    "title_cn": "LocalSend Connect：局域网传文件工具",
+    "summary_cn": "在同一个 Wi-Fi 下把文件、文件夹、剪贴板和截图直接传到附近设备，不用联网也不用账号，这个社区版加了发送队列和便携版。",
+    "audience": "需要跨设备传文件的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Spymcconnector/hyperframes-studio-plus": {
+    "desc_hash": "6ca3b0bf1a7d18eb484ddffa83d066d806e66bc43ac52012733e1793e33cd238",
+    "readme_hash": "90bba7234452459632eb0ee9a2c4131e72c27e15b31cb61cb19e46c7f12aa8aa",
+    "title_cn": "HyperFrames Studio Plus：写 HTML 做视频",
+    "summary_cn": "用 HTML 描述画面再渲染成 MP4 的视频编辑工具，这个社区版自带桌面应用、批量导出和更多输出格式，无需安装 Node.js。",
+    "audience": "想做视频的创作者和 AI 编程用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "CityChampionBoutique/orca-community": {
+    "desc_hash": "1834aafa462fe852d200450220c216703a1815cdd32352723a0fc1e2884b64bd",
+    "readme_hash": "feefda531d3d26e8493b9ea596d3ac2867cfc83792214583edb7e40111a7514e",
+    "title_cn": "Orca Community：在自己电脑上同时管理多个 AI 编程助手",
+    "summary_cn": "把 Claude Code、Codex 等编程 AI 集中在一个桌面界面里运行，还能用手机远程控制，并自动在多个账号额度间切换。",
+    "audience": "已在使用 AI 编程工具、想统一管理多个账号的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "AvalancheTurkey/Claude-BugHunter-Lite": {
+    "desc_hash": "1e0c33117ab317bcf12b572eea10f424a6251a51e42c97e27859392a02c7c81f",
+    "readme_hash": "6988d4019c10e74415ceef9a364cbaf260a8f6c230a9747654f09d0a3544e917",
+    "title_cn": "Claude-BugHunter Lite：给 Claude Code 装的漏洞挖掘技能包",
+    "summary_cn": "为 Claude Code 安装一套精简的安全测试技能，覆盖信息收集、注入、越权等常见漏洞方向，并附带离线案例库。",
+    "audience": "做安全测试、漏洞赏金的安全人员",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "blizzardmitemode56/VIctory-Plus": {
+    "desc_hash": "8c0ac34d425c1b184dcbf7a1231668b44effc37be1085d2875a65bb6bd40256b",
+    "readme_hash": "4cceba695c851981a93afdeb12626e62ed1bb903d66d8a7fa15c2e48f3982f6f",
+    "title_cn": "VIctory Plus：在 PC 上运行自己 Xbox 游戏备份的兼容层",
+    "summary_cn": "让 Windows 电脑运行你自己合法备份的 Xbox Series 游戏，并针对 AMD、Intel 显卡和更多手柄做了适配。",
+    "audience": "有 Xbox 游戏备份、想在高配 PC 上游玩的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Tracktercharge/RustyFiles-X": {
+    "desc_hash": "1338d12261d45d4368bafefe5a94afcb7c680c82059628fb7b17d866bb80bd49",
+    "readme_hash": "5555aa0bac3f16defd2d0851d373afda372ea1313b0d2701ef9bec943377b348",
+    "title_cn": "RustyFiles X：不会卡死的双栏文件管理器",
+    "summary_cn": "替代系统资源管理器，支持标签页、双栏、压缩包当文件夹浏览和快速预览，网络盘卡住时界面也不会冻结。",
+    "audience": "经常整理大量文件、被资源管理器卡顿困扰的 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "SailmakerSave/portwatch-vi-toolkit": {
+    "desc_hash": "efeecd1cf406750e51a39c2a32a2ba89aade11c948fa9a94647126bc96bda4d7",
+    "readme_hash": "2d4f000a3940123be37f9228248c05470b71d6a7e8c38d18e0f3ad5fa4e2020c",
+    "title_cn": "PortWatch VI Toolkit：追踪 GTA VI 上 PC 进展的桌面工具",
+    "summary_cn": "把各个社区把 GTA VI 移植到 PC 的项目进展汇总成时间线，有新版本或里程碑时弹桌面通知，断网也能看最近 30 天记录。",
+    "audience": "关注 GTA VI PC 版进展的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "collections"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "NinjaStation/phonebox-pro": {
+    "desc_hash": "43acc424243a3f88c1cc5f8bd33705e37ea4e7496ce4d1ad4f1da432be4217dc",
+    "readme_hash": "6ef31df1abf0777dc88ba2bbb1e19f49e6c66dd0a9946b03e67e46cc45c4bd5c",
+    "title_cn": "PhoneBox Pro：把旧安卓手机变成桌面控制面板",
+    "summary_cn": "让闲置安卓手机通过 USB 或 Wi-Fi 连电脑，变成显示系统状态、控制音量、启动程序的触屏小面板，无需云端。",
+    "audience": "有闲置安卓手机、喜欢折腾桌面小工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Beingmogutter/t3code-extended": {
+    "desc_hash": "a47cf12ccdb11e3baf3a7f03ffbb235e245a5b53d837f0bcbbf4264543655361",
+    "readme_hash": "41be099cb2dcfe2087ddc0c2d2e47d06dcddc8af9265cae6338f170e878633d7",
+    "title_cn": "T3Code Extended：用手机或任意电脑远程操控 AI 编程助手",
+    "summary_cn": "在手机、平板或另一台电脑上远程指挥本机的 Claude Code、Codex 等编程 AI，支持会话回放和快捷切换配置。",
+    "audience": "想随时远程查看和指挥 AI 写代码的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Boltdiaqueduct/VoiceStudio-Local": {
+    "desc_hash": "100d9686f7dc9ee62bf39af0c15df9e28b2640eed0f4c8d59c4a537c15abf8b3",
+    "readme_hash": "0d576d1c47eecb0cd8405bee5d95b00c392bce23ec80dad956829b98dfb9896d",
+    "title_cn": "VoiceStudio Local：完全本地运行的配音与语音克隆工具",
+    "summary_cn": "在自己的电脑上克隆声音、做配音、转录语音和批量生成有声书，全程离线，不用注册也不用 API 密钥。",
+    "audience": "做配音、有声书或需要语音转文字的内容创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "user-4401/warren-buffett-archive": {
+    "desc_hash": "15c9ff94a77890a79ff976b7fc34465c86a017db081cb9fda5857c0e972e72db",
+    "readme_hash": "ca1724ea0504d4ee27060d3308f8c0110975a751905f93e5bed9587d2108978e",
+    "title_cn": "巴菲特通信档案：1951–2026 年公开信件与访谈合集",
+    "summary_cn": "把巴菲特 75 年间的合伙人信、股东信、股东大会记录和访谈整理成 252 篇 Markdown，方便检索和阅读。",
+    "audience": "价值投资者、金融学习者、做文本分析的人",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "secondary_categories": [
+      "learning",
+      "notes"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "xikhar/pixelcore": {
+    "desc_hash": "1f1872b4b621c049a875410f78cd408c1611a2cd4342c6c38f603afb0945c135",
+    "readme_hash": "d9d98cc1b2cea641956576506f7d68c32384bcb7df21104c981c974afab627a8",
+    "title_cn": "pixelcore：让 AI 助手制作像素画游戏与动画的技能包",
+    "summary_cn": "给 AI 编程助手装上一套像素画制作方法，用文字或图片描述就能生成分层、带光影的像素场景和循环动画。",
+    "audience": "想用 AI 做像素美术的游戏爱好者与创作者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "ai-coding",
+      "games"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "florianjsun/google-one-multiline": {
+    "desc_hash": "0078c04e846ce92a00d80639423327cb33b0f35b11323f194991c9df614514ae",
+    "readme_hash": "5fccc84793e8f1e2a8e00fa53d3464111213472eb77b1b80bba41aa9137657b4",
+    "title_cn": "google-one-multiline：Google One 多行订阅三阶段辅助脚本",
+    "summary_cn": "按三步引导在 Android 设备上调整 Google One 订阅组合，每步都要你手动核对价格并确认，不会自动下单。",
+    "audience": "想调整 Google One 订阅组合的 Android 高级用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Spiritplucherish/Vega-X-Portable": {
+    "desc_hash": "20e97b0d775dc103695724cfd18b92d21ea4c7b0a5eab39a61474dc8aa6cb919",
+    "readme_hash": "8e2d8fc365deb8abddf3125674131ecbc7a705301720018258b048686c957f42",
+    "title_cn": "Vega X Executor：Windows 上的 Roblox 脚本执行工具",
+    "summary_cn": "一个免安装的 Windows 程序，用来在 Roblox 里运行脚本，带可选悬浮面板、可改快捷键和本地配置。",
+    "audience": "使用 Roblox 脚本的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Purplezumcompact/Vega-X-Executor": {
+    "desc_hash": "3e7103f8c9ebb240daa0ae43dc960d733ec6eebe1008a0dbced642585eeb022a",
+    "readme_hash": "66a9f8bda8d1a5866d22d46e65c0485ef20ac746e785e6823ce1f41ffde1192d",
+    "title_cn": "Vega X Executor：Roblox 脚本执行便携包",
+    "summary_cn": "免安装的 Windows 64 位程序，用于执行 Roblox 脚本，支持悬浮面板、自定义快捷键和本地配置备份。",
+    "audience": "使用 Roblox 脚本的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "PatchIceFlare/Valex-Executor-Portable": {
+    "desc_hash": "5410524d92bc39baed642f94252be309c1d36be472c6832230f51c4f831b7408",
+    "readme_hash": "d93a09ffb5b9b09ab46e400043c1a00a5f255f691836c2bd94819ac110fcddf6",
+    "title_cn": "Valex Executor：Windows 便携脚本执行器",
+    "summary_cn": "一个免安装的 Windows 64 位脚本执行工具，带本地配置档案、可选悬浮面板和可改快捷键。",
+    "audience": "需要 Windows 脚本执行器的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "NeutronDustPillage/Valex-Executor-Windows": {
+    "desc_hash": "7d7bc6bc61161e28dd6b1111d9aaf19ffb5d6e03e63c57283d36a9cbf07a25a4",
+    "readme_hash": "10894a94b09214a3da90dbf16948f3bdef2a54fd9bf25ae93057053dc7d0007a",
+    "title_cn": "Valex Executor：Windows 脚本执行器便携包",
+    "summary_cn": "一个可在 Windows 64 位系统上从本地文件夹运行的脚本执行工具，带本地配置、可选悬浮面板和可改快捷键。",
+    "audience": "需要在 Windows 上运行脚本的 Roblox 用户",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "GreenMaharajaCount/Valorant-External-Menu": {
+    "desc_hash": "ccdf08a37b5dbb2bb1b4d8dd8f3106645a59ca7b3026dc22614fd6d48aced9d6",
+    "readme_hash": "8389a688ec3cabd3d9125ce0f26e60d7d8b9055de084eb6573a7eafebbb44f33",
+    "title_cn": "Valorant External Menu：无畏契约外部菜单工具",
+    "summary_cn": "面向 Valorant 玩家的 Windows 64 位便携菜单，提供本地配置、可选悬浮面板和可重设快捷键。",
+    "audience": "玩 Valorant 并想用外部菜单的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "FloodJourneyman/Voice-Mod-x64": {
+    "desc_hash": "df5b6fa28bedc119ecbfd9b05b139053d8e6e57e6509a43b05676201f92cc415",
+    "readme_hash": "af995dbcbcd9e4dbfd60082f7f2f359fca3659fddc7756eca81608af09d29b1c",
+    "title_cn": "Voice Mod：Windows 变声工具便携版",
+    "summary_cn": "一个在 Windows 64 位系统上便携运行的变声项目，但 README 没有说明具体音效和设置。",
+    "audience": "想在 Windows 上尝试变声的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "hyperkomododevastate/Valorant-External-Overlay-Menu": {
+    "desc_hash": "3d0fbe785a65ee3f90325da3308cd6151e53dfddff06e059b77e4f6397303551",
+    "readme_hash": "551c65cc0649ab538f77a82d71a186d13e8f3a41a54801fe9828c2dd9aed6947",
+    "title_cn": "Valorant External Overlay Menu：无畏契约悬浮菜单",
+    "summary_cn": "Valorant 玩家可用的 Windows 64 位便携菜单，带可选悬浮面板、本地配置和快捷键设置。",
+    "audience": "玩 Valorant 并想用外部菜单的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "exascholarstrike/Voice-Mod-Portable": {
+    "desc_hash": "35f7db6ee488f2ed1fcdbe0360e28f58c62ace6fede48691850c668bd5fd943e",
+    "readme_hash": "e1595b7af1f239c0cf5e1847b45a34dbf7a0e214b1d16d2e018ca2fcbc5d685c",
+    "title_cn": "Voice Mod Portable：Windows 变声便携项目",
+    "summary_cn": "一个面向 Windows 64 位用户的便携变声项目，README 未说明具体音效和控制方式。",
+    "audience": "想在 Windows 上尝试变声的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "cyanartisanhole/Voice-Mod-Windows": {
+    "desc_hash": "5842b4623ee54679d4c117917c80286b5906c319f743010bd74d5e812eac755f",
+    "readme_hash": "63335b0f234a33b5551ecc26115d34c5e5379b96ba589a3472507f36db117d14",
+    "title_cn": "Voice Mod Windows：Windows 变声工具",
+    "summary_cn": "一个在 Windows 64 位系统上便携运行的变声项目，具体功能和效果 README 没有描述。",
+    "audience": "想在 Windows 上尝试变声的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "RoninJournal/Vega-X-Windows": {
+    "desc_hash": "1f143c7f9d688dc01f191c6007513c9120242b229e388729dea9874eed686c9f",
+    "readme_hash": "881c5e24969bf34cf4d6852204e80bb25abca6de3396978c781bef7f016a419a",
+    "title_cn": "Vega X Executor：Roblox 脚本执行器便携版",
+    "summary_cn": "一个从本地文件夹运行的 Windows 64 位 Roblox 脚本执行工具，带本地配置、可选悬浮面板和快捷键。",
+    "audience": "需要在 Windows 上运行 Roblox 脚本的用户",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Phasekruwrath/Valex-Executor-x64": {
+    "desc_hash": "d2b4821c1f1318c4cdb50ecfafe500d698a63b9904c9ef17e83804678ebc9438",
+    "readme_hash": "2dd33d75d093b18bf07981020894119f60328af37927abb9f6b07fb0e2e79e52",
+    "title_cn": "Valex Executor x64：Windows 脚本执行器",
+    "summary_cn": "一个 Windows 64 位便携脚本执行工具，可管理本地设置、使用可选悬浮面板并自定义快捷键。",
+    "audience": "需要在 Windows 上运行脚本的 Roblox 用户",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "ColorsGateThrive/Velocity-Executor-Windows": {
+    "desc_hash": "5827629607a86cd6d5ef2996d400c6759103de2fd608dd558857f66083e1fba4",
+    "readme_hash": "f95a82bbe3f4c2c6f5199d7565258c4ff06bd90a9dbe450313eeb3f9ce23eff7",
+    "title_cn": "Velocity Roblox Executor：Roblox 脚本执行器的便携 Windows 版",
+    "summary_cn": "一个便携的 Windows 程序，供 Roblox 脚本执行器用户使用，可保存本地配置、备份数据，并带屏幕面板和可改快捷键。",
+    "audience": "使用 Roblox 脚本执行器的玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Centiwithincrucible/Velocity-Roblox-Executor": {
+    "desc_hash": "2c465db322fc0364f02f8405c5b8320564f42bf0af2cbf5d510f9165d25bce4c",
+    "readme_hash": "0acdc485822b7b794cc8dc1a4157d242ae4f270cfc8bfee2381b6b6834643e30",
+    "title_cn": "Velocity Roblox Executor：便携版 Roblox 脚本执行工具",
+    "summary_cn": "面向 Roblox 脚本执行器用户的便携 Windows 工具，支持本地配置、可选备份、屏幕面板和自定义快捷键。",
+    "audience": "使用 Roblox 脚本执行器的玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Axial-Compute/runout": {
+    "desc_hash": "d31eb39decd511ae6ccc5264e63bd4a92cdb6c39872befcdb3a5967c8a090f00",
+    "readme_hash": "87d9e2038aaa10d35eba0fe9ba0061a71cf6e740a5a711abb4b0bf5ff6cfe8e7",
+    "title_cn": "runout：CAD 装配体的 GPU 几何校验工具",
+    "summary_cn": "用 Python 或命令行检查 CAD 零件之间是否干涉、能否顺利拆装、壁厚是否达标，适合做机械设计和机器人仿真的人。",
+    "audience": "机械设计、CAD 与机器人仿真工程师",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "manemaidinferno/phoneport-scrcpy-gui": {
+    "desc_hash": "0701de9bd5554807a59be77e949aaf485c0291a96db4adf6b23ad872dc9cbd5e",
+    "readme_hash": "b5735331fce890eefc1fb1bf3bbda6d7546e091a9a973a037ef535441af802f6",
+    "title_cn": "Phoneport：安卓手机投屏到电脑的图形界面工具",
+    "summary_cn": "把安卓手机画面投到电脑上，用键盘鼠标操作手机，支持无线扫码配对、录音录像和拖拽安装 APK，无需 root。",
+    "audience": "想在电脑上操作安卓手机的用户",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "mysticlancerpace/roblox-fps-unlocker": {
+    "desc_hash": "1b8491e577ca203ef7e10abcd5deb85afb4a7616704ad89e8d1a17d15187fad4",
+    "readme_hash": "5d3766c578d843fea063a6867df0426ce5201efba51164a65b9d03f55d36be09",
+    "title_cn": "Roblox FPS Unlocker：解除 Roblox 60 帧限制的小工具",
+    "summary_cn": "一键把 Roblox 的帧率上限改成显示器的刷新率（如 120、144、240 帧），并缓解人多服务器卡顿，Roblox 更新后仍有效。",
+    "audience": "玩 Roblox 的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "quakeraikagearm/clipvault-video-downloader": {
+    "desc_hash": "25881470b1fba2703b8332793d18705db913086b4c40b80c09936e68a65c7650",
+    "readme_hash": "cef33f7dbb0110033ad2c37290bcb81c6c9921616cfc6e7e22ca914a4b4cb101",
+    "title_cn": "ClipVault：支持上千网站的视频下载器",
+    "summary_cn": "从 YouTube、TikTok、Instagram 等上千个网站下载视频，最高 8K，可转 MP3、去 TikTok 水印、整批下载播放列表和字幕。",
+    "audience": "需要保存网络视频的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "nanogenomic/NERFAudit": {
+    "desc_hash": "57953a3cd5c3226ca1ec6f3fc86df36f33a80c7b017b5eeaa508028900ffd25b",
+    "readme_hash": "21d389073e52675e48956801ed62eb9208569a145f93016dd12a016325982d0b",
+    "title_cn": "NERFAudit：AI 编程助手行为审计工具",
+    "summary_cn": "检查 Claude Code、Codex、Gemini 等 AI 编程助手的对话记录和代码仓库，找出悄悄降级、测试被削弱、代码没接上等问题。",
+    "audience": "重度使用 AI 编程助手的开发者与团队",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "SquadWeaverTrek/fortnite-fps-booster": {
+    "desc_hash": "c62c81f6e1fdb558db146e1d0f30fb1691839158af0225830bd57ae4b2fe28b2",
+    "readme_hash": "e88f68310199901e2a90a150f69b9e091c9bdc45ae7337020838b5e8e2877d6e",
+    "title_cn": "Fortnite FPS Booster：堡垒之夜帧数优化器",
+    "summary_cn": "给 Windows 上的《堡垒之夜》自动挑选渲染模式和画质设置、预编译着色器减少卡顿，并做前后帧数对比，一键可还原。",
+    "audience": "玩《堡垒之夜》且觉得卡顿的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "ArtificialAnalysis/Tokedex": {
+    "desc_hash": "5916a25f01a2b10b92aa896901495e7505f2b29a3deebd86b848710e0a9600a4",
+    "readme_hash": "0f8f1b974a25ee50e2e7f3cadccc39873f5374646d7db9f2f834829abae7c027",
+    "title_cn": "Tokedex：多模型统一路由与用量管理网关",
+    "summary_cn": "把各家 AI 模型接到同一个接口，按官方评测自动挑性价比最高的模型，还能看调用记录、设预算和做故障切换。",
+    "audience": "同时用多个 AI 模型的开发者与团队",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer",
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "contrastdata/lakeserve": {
+    "desc_hash": "28c829b2797e6c325e1491eb00eef3623864c08be82174ea8fa91f6528d0bb6c",
+    "readme_hash": "9af85824afdc4052954fc533162d411fe69cf53e151406c903ebf68bb2a3d4c8",
+    "title_cn": "Lakeserve：Iceberg 上的实时 SQL 查询引擎",
+    "summary_cn": "用一条命令就能对 Iceberg 表和网上的 Parquet 文件跑 SQL 查询，也能部署成集群给 Spark 客户端使用。",
+    "audience": "做数据分析、需要查大数据表的技术人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "marswaveai/xingyue-cola-novel": {
+    "desc_hash": "7699ff42c2fce0c724d69f0b492fe618f7294977fd1954056717b23aaae09ad4",
+    "readme_hash": "f1e7e26acdba42686c0040a53f57bcc43b18c7fadc34220d69b426599e001e07",
+    "title_cn": "星月写作 × Cola 网文小说 Skill：AI 写长篇网文提示词包",
+    "summary_cn": "一套给 AI 助手用的网文写作提示词，能出 150 章大纲、写黄金开篇、逐章续写并审稿去 AI 味。",
+    "audience": "写番茄等平台长篇网文的作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "notes"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "SamG-Coder/SmartImposter-WebGPU": {
+    "desc_hash": "d09230a8e386fd51321967bde60e79c0cde88a54cb1f73e5918fb086aa2a0241",
+    "readme_hash": "b6febe48ba228af28d2e48a9200fd8d19a92be6b1295eb3f573d81572885fa80",
+    "title_cn": "SmartImposter WebGPU：浏览器里渲染百万棵树",
+    "summary_cn": "在浏览器中实时渲染上百万棵树的森林场景，是桌面光线追踪渲染器的网页版技术演示。",
+    "audience": "图形渲染爱好者与技术研究者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "28Zaaky/IMSIcatcher": {
+    "desc_hash": "3d20d1060e3dc7a8dd2018df3d8bf83f1434b21ca93c837096363f04d871e996",
+    "readme_hash": "d5109f7b5411cefc5d64f6e966e084a036271cc99cca7356b4374ec7f301b17e",
+    "title_cn": "IMSI Catcher：伪基站短信拦截实验平台",
+    "summary_cn": "用软件无线电搭一个伪 GSM 基站，可读取和发送短信、记录连接设备，仅限隔离实验室或授权场景使用。",
+    "audience": "做蜂窝网络安全研究的实验室人员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "alchaincyf/huashu-douyin-kit": {
+    "desc_hash": "b62e35738e8f0f6dabfc58be8867aed5e091fe08a8b3c13e16687ac94a0ff174",
+    "readme_hash": "d6c43afde693b6b0cbd3e074dbb42bacdf7e17ad8003b3cfdd1722d23ba43e02",
+    "title_cn": "抖音百宝箱：给 AI 助手用的抖音分析技能包",
+    "summary_cn": "装进 AI 助手后，能用大白话让它拆解爆款视频、分析对标账号、看关键词热点、复盘自己作品，发布前会先给你确认。",
+    "audience": "做抖音内容运营的创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "mdiri-ai/SoduWork": {
+    "desc_hash": "4a4eb28032c525a4d6efec4dbb49966435b8788838300878755cb64ef7cc1e2a",
+    "readme_hash": "71f84e02e3ee568e38ba4f49a25482612ac31b1fab9a8adb50e3a7d5d10d69b7",
+    "title_cn": "SoduWork：可自建的多人多 AI 协作工作台",
+    "summary_cn": "把任务交给 AI 干活、另一个 AI 审核，人最后签字确认，还能把成功经验存成团队可复用的插件。",
+    "audience": "想用 AI 协作的团队",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity",
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "havenicec/google-qr-sms-helper": {
+    "desc_hash": "da000fb3e2d5acb3e5719dadabb7cf4d9d9412acd4bffa1d70a7e562a84900a5",
+    "readme_hash": "88e5bd0bcccedff34383169072b912fb9e015ce8b7c18e0949efef82a794495c",
+    "title_cn": "Google QR SMS Helper：把谷歌扫码验证改回短信验证码",
+    "summary_cn": "装个浏览器插件，把谷歌登录时强制要求的手机扫码验证，一键换回输入手机号收 6 位短信验证码。",
+    "audience": "被谷歌扫码验证卡住的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "privacy",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "kaomei/stickman-video-director": {
+    "desc_hash": "5cd2aa08e64664d85bb21a884cd9839374304760edde9fe3646c30e4916a2535",
+    "readme_hash": "35777b95de6f276a20ec9ee7a08b0d6b3903d476ac11791e5c9363b190a12b98",
+    "title_cn": "Stickman Video Director：让 AI 把脚本做成火柴人动画视频",
+    "summary_cn": "给 AI 一段脚本，自动生成带配音、字幕和音效的火柴人动画视频，适合做短视频和讲解内容。",
+    "audience": "做无露脸短视频的内容创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "ai-coding"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "nvdriver/nvdriver": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "7be92b74909c3823855ba0b8f99efe5bcbe0794a32efe434083442c420b6ba37",
+    "title_cn": "nvdriver：Linux 上开源的英伟达显卡驱动",
+    "summary_cn": "用 Rust 写的开源英伟达显卡驱动，目标是替代官方闭源驱动，支持 CUDA、图形渲染和桌面显示输出。",
+    "audience": "Linux 高级用户和驱动开发者",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "dmtrKovalenko/fframes": {
+    "desc_hash": "357c1cbf85616bc7babdd64abb0f122ddfc35f3798ad9173988e5dad6b1a5b18",
+    "readme_hash": "74763eaecd1c1edb25396d9c21d2377b702b3b593bbf9f43023082647646c112",
+    "title_cn": "fframes：用代码快速渲染视频的框架",
+    "summary_cn": "用代码描述画面来生成视频，渲染速度很快，适合让 AI 帮你写代码做动效视频并实时预览。",
+    "audience": "做程序化视频的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
+  },
+  "Agenta-AI/agenta": {
+    "desc_hash": "3bc5f5a44cf4f9ee9db65568a519462f9f5cfa5d7dfcf4764452e4eea947d357",
+    "readme_hash": "aa974d854d55f29818ada1b552df1c6cb03707e6e43d1db3fa855496694b2ce2",
+    "title_cn": "Agenta：团队共建 AI 助手与自动化的工作台",
+    "summary_cn": "通过聊天方式搭建 AI 同事，分享给团队，并可在 Slack、WhatsApp 或 Telegram 里与它们对话。",
+    "audience": "想给团队搭建 AI 助手和自动化流程的人",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity",
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-04T11:59:56+00:00"
   }
 }
