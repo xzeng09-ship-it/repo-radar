@@ -1,29 +1,5 @@
 [
   {
-    "full_name": "wrong-nebula/forma",
-    "slug": "wrong-nebula--forma",
-    "title_cn": "Forma：给 AI 用的轻量 3D 建模引擎",
-    "summary_cn": "一个体积很小的命令行 3D 建模工具，让 AI 助手通过文字指令生成和修改立体模型并导出文件，适合做 CAD 类自动化。",
-    "audience": "AI 开发者、3D/CAD 自动化研究者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 6601,
-    "language": "Rust"
-  },
-  {
-    "full_name": "luka0x12/Lyra",
-    "slug": "luka0x12--Lyra",
-    "title_cn": "Lyra：单显卡训练的小型对话模型",
-    "summary_cn": "一个 3.26 亿参数的小型语言模型，附带训练和聊天代码，可下载权重在本地终端里对话。",
-    "audience": "AI 爱好者、想学模型训练的人",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 1069,
-    "language": "Python"
-  },
-  {
     "full_name": "MiniMax-AI/MiniMax-M4",
     "slug": "MiniMax-AI--MiniMax-M4",
     "title_cn": "MiniMax-M4：开源多模态大模型",
@@ -32,7 +8,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 778,
+    "stars": 930,
     "language": ""
   },
   {
@@ -44,139 +20,79 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 615,
+    "stars": 761,
     "language": "Python"
   },
   {
-    "full_name": "Kenzamn/lily",
-    "slug": "Kenzamn--lily",
-    "title_cn": "lily：信息不足的项目",
-    "summary_cn": "该项目没有提供描述和说明文档，无法判断具体用途，建议先查看仓库页面再决定是否使用。",
-    "audience": "未知",
+    "full_name": "sarvarbekabdupattoyev/dictator-win",
+    "slug": "sarvarbekabdupattoyev--dictator-win",
+    "title_cn": "Dictator for Windows：把你说的话自动打字的 Windows 语音助手",
+    "summary_cn": "在任意软件里说话就能自动转成文字，还能让 AI 助手按你的规则代读代回 Telegram 消息。",
+    "audience": "需要大量打字或常用 Telegram 的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 753,
+    "language": "Python"
+  },
+  {
+    "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+    "slug": "rinbayconra1977--mit-institute-free-ai-api",
+    "title_cn": "MIT Institute of AI Free API：一个接口调用多种 AI 模型",
+    "summary_cn": "提供兼容 OpenAI 的免费接口，可调用 Claude、GPT、GLM 等模型，也能直接在命令行里聊天。",
+    "audience": "想低成本试用多种 AI 模型的用户和开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 413,
+    "language": ""
+  },
+  {
+    "full_name": "okimesem1983/blender-ai-mcp-addon",
+    "slug": "okimesem1983--blender-ai-mcp-addon",
+    "title_cn": "mcp-for-blender-pro：用聊天指挥 Blender 做 3D 场景",
+    "summary_cn": "在 Blender 里用对话让 AI 检查场景、创建物体、改材质和导出，支持多个 AI 模型和分工协作。",
+    "audience": "Blender 用户和 3D 美术爱好者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 405,
+    "language": ""
+  },
+  {
+    "full_name": "DimitriFourny/vibeOS",
+    "slug": "DimitriFourny--vibeOS",
+    "title_cn": "vibeOS：完全由 AI 写出的 arm64 桌面操作系统",
+    "summary_cn": "一个实验性操作系统，带图形桌面、终端和计算器，可在 QEMU 模拟器中启动体验。",
+    "audience": "对操作系统和 AI 编程实验感兴趣的技术爱好者",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 441,
-    "language": "HTML"
-  },
-  {
-    "full_name": "VarnishSailmaker/jenny-mod-minecraft",
-    "slug": "VarnishSailmaker--jenny-mod-minecraft",
-    "title_cn": "Jenny Mod：我的世界角色模组下载合集",
-    "summary_cn": "为《我的世界》Java 和基岩版提供角色模组文件与安装步骤，加入新角色和互动内容。",
-    "audience": "玩我的世界并想装模组的玩家",
-    "difficulty": "需要简单配置",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 302,
-    "language": "Java"
-  },
-  {
-    "full_name": "VRonGitHub/RustCord",
-    "slug": "VRonGitHub--RustCord",
-    "title_cn": "RustCord：轻量原生 Discord 客户端",
-    "summary_cn": "用 Rust 写的 Discord 桌面客户端，不依赖浏览器内核，体积小、启动快，支持聊天和语音；属第三方客户端，有账号风险。",
-    "audience": "想用轻量客户端的 Discord 用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 302,
+    "stars": 360,
     "language": "Rust"
   },
   {
-    "full_name": "TeacherPinpoint/LocalSend",
-    "slug": "TeacherPinpoint--LocalSend",
-    "title_cn": "LocalSend：局域网加密传文件",
-    "summary_cn": "在同一 Wi-Fi 下，把文件、文件夹或剪贴板内容加密传到附近设备，不用联网、不用账号、不限大小。",
-    "audience": "需要在手机和电脑之间传文件的人",
-    "difficulty": "直接下载使用",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 215,
-    "language": ""
-  },
-  {
-    "full_name": "ObsidianPacker/Stirling-PDF",
-    "slug": "ObsidianPacker--Stirling-PDF",
-    "title_cn": "Stirling PDF：本地 PDF 工具箱",
-    "summary_cn": "在电脑上本地合并、拆分、压缩、OCR、转换和签名 PDF，文件不上传、无水印、无账号。",
-    "audience": "经常处理 PDF 的办公人群",
-    "difficulty": "直接下载使用",
-    "category": "office-tools",
-    "category_name": "办公小工具",
-    "stars": 214,
-    "language": ""
-  },
-  {
-    "full_name": "shellleechsalvage/Vencord",
-    "slug": "shellleechsalvage--Vencord",
-    "title_cn": "Vencord：Discord 客户端增强插件",
-    "summary_cn": "给 Discord 加 200 多个插件，比如本地保存已删消息、换主题、伪装 Nitro、管理文件夹和隐藏正在输入。",
-    "audience": "常用 Discord 并想自定义功能的人",
-    "difficulty": "需要简单配置",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 213,
-    "language": ""
-  },
-  {
-    "full_name": "cementostrichsport/Optimizer",
-    "slug": "cementostrichsport--Optimizer",
-    "title_cn": "Optimizer：Windows 优化与隐私清理",
-    "summary_cn": "一个窗口里关闭遥测、管理服务和启动项、卸载预装应用、编辑 hosts 和切换 DNS，改动可还原。",
-    "audience": "想给 Windows 做清理和隐私设置的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 213,
-    "language": ""
-  },
-  {
-    "full_name": "Yottaflatrack/ExplorerPatcher",
-    "slug": "Yottaflatrack--ExplorerPatcher",
-    "title_cn": "ExplorerPatcher：找回 Win10 任务栏和开始菜单",
-    "summary_cn": "在 Windows 11 上恢复 Windows 10 风格的任务栏、开始菜单、Alt+Tab 和文件资源管理器功能区，无需重启。",
-    "audience": "不习惯 Windows 11 新界面的用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 213,
-    "language": ""
-  },
-  {
-    "full_name": "SwimmerLadle/TranslucentTB",
-    "slug": "SwimmerLadle--TranslucentTB",
-    "title_cn": "TranslucentTB：任务栏透明美化",
-    "summary_cn": "把 Windows 任务栏变成透明、模糊或亚克力效果，并能根据窗口最大化、开始菜单等状态自动切换样式。",
-    "audience": "想美化桌面的 Windows 用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 213,
-    "language": ""
-  },
-  {
-    "full_name": "PrivateInverter/ComfyUI",
-    "slug": "PrivateInverter--ComfyUI",
-    "title_cn": "ComfyUI：本地 AI 绘图节点工作流",
-    "summary_cn": "用连线节点搭建本地 AI 图像、视频和音频生成流程，不用云端、按张付费，工作流可保存分享。",
-    "audience": "想本地跑 AI 绘图的爱好者和创作者",
+    "full_name": "xikhar/pixelcore",
+    "slug": "xikhar--pixelcore",
+    "title_cn": "pixelcore：让 AI 助手制作像素画游戏与动画的技能包",
+    "summary_cn": "给 AI 编程助手装上一套像素画制作方法，用文字或图片描述就能生成分层、带光影的像素场景和循环动画。",
+    "audience": "想用 AI 做像素美术的游戏爱好者与创作者",
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 213,
-    "language": ""
+    "stars": 282,
+    "language": "JavaScript"
   },
   {
-    "full_name": "BarrierPupa58/Upscayl",
-    "slug": "BarrierPupa58--Upscayl",
-    "title_cn": "Upscayl：本地离线 AI 图片放大工具",
-    "summary_cn": "把模糊小图用 AI 放大 4 倍甚至 16 倍，全程离线不上传、无水印，支持批量处理整个文件夹。",
-    "audience": "需要放大照片、素材或插画的普通用户",
-    "difficulty": "直接下载使用",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 213,
+    "full_name": "NinjaStation/phonebox-pro",
+    "slug": "NinjaStation--phonebox-pro",
+    "title_cn": "PhoneBox Pro：把旧安卓手机变成桌面控制面板",
+    "summary_cn": "让闲置安卓手机通过 USB 或 Wi-Fi 连电脑，变成显示系统状态、控制音量、启动程序的触屏小面板，无需云端。",
+    "audience": "有闲置安卓手机、喜欢折腾桌面小工具的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 214,
     "language": ""
   },
   {
@@ -188,6 +104,30 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
+    "stars": 213,
+    "language": ""
+  },
+  {
+    "full_name": "user-4401/warren-buffett-archive",
+    "slug": "user-4401--warren-buffett-archive",
+    "title_cn": "Warren Buffett Archive：巴菲特 75 年公开文稿合集",
+    "summary_cn": "收录 280 篇巴菲特合伙信、股东信、股东大会记录和访谈等 Markdown 文档，方便检索阅读。",
+    "audience": "投资学习者、研究者与内容创作者",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 212,
+    "language": ""
+  },
+  {
+    "full_name": "Spymcconnector/hyperframes-studio-plus",
+    "slug": "Spymcconnector--hyperframes-studio-plus",
+    "title_cn": "HyperFrames Studio Plus：写 HTML 做视频",
+    "summary_cn": "用 HTML 描述画面再渲染成 MP4 的视频编辑工具，这个社区版自带桌面应用、批量导出和更多输出格式，无需安装 Node.js。",
+    "audience": "想做视频的创作者和 AI 编程用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
     "stars": 211,
     "language": ""
   },
@@ -216,14 +156,26 @@
     "language": ""
   },
   {
-    "full_name": "Spymcconnector/hyperframes-studio-plus",
-    "slug": "Spymcconnector--hyperframes-studio-plus",
-    "title_cn": "HyperFrames Studio Plus：写 HTML 做视频",
-    "summary_cn": "用 HTML 描述画面再渲染成 MP4 的视频编辑工具，这个社区版自带桌面应用、批量导出和更多输出格式，无需安装 Node.js。",
-    "audience": "想做视频的创作者和 AI 编程用户",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
+    "full_name": "Tracktercharge/RustyFiles-X",
+    "slug": "Tracktercharge--RustyFiles-X",
+    "title_cn": "RustyFiles X：不会卡死的双栏文件管理器",
+    "summary_cn": "替代系统资源管理器，支持标签页、双栏、压缩包当文件夹浏览和快速预览，网络盘卡住时界面也不会冻结。",
+    "audience": "经常整理大量文件、被资源管理器卡顿困扰的 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 210,
+    "language": ""
+  },
+  {
+    "full_name": "GTA-Vl-Port-PC/.github",
+    "slug": "GTA-Vl-Port-PC--.github",
+    "title_cn": "GTA VI PC：所谓《GTA 6》PC 版下载说明页",
+    "summary_cn": "页面声称提供《GTA 6》PC 版下载和低配运行要求，但来源不明，下载文件需谨慎对待。",
+    "audience": "关注 GTA 6 的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
     "stars": 210,
     "language": ""
   },
@@ -260,19 +212,7 @@
     "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 208,
-    "language": ""
-  },
-  {
-    "full_name": "Tracktercharge/RustyFiles-X",
-    "slug": "Tracktercharge--RustyFiles-X",
-    "title_cn": "RustyFiles X：不会卡死的双栏文件管理器",
-    "summary_cn": "替代系统资源管理器，支持标签页、双栏、压缩包当文件夹浏览和快速预览，网络盘卡住时界面也不会冻结。",
-    "audience": "经常整理大量文件、被资源管理器卡顿困扰的 Windows 用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 208,
+    "stars": 209,
     "language": ""
   },
   {
@@ -288,14 +228,14 @@
     "language": ""
   },
   {
-    "full_name": "NinjaStation/phonebox-pro",
-    "slug": "NinjaStation--phonebox-pro",
-    "title_cn": "PhoneBox Pro：把旧安卓手机变成桌面控制面板",
-    "summary_cn": "让闲置安卓手机通过 USB 或 Wi-Fi 连电脑，变成显示系统状态、控制音量、启动程序的触屏小面板，无需云端。",
-    "audience": "有闲置安卓手机、喜欢折腾桌面小工具的用户",
+    "full_name": "Boltdiaqueduct/VoiceStudio-Local",
+    "slug": "Boltdiaqueduct--VoiceStudio-Local",
+    "title_cn": "VoiceStudio Local：完全本地运行的配音与语音克隆工具",
+    "summary_cn": "在自己的电脑上克隆声音、做配音、转录语音和批量生成有声书，全程离线，不用注册也不用 API 密钥。",
+    "audience": "做配音、有声书或需要语音转文字的内容创作者",
     "difficulty": "需要简单配置",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
+    "category": "ai-create",
+    "category_name": "AI 创作",
     "stars": 208,
     "language": ""
   },
@@ -312,40 +252,76 @@
     "language": ""
   },
   {
-    "full_name": "Boltdiaqueduct/VoiceStudio-Local",
-    "slug": "Boltdiaqueduct--VoiceStudio-Local",
-    "title_cn": "VoiceStudio Local：完全本地运行的配音与语音克隆工具",
-    "summary_cn": "在自己的电脑上克隆声音、做配音、转录语音和批量生成有声书，全程离线，不用注册也不用 API 密钥。",
-    "audience": "做配音、有声书或需要语音转文字的内容创作者",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 207,
+    "full_name": "Ramitalab/ruta-ciberseguridad",
+    "slug": "Ramitalab--ruta-ciberseguridad",
+    "title_cn": "Ruta de Ciberseguridad：西班牙语网络安全学习路线",
+    "summary_cn": "用西班牙语从零学网络安全到蓝队方向，附一套 Kali 上的防御工具和练习。",
+    "audience": "懂西班牙语的网络安全初学者",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 191,
+    "language": "Shell"
+  },
+  {
+    "full_name": "florianjsun/google-one-multiline",
+    "slug": "florianjsun--google-one-multiline",
+    "title_cn": "google-one-multiline：Google One 多行订阅三阶段辅助脚本",
+    "summary_cn": "按三步引导在 Android 设备上调整 Google One 订阅组合，每步都要你手动核对价格并确认，不会自动下单。",
+    "audience": "想调整 Google One 订阅组合的 Android 高级用户",
+    "difficulty": "需要懂技术",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 177,
+    "language": "Python"
+  },
+  {
+    "full_name": "avenoxai/hook-kutuphanesi",
+    "slug": "avenoxai--hook-kutuphanesi",
+    "title_cn": "Hook Kütüphanesi：土耳其语开头钩子模板合集",
+    "summary_cn": "整理 X 帖子、YouTube 标题和短视频开头的写作模板，并附评分方法和心理学解释。",
+    "audience": "做社交媒体内容的土耳其语创作者",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 163,
     "language": ""
   },
   {
-    "full_name": "pihedy/laravel-cobol",
-    "slug": "pihedy--laravel-cobol",
-    "title_cn": "Laravel for COBOL：用 COBOL 写 Web 框架的讽刺项目",
-    "summary_cn": "一个恶搞项目，把 Laravel 风格搬到 COBOL 上，展示用老语言写现代 Web 框架的荒诞感，适合看热闹。",
-    "audience": "对编程文化、技术幽默感兴趣的开发者或爱好者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 176,
-    "language": "COBOL"
+    "full_name": "manemaidinferno/phoneport-scrcpy-gui",
+    "slug": "manemaidinferno--phoneport-scrcpy-gui",
+    "title_cn": "Phoneport：安卓手机投屏到电脑的图形界面工具",
+    "summary_cn": "把安卓手机画面投到电脑上，用键盘鼠标操作手机，支持无线扫码配对、录音录像和拖拽安装 APK，无需 root。",
+    "audience": "想在电脑上操作安卓手机的用户",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "category_name": "办公小工具",
+    "stars": 162,
+    "language": "Rust"
   },
   {
-    "full_name": "GordenSun/marble-drop-mv",
-    "slug": "GordenSun--marble-drop-mv",
-    "title_cn": "小球坠落 MV：一条命令把歌做成卡点视频",
-    "summary_cn": "给一首歌，自动生成小球沿墙弹跳下落的竖屏卡点 MV，歌词上墙、首尾可无缝循环。",
-    "audience": "想做音乐短视频、又不会剪辑的人",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 161,
-    "language": "JavaScript"
+    "full_name": "quakeraikagearm/clipvault-video-downloader",
+    "slug": "quakeraikagearm--clipvault-video-downloader",
+    "title_cn": "ClipVault：支持上千网站的视频下载器",
+    "summary_cn": "从 YouTube、TikTok、Instagram 等上千个网站下载视频，最高 8K，可转 MP3、去 TikTok 水印、整批下载播放列表和字幕。",
+    "audience": "需要保存网络视频的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 157,
+    "language": "Rust"
+  },
+  {
+    "full_name": "mysticlancerpace/roblox-fps-unlocker",
+    "slug": "mysticlancerpace--roblox-fps-unlocker",
+    "title_cn": "Roblox FPS Unlocker：解除 Roblox 60 帧限制的小工具",
+    "summary_cn": "一键把 Roblox 的帧率上限改成显示器的刷新率（如 120、144、240 帧），并缓解人多服务器卡顿，Roblox 更新后仍有效。",
+    "audience": "玩 Roblox 的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 156,
+    "language": "Rust"
   },
   {
     "full_name": "qubitsolana/solanaqubit",
@@ -360,76 +336,88 @@
     "language": "TypeScript"
   },
   {
-    "full_name": "huladabang/luci-theme-maofan",
-    "slug": "huladabang--luci-theme-maofan",
-    "title_cn": "MaoFan 猫点饭：OpenWrt 路由器主题与家庭网络仪表盘",
-    "summary_cn": "给 OpenWrt 路由器换一套现代界面，在仪表盘上查看每台设备的实时速率和流量，还能原地给设备分配静态 IP。",
-    "audience": "使用 OpenWrt/ImmortalWrt 路由器的家庭用户",
-    "difficulty": "需要简单配置",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 139,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "user-4401/warren-buffett-archive",
-    "slug": "user-4401--warren-buffett-archive",
-    "title_cn": "巴菲特通信档案：1951–2026 年公开信件与访谈合集",
-    "summary_cn": "把巴菲特 75 年间的合伙人信、股东信、股东大会记录和访谈整理成 252 篇 Markdown，方便检索和阅读。",
-    "audience": "价值投资者、金融学习者、做文本分析的人",
-    "difficulty": "直接下载使用",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 136,
-    "language": ""
-  },
-  {
-    "full_name": "xikhar/pixelcore",
-    "slug": "xikhar--pixelcore",
-    "title_cn": "pixelcore：让 AI 助手制作像素画游戏与动画的技能包",
-    "summary_cn": "给 AI 编程助手装上一套像素画制作方法，用文字或图片描述就能生成分层、带光影的像素场景和循环动画。",
-    "audience": "想用 AI 做像素美术的游戏爱好者与创作者",
-    "difficulty": "需要懂技术",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 130,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "CabbirdAP/Kibo",
-    "slug": "CabbirdAP--Kibo",
-    "title_cn": "Kibo 奇波：《蓝色星原：旅谣》的开源游戏辅助工具",
-    "summary_cn": "为《蓝色星原：旅谣》提供中文游戏内菜单，包含战斗、传送、ESP、外观、自动钓鱼等辅助功能。",
-    "audience": "玩《蓝色星原：旅谣》并想用辅助工具的玩家",
-    "difficulty": "需要简单配置",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 129,
-    "language": "C++"
-  },
-  {
-    "full_name": "Argus-Protocol-IO/argus-protocol-contracts",
-    "slug": "Argus-Protocol-IO--argus-protocol-contracts",
-    "title_cn": "Argus：Elysium 链上的 DeFi 合约",
-    "summary_cn": "一组部署在 Elysium 链上的智能合约，提供代币兑换路由、蜜罐检测和质押功能，面向开发者，未经审计。",
-    "audience": "区块链开发者",
+    "full_name": "Axial-Compute/runout",
+    "slug": "Axial-Compute--runout",
+    "title_cn": "runout：CAD 装配体的 GPU 几何校验工具",
+    "summary_cn": "用 Python 或命令行检查 CAD 零件之间是否干涉、能否顺利拆装、壁厚是否达标，适合做机械设计和机器人仿真的人。",
+    "audience": "机械设计、CAD 与机器人仿真工程师",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 125,
-    "language": "Solidity"
+    "stars": 147,
+    "language": "Python"
   },
   {
-    "full_name": "florianjsun/google-one-multiline",
-    "slug": "florianjsun--google-one-multiline",
-    "title_cn": "google-one-multiline：Google One 多行订阅三阶段辅助脚本",
-    "summary_cn": "按三步引导在 Android 设备上调整 Google One 订阅组合，每步都要你手动核对价格并确认，不会自动下单。",
-    "audience": "想调整 Google One 订阅组合的 Android 高级用户",
+    "full_name": "SquadWeaverTrek/fortnite-fps-booster",
+    "slug": "SquadWeaverTrek--fortnite-fps-booster",
+    "title_cn": "Fortnite FPS Booster：堡垒之夜帧数优化器",
+    "summary_cn": "给 Windows 上的《堡垒之夜》自动挑选渲染模式和画质设置、预编译着色器减少卡顿，并做前后帧数对比，一键可还原。",
+    "audience": "玩《堡垒之夜》且觉得卡顿的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 138,
+    "language": "Rust"
+  },
+  {
+    "full_name": "alchaincyf/huashu-douyin-kit",
+    "slug": "alchaincyf--huashu-douyin-kit",
+    "title_cn": "抖音百宝箱：让 AI 助手帮你拆解和分析抖音视频",
+    "summary_cn": "装进 AI 助手后，用一句话就能拆解爆款视频、下载视频、看关键词热点、分析对标账号和复盘自己的作品。",
+    "audience": "做抖音内容、想研究爆款和账号数据的创作者",
     "difficulty": "需要懂技术",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 113,
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 117,
     "language": "Python"
+  },
+  {
+    "full_name": "shadcn/laravel-starter-kits",
+    "slug": "shadcn--laravel-starter-kits",
+    "title_cn": "Laravel 起步套件：给 Laravel 项目配好现成界面组件",
+    "summary_cn": "给用 Laravel 建网站的人提供现成的界面组件和主题，支持 PHP、Rust、Go 后端搭配 React、Vue、Svelte 前端。",
+    "audience": "用 Laravel 开发网站的程序员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 113,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "hyperkomododevastate/GTA6-Windows-PC-Port",
+    "slug": "hyperkomododevastate--GTA6-Windows-PC-Port",
+    "title_cn": "GTA6 Windows 移植研究：探讨把 GTA6 搬到电脑上的技术话题",
+    "summary_cn": "一个非官方研究项目，讨论 GTA6 在 Windows 上的画面、性能、手柄支持和运行兼容性，不保证能玩。",
+    "audience": "关注 GTA6 电脑版和游戏移植技术的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "exascholarstrike/GTA6-Vice-City-Windows-Project",
+    "slug": "exascholarstrike--GTA6-Vice-City-Windows-Project",
+    "title_cn": "GTA6 罪恶都市 Windows 项目：GTA6 电脑移植概念研究",
+    "summary_cn": "非官方研究项目，围绕 GTA6 在 Windows 上的画面、性能、输入和运行环境做概念性探讨，并非可玩的电脑版。",
+    "audience": "对 GTA6 电脑版和移植技术感兴趣的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "cyanartisanhole/GTA6-Windows-Port-Research",
+    "slug": "cyanartisanhole--GTA6-Windows-Port-Research",
+    "title_cn": "GTA6 Windows 移植调研：GTA6 电脑版技术话题整理",
+    "summary_cn": "非官方研究项目，整理 GTA6 在 Windows 上涉及的分辨率、纹理、性能、手柄和运行兼容性等话题，不承诺可玩。",
+    "audience": "关注 GTA6 电脑版的玩家和技术爱好者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
   },
   {
     "full_name": "Spiritplucherish/Vega-X-Portable",
@@ -480,12 +468,36 @@
     "language": ""
   },
   {
+    "full_name": "NeutronDustPillage/GTA6-Leonida-PC-Research",
+    "slug": "NeutronDustPillage--GTA6-Leonida-PC-Research",
+    "title_cn": "GTA6 Leonida 电脑研究：GTA6 移植相关技术探讨",
+    "summary_cn": "非官方研究项目，讨论 GTA6 在 Windows 上的画面、性能、输入设备和运行兼容性，属于概念研究而非成品游戏。",
+    "audience": "对 GTA6 电脑版和游戏移植感兴趣的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
     "full_name": "GreenMaharajaCount/Valorant-External-Menu",
     "slug": "GreenMaharajaCount--Valorant-External-Menu",
     "title_cn": "Valorant External Menu：无畏契约外部菜单工具",
     "summary_cn": "面向 Valorant 玩家的 Windows 64 位便携菜单，提供本地配置、可选悬浮面板和可重设快捷键。",
     "audience": "玩 Valorant 并想用外部菜单的 Windows 用户",
     "difficulty": "需要简单配置",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "GreenMaharajaCount/GTA6-Vice-City-Port-Research",
+    "slug": "GreenMaharajaCount--GTA6-Vice-City-Port-Research",
+    "title_cn": "GTA6 罪恶都市移植研究：GTA6 电脑版技术概念整理",
+    "summary_cn": "非官方研究项目，梳理 GTA6 在 Windows 上的桌面环境、画面、性能、输入和运行等研究话题，不保证能玩。",
+    "audience": "关注 GTA6 电脑版技术细节的玩家",
+    "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
     "stars": 112,
@@ -500,6 +512,42 @@
     "difficulty": "直接下载使用",
     "category": "media",
     "category_name": "影音与下载",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "FloodJourneyman/GTA6-PC-Port-Project",
+    "slug": "FloodJourneyman--GTA6-PC-Port-Project",
+    "title_cn": "GTA6 电脑移植项目：GTA6 Windows 版研究话题合集",
+    "summary_cn": "非官方研究项目，围绕 GTA6 在 Windows 上的画面、硬件性能、输入设备和运行兼容性做话题整理，并非可玩游戏。",
+    "audience": "对 GTA6 电脑版和移植研究感兴趣的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "ColorsGateThrive/GTA6-PC-Port-Research",
+    "slug": "ColorsGateThrive--GTA6-PC-Port-Research",
+    "title_cn": "GTA6-PC-Port-Research：GTA 6 移植 Windows 的概念研究",
+    "summary_cn": "一份非官方研究资料，讨论 GTA 6 若移植到 Windows 会涉及画面、性能、手柄和兼容性等话题，并不提供可玩的游戏。",
+    "audience": "对游戏移植技术好奇的玩家和研究者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 112,
+    "language": ""
+  },
+  {
+    "full_name": "Centiwithincrucible/GTA6-Vice-City-PC-Port",
+    "slug": "Centiwithincrucible--GTA6-Vice-City-PC-Port",
+    "title_cn": "GTA6-Vice-City-PC-Port：GTA 6 桌面移植研究笔记",
+    "summary_cn": "非官方项目，梳理 GTA 6 在 Windows 上可能遇到的图形、性能、输入和运行环境问题，明确说明不是完整可玩版本。",
+    "audience": "关注游戏移植的玩家与研究者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
     "stars": 112,
     "language": ""
   },
@@ -588,160 +636,16 @@
     "language": ""
   },
   {
-    "full_name": "RealBercik/Adanos-Engine-for-Gothic-3",
-    "slug": "RealBercik--Adanos-Engine-for-Gothic-3",
-    "title_cn": "Adanos Engine：给《哥特王朝3》换上现代 64 位引擎",
-    "summary_cn": "用现代 DX12 引擎重制老游戏《哥特王朝3》，读取你已有的正版游戏，改善画面、光影和帧率，剧情玩法保持原样。",
-    "audience": "《哥特王朝3》玩家与老游戏爱好者",
-    "difficulty": "需要简单配置",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 106,
-    "language": ""
-  },
-  {
-    "full_name": "DitchProviderSnap/adbelabs",
-    "slug": "DitchProviderSnap--adbelabs",
-    "title_cn": "adbelabs：疑似 Acrobat 相关脚本或工具合集",
-    "summary_cn": "信息很少，从标签看可能和 PDF 处理、Acrobat 脚本有关，但 README 没有明确说明用途。",
-    "audience": "不确定，可能面向需要 PDF 处理工具的用户",
-    "difficulty": "需要懂技术",
-    "category": "office-tools",
-    "category_name": "办公小工具",
-    "stars": 103,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "Axial-Compute/runout",
-    "slug": "Axial-Compute--runout",
-    "title_cn": "runout：CAD 装配体的 GPU 几何校验工具",
-    "summary_cn": "用 Python 或命令行检查 CAD 零件之间是否干涉、能否顺利拆装、壁厚是否达标，适合做机械设计和机器人仿真的人。",
-    "audience": "机械设计、CAD 与机器人仿真工程师",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 101,
-    "language": "Python"
-  },
-  {
-    "full_name": "manemaidinferno/phoneport-scrcpy-gui",
-    "slug": "manemaidinferno--phoneport-scrcpy-gui",
-    "title_cn": "Phoneport：安卓手机投屏到电脑的图形界面工具",
-    "summary_cn": "把安卓手机画面投到电脑上，用键盘鼠标操作手机，支持无线扫码配对、录音录像和拖拽安装 APK，无需 root。",
-    "audience": "想在电脑上操作安卓手机的用户",
-    "difficulty": "直接下载使用",
-    "category": "office-tools",
-    "category_name": "办公小工具",
-    "stars": 99,
-    "language": "Rust"
-  },
-  {
-    "full_name": "mysticlancerpace/roblox-fps-unlocker",
-    "slug": "mysticlancerpace--roblox-fps-unlocker",
-    "title_cn": "Roblox FPS Unlocker：解除 Roblox 60 帧限制的小工具",
-    "summary_cn": "一键把 Roblox 的帧率上限改成显示器的刷新率（如 120、144、240 帧），并缓解人多服务器卡顿，Roblox 更新后仍有效。",
-    "audience": "玩 Roblox 的 Windows 玩家",
-    "difficulty": "直接下载使用",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 94,
-    "language": "Rust"
-  },
-  {
-    "full_name": "quakeraikagearm/clipvault-video-downloader",
-    "slug": "quakeraikagearm--clipvault-video-downloader",
-    "title_cn": "ClipVault：支持上千网站的视频下载器",
-    "summary_cn": "从 YouTube、TikTok、Instagram 等上千个网站下载视频，最高 8K，可转 MP3、去 TikTok 水印、整批下载播放列表和字幕。",
-    "audience": "需要保存网络视频的普通用户",
-    "difficulty": "直接下载使用",
-    "category": "media",
-    "category_name": "影音与下载",
-    "stars": 91,
-    "language": "Rust"
-  },
-  {
-    "full_name": "AlanUncommon/anormal-vfx-pix",
-    "slug": "AlanUncommon--anormal-vfx-pix",
-    "title_cn": "Anormal VFX Pix：可组合的像素特效与音效创作工具",
-    "summary_cn": "用可视化节点编排制作像素游戏特效和配套音效，支持 AI 文字生成特效，并能导出到 Minecraft 基岩版和网易版。",
-    "audience": "像素游戏与 Minecraft 特效制作者",
+    "full_name": "willdphan/willphan-skills",
+    "slug": "willdphan--willphan-skills",
+    "title_cn": "willphan-skills：给 AI 助手用的界面演示视频技能",
+    "summary_cn": "一个 AI 助手技能合集，目前只有一项：把 Figma 设计稿或截图做成 8 秒的界面线框动画视频。",
+    "audience": "做界面设计、需要演示动画的人",
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 91,
+    "stars": 110,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "EmberNetworkio/gcoin",
-    "slug": "EmberNetworkio--gcoin",
-    "title_cn": "Glow Coin：Solana 链上代币与链下加密收据原型",
-    "summary_cn": "一个实验性原型，在 Solana 上发行代币，同时把可选的私密备注加密成文件，只有指定接收者能本地解密查看。",
-    "audience": "区块链开发者与加密技术研究者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 86,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "nanogenomic/NERFAudit",
-    "slug": "nanogenomic--NERFAudit",
-    "title_cn": "NERFAudit：AI 编程助手行为审计工具",
-    "summary_cn": "检查 Claude Code、Codex、Gemini 等 AI 编程助手的对话记录和代码仓库，找出悄悄降级、测试被削弱、代码没接上等问题。",
-    "audience": "重度使用 AI 编程助手的开发者与团队",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 84,
-    "language": "Python"
-  },
-  {
-    "full_name": "dellarb/registreasy",
-    "slug": "dellarb--registreasy",
-    "title_cn": "Registreasy：一个容器搞定的自建 Docker 镜像仓库",
-    "summary_cn": "在自己服务器上搭一个私有 Docker 镜像仓库，只需一个容器，分推送和拉取两个账号，网页上能看镜像列表并删除标签。",
-    "audience": "有服务器的自建爱好者与开发者",
-    "difficulty": "需要简单配置",
-    "category": "selfhost",
-    "category_name": "自建服务与私有云",
-    "stars": 84,
-    "language": "Python"
-  },
-  {
-    "full_name": "SquadWeaverTrek/fortnite-fps-booster",
-    "slug": "SquadWeaverTrek--fortnite-fps-booster",
-    "title_cn": "Fortnite FPS Booster：堡垒之夜帧数优化器",
-    "summary_cn": "给 Windows 上的《堡垒之夜》自动挑选渲染模式和画质设置、预编译着色器减少卡顿，并做前后帧数对比，一键可还原。",
-    "audience": "玩《堡垒之夜》且觉得卡顿的 Windows 玩家",
-    "difficulty": "直接下载使用",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 84,
-    "language": "Rust"
-  },
-  {
-    "full_name": "Morsonic/Pirate-token-rpocket-finder-scaner",
-    "slug": "Morsonic--Pirate-token-rpocket-finder-scaner",
-    "title_cn": "Pirate Token Finder：堡垒之夜代币扫描工具",
-    "summary_cn": "据描述是用于《堡垒之夜》岛屿的代币扫描与查找工具，但仓库没有说明文档，具体能做什么无法确认。",
-    "audience": "堡垒之夜玩家",
-    "difficulty": "需要懂技术",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 84,
-    "language": ""
-  },
-  {
-    "full_name": "ArtificialAnalysis/Tokedex",
-    "slug": "ArtificialAnalysis--Tokedex",
-    "title_cn": "Tokedex：多模型统一路由与用量管理网关",
-    "summary_cn": "把各家 AI 模型接到同一个接口，按官方评测自动挑性价比最高的模型，还能看调用记录、设预算和做故障切换。",
-    "audience": "同时用多个 AI 模型的开发者与团队",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 83,
-    "language": "TypeScript"
   },
   {
     "full_name": "contrastdata/lakeserve",
@@ -752,44 +656,116 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 81,
+    "stars": 104,
     "language": "Rust"
   },
   {
-    "full_name": "Offgrid-Research/awesome-abliterated-models",
-    "slug": "Offgrid-Research--awesome-abliterated-models",
-    "title_cn": "Awesome Abliterated Models：无审查开源大模型清单",
-    "summary_cn": "一份合集，收录 Kimi、DeepSeek、GLM、Gemma、Qwen 等去审查版模型的下载地址、量化格式和跑分对比，方便本地部署挑选。",
-    "audience": "想本地跑开源大模型的技术用户",
+    "full_name": "Dhaiwat10/spotify-wrapped-design-language",
+    "slug": "Dhaiwat10--spotify-wrapped-design-language",
+    "title_cn": "spotify-wrapped-design-language：拆解 Spotify Wrapped 设计的研究",
+    "summary_cn": "非官方设计研究，把 Spotify Wrapped 2026 的配色、动效和组件整理成可浏览的网页示例，供设计参考。",
+    "audience": "网页设计师和前端开发者",
     "difficulty": "需要懂技术",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 81,
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 97,
+    "language": "HTML"
+  },
+  {
+    "full_name": "ojytebuwolakoru/audio-extractor",
+    "slug": "ojytebuwolakoru--audio-extractor",
+    "title_cn": "audio-extractor：Chrome 里从视频提取音频",
+    "summary_cn": "装个 Chrome 扩展，就能把本地视频里的声音导出成 MP3、WAV 或 M4A，还能只截取一段，全程在本机处理。",
+    "audience": "需要从录屏、讲座、采访中取音频的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 92,
+    "language": "HTML"
+  },
+  {
+    "full_name": "ninamoll2023/Checker-Mnemonic",
+    "slug": "ninamoll2023--Checker-Mnemonic",
+    "title_cn": "Checker-Mnemonic：多链钱包地址查询与助记词校验工具",
+    "summary_cn": "用 Python 查询自己多个区块链钱包地址的余额和代币，并导出报告；README 强调只查公开地址、不碰私钥。",
+    "audience": "管理多个加密钱包、想汇总查看的人",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 92,
     "language": "Python"
   },
   {
-    "full_name": "marswaveai/xingyue-cola-novel",
-    "slug": "marswaveai--xingyue-cola-novel",
-    "title_cn": "星月写作 × Cola 网文小说 Skill：AI 写长篇网文提示词包",
-    "summary_cn": "一套给 AI 助手用的网文写作提示词，能出 150 章大纲、写黄金开篇、逐章续写并审稿去 AI 味。",
-    "audience": "写番茄等平台长篇网文的作者",
-    "difficulty": "需要简单配置",
+    "full_name": "EL4CTEO/rust-blender-mcp",
+    "slug": "EL4CTEO--rust-blender-mcp",
+    "title_cn": "rust-blender-mcp：让 AI 助手直接操作 Blender 的桥接工具",
+    "summary_cn": "把 AI 助手接到 Blender 上，用对话完成建模、材质、UV、动画和渲染，每次改动都能一步撤销。",
+    "audience": "用 Blender 做 3D 的创作者和开发者",
+    "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 80,
-    "language": ""
+    "stars": 92,
+    "language": "Rust"
   },
   {
-    "full_name": "AltForger/QuickMonero",
-    "slug": "AltForger--QuickMonero",
-    "title_cn": "QuickMonero：Windows 上的门罗币桌面钱包",
-    "summary_cn": "在 Windows 上创建或恢复门罗币钱包，本地加密保存，收发币并查看交易记录，不用下载整条区块链。",
-    "audience": "门罗币用户",
+    "full_name": "ojytebuwolakoru/mkv-to-m4a-converter",
+    "slug": "ojytebuwolakoru--mkv-to-m4a-converter",
+    "title_cn": "mkv-to-m4a-converter：Chrome 里把 MKV 音轨转成 M4A",
+    "summary_cn": "用 Chrome 扩展把本地 MKV 视频的默认音轨导出为 M4A，可选码率和截取时间段，文件不上传。",
+    "audience": "想把视频声音单独存成音频的普通用户",
     "difficulty": "直接下载使用",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 80,
-    "language": "JavaScript"
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 89,
+    "language": "HTML"
+  },
+  {
+    "full_name": "ojytebuwolakoru/flv-to-mp3-converter",
+    "slug": "ojytebuwolakoru--flv-to-mp3-converter",
+    "title_cn": "FLV to MP3 Converter：把本地 FLV 视频里的声音提取成 MP3",
+    "summary_cn": "在 Chrome 里选一个本地 FLV 视频，就能把里面的声音导出成 MP3，还能选音质和截取片段，适合把旧录像转成音频来听。",
+    "audience": "有旧 FLV 视频、想单独听其中声音的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 89,
+    "language": "HTML"
+  },
+  {
+    "full_name": "a0s/ascii-reef",
+    "slug": "a0s--ascii-reef",
+    "title_cn": "ASCII Reef：用字符画小丑鱼和螃蟹的 macOS 屏保",
+    "summary_cn": "一个 macOS 屏幕保护程序，用文字字符画出小丑鱼、海葵和螃蟹在水下活动，还带环境音，装好就能用。",
+    "audience": "想给 Mac 换个有趣屏保的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 88,
+    "language": "Swift"
+  },
+  {
+    "full_name": "ojytebuwolakoru/avi-to-mp3-converter",
+    "slug": "ojytebuwolakoru--avi-to-mp3-converter",
+    "title_cn": "AVI to MP3 Converter：把本地 AVI 视频的声音转成 MP3",
+    "summary_cn": "在 Chrome 里选一个本地 AVI 视频，把里面的声音导出成 MP3，可选音质和截取时间段，方便单独听采访或课程录音。",
+    "audience": "有 AVI 录像、想提取声音来听的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 87,
+    "language": "HTML"
+  },
+  {
+    "full_name": "ojytebuwolakoru/avi-to-wav-converter",
+    "slug": "ojytebuwolakoru--avi-to-wav-converter",
+    "title_cn": "AVI to WAV Converter：把本地 AVI 视频的声音导出成 WAV",
+    "summary_cn": "在 Chrome 里选一个本地 AVI 视频，把声音导出成适合后期编辑的 WAV 文件，可选整段或截取一段。",
+    "audience": "需要把视频声音拿去剪辑或做音频项目的用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 84,
+    "language": "HTML"
   },
   {
     "full_name": "SamG-Coder/SmartImposter-WebGPU",
@@ -800,116 +776,224 @@
     "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 77,
+    "stars": 84,
     "language": "Rust"
   },
   {
-    "full_name": "28Zaaky/IMSIcatcher",
-    "slug": "28Zaaky--IMSIcatcher",
-    "title_cn": "IMSI Catcher：伪基站短信拦截实验平台",
-    "summary_cn": "用软件无线电搭一个伪 GSM 基站，可读取和发送短信、记录连接设备，仅限隔离实验室或授权场景使用。",
-    "audience": "做蜂窝网络安全研究的实验室人员",
+    "full_name": "marswaveai/xingyue-cola-novel",
+    "slug": "marswaveai--xingyue-cola-novel",
+    "title_cn": "星月写作 × Cola 网文小说 Skill：AI 写长篇网文提示词包",
+    "summary_cn": "一套给 AI 助手用的网文写作提示词，能出 150 章大纲、写黄金开篇、逐章续写并审稿去 AI 味。",
+    "audience": "写番茄等平台长篇网文的作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 83,
+    "language": ""
+  },
+  {
+    "full_name": "ethanplusai/designtaste",
+    "slug": "ethanplusai--designtaste",
+    "title_cn": "DesignTaste：网站设计灵感合集，还能让 AI 编程助手参考",
+    "summary_cn": "一个收录 270 多个精选网站的设计灵感画廊，可以按分类浏览找参考；还提供免登录的 MCP 服务，让 AI 编程助手在写页面时查看真实设计案例。",
+    "audience": "做网页设计、或想让 AI 帮忙做设计的人",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 80,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "vercel-labs/tui",
+    "slug": "vercel-labs--tui",
+    "title_cn": "tui：用 TypeScript 写终端应用的库",
+    "summary_cn": "一个给开发者用的 TypeScript 库，用来在终端里做带列表、输入框、表格等组件的应用，还能编译成原生可执行文件。",
+    "audience": "想开发终端界面的程序员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 79,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "gurede-create/Flash-USDT-Loans",
+    "slug": "gurede-create--Flash-USDT-Loans",
+    "title_cn": "Flash-USDT-Loans：声称提供假 USDT 发送和闪电贷脚本",
+    "summary_cn": "这个项目声称能发送假 USDT、做闪电贷和转账脚本，但这类工具通常涉及欺诈风险，普通用户不要下载或使用。",
+    "audience": "不推荐普通用户使用",
     "difficulty": "需要懂技术",
     "category": "privacy",
     "category_name": "隐私与安全",
     "stars": 76,
-    "language": "Python"
+    "language": ""
   },
   {
-    "full_name": "b8mi/subtitle-studio",
-    "slug": "b8mi--subtitle-studio",
-    "title_cn": "Subtitle Studio：桌面字幕编辑器",
-    "summary_cn": "编辑 SRT 和 VTT 字幕文件，可视化时间轴、批量平移时间、拆分合并字幕，还能检查时间戳错误和重叠。",
-    "audience": "做字幕或剪辑视频的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "media",
-    "category_name": "影音与下载",
-    "stars": 73,
-    "language": "Python"
+    "full_name": "igorsyrbu/openboard",
+    "slug": "igorsyrbu--openboard",
+    "title_cn": "OpenBoard：Mac 上的本地项目管理工具",
+    "summary_cn": "一个装在 Mac 上的项目管理应用，用看板或列表整理任务，数据存在本地一个文件里，不需要账号，还能让 AI 助手通过命令操作任务。",
+    "audience": "想在自己电脑上管理项目、不想用云服务的 Mac 用户",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 71,
+    "language": "Swift"
   },
   {
-    "full_name": "b8mi/RecallDeck",
-    "slug": "b8mi--RecallDeck",
-    "title_cn": "RecallDeck：本地间隔重复背卡应用",
-    "summary_cn": "自己建卡组做抽认卡，按记忆曲线安排复习时间，记录每天复习量和正确率，数据只存在本机。",
-    "audience": "学生与需要记东西的人",
-    "difficulty": "需要简单配置",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 73,
-    "language": "Python"
-  },
-  {
-    "full_name": "b8mi/PixelsCanva",
-    "slug": "b8mi--PixelsCanva",
-    "title_cn": "PixelsCanva：像素画编辑器",
-    "summary_cn": "在像素网格上画画，支持画笔、橡皮、油漆桶和取色，画布可调大小，完成后导出 PNG 图片。",
-    "audience": "想画像素画、做小图标的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 72,
-    "language": "Python"
-  },
-  {
-    "full_name": "b8mi/orbitlab",
-    "slug": "b8mi--orbitlab",
-    "title_cn": "OrbitLab：2D 物理沙盒",
-    "summary_cn": "在屏幕上放圆和方块，调重力、摩擦和弹性，观察碰撞与弹跳，还能把场景存成文件。",
-    "audience": "对物理模拟和动手实验感兴趣的人",
-    "difficulty": "需要简单配置",
-    "category": "games",
-    "category_name": "游戏与娱乐",
+    "full_name": "hillevijacobijackel77/Seed-Generator",
+    "slug": "hillevijacobijackel77--Seed-Generator",
+    "title_cn": "Seed Generator：多链助记词钱包生成工具",
+    "summary_cn": "在命令行生成 BIP-39 助记词并推导 BTC、ETH、SOL 等多条链的地址，支持加密保存和导出。",
+    "audience": "加密货币开发者与研究者",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
     "stars": 71,
     "language": "Python"
   },
   {
-    "full_name": "b8mi/GateFlow",
-    "slug": "b8mi--GateFlow",
-    "title_cn": "CircuitBench：数字逻辑电路设计与仿真工具",
-    "summary_cn": "在电脑上拖拽逻辑门和开关搭电路，实时看信号变化，还能自动生成真值表，适合学数字电路。",
-    "audience": "学习数字逻辑电路的学生和电子爱好者",
-    "difficulty": "需要简单配置",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 69,
-    "language": "Python"
+    "full_name": "lxe/ferrite",
+    "slug": "lxe--ferrite",
+    "title_cn": "Ferrite：用 Rust 从零写的 Linux 兼容内核",
+    "summary_cn": "一个实验性操作系统内核，能直接运行 zsh、curl、rustc 等现成 Linux 程序，主要用于技术研究。",
+    "audience": "操作系统与内核开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 67,
+    "language": "Rust"
   },
   {
-    "full_name": "alchaincyf/huashu-douyin-kit",
-    "slug": "alchaincyf--huashu-douyin-kit",
-    "title_cn": "抖音百宝箱：给 AI 助手用的抖音分析技能包",
-    "summary_cn": "装进 AI 助手后，能用大白话让它拆解爆款视频、分析对标账号、看关键词热点、复盘自己作品，发布前会先给你确认。",
-    "audience": "做抖音内容运营的创作者",
-    "difficulty": "需要简单配置",
+    "full_name": "Nextron-Labs/KEMtrail",
+    "slug": "Nextron-Labs--KEMtrail",
+    "title_cn": "KEMtrail：抗量子加密就绪扫描器",
+    "summary_cn": "扫描你的 HTTPS 和 SSH 服务是否支持抗量子加密，并给出具体修改建议和报告。",
+    "audience": "运维与安全工程师",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 66,
+    "language": "Rust"
+  },
+  {
+    "full_name": "qiyongzheng/100bcards",
+    "slug": "qiyongzheng--100bcards",
+    "title_cn": "1000亿分之一：人类历史主题抽卡游戏",
+    "summary_cn": "在浏览器里抽历史人物卡牌、收集图鉴的社区版游戏，进度存在本地，可导出存档。",
+    "audience": "喜欢抽卡和收集类游戏的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 65,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "cpucryomancerflue/velocity-roblox-executor",
+    "slug": "cpucryomancerflue--velocity-roblox-executor",
+    "title_cn": "Velocity Roblox Executor：Roblox 脚本执行器",
+    "summary_cn": "README 称其为 Windows 上的 Roblox 脚本执行工具，提供便携包和配置管理；具体用途与安全性需自行判断。",
+    "audience": "使用 Roblox 并了解脚本工具的用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 63,
+    "language": "C++"
+  },
+  {
+    "full_name": "TriangleHelper/fish-it-roblox-script",
+    "slug": "TriangleHelper--fish-it-roblox-script",
+    "title_cn": "Fish It Roblox Script：Roblox 脚本包",
+    "summary_cn": "README 称其为 Windows 上的 Roblox 脚本工具，含便携包和配置层；实际功能与风险需自行核实。",
+    "audience": "使用 Roblox 并了解脚本工具的用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 63,
+    "language": "C++"
+  },
+  {
+    "full_name": "MixQuartermaster/matcha-external-executor-pc",
+    "slug": "MixQuartermaster--matcha-external-executor-pc",
+    "title_cn": "Matcha External Executor：外部菜单工具",
+    "summary_cn": "README 称其为 Windows 上的外部菜单/覆盖层工具，提供便携包和配置管理；用途与安全性需自行判断。",
+    "audience": "了解此类工具并愿意自行评估风险的用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 63,
+    "language": "C++"
+  },
+  {
+    "full_name": "Centeraebarrow/evon-executor",
+    "slug": "Centeraebarrow--evon-executor",
+    "title_cn": "Evon Executor：Roblox 脚本执行器",
+    "summary_cn": "README 称其为 Windows 上的 Roblox 脚本执行工具，提供便携包和配置管理；实际功能与风险需自行核实。",
+    "audience": "使用 Roblox 并了解脚本工具的用户",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 63,
+    "language": "C++"
+  },
+  {
+    "full_name": "pincloudplay/ollama-windows-portable-win64",
+    "slug": "pincloudplay--ollama-windows-portable-win64",
+    "title_cn": "Ollama Windows Portable：本地大模型便携包",
+    "summary_cn": "README 称其为 Windows 上的 Ollama 便携版本，可在本地运行大模型；具体安装与使用需参考官方说明。",
+    "audience": "想在 Windows 上本地跑大模型的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 62,
+    "language": "C++"
+  },
+  {
+    "full_name": "Pinuoviaduct/deepfacelive-portable-x64",
+    "slug": "Pinuoviaduct--deepfacelive-portable-x64",
+    "title_cn": "DeepFaceLive Portable：Windows 便携版人脸替换工具包",
+    "summary_cn": "README 只说明这是 Windows 64 位便携包，含配置管理和快捷键面板，未说明具体能做什么。",
+    "audience": "无法判断",
+    "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 69,
-    "language": "Python"
+    "stars": 62,
+    "language": "C++"
   },
   {
-    "full_name": "Spiritplucherish/GTA-6",
-    "slug": "Spiritplucherish--GTA-6",
-    "title_cn": "GTA-6：GTA 6 PC 移植研究合集",
-    "summary_cn": "记录 GTA 6 桌面移植可能涉及的分辨率、纹理、帧率、输入和运行稳定性等研究点，不承诺可玩版本。",
-    "audience": "想了解 GTA 6 PC 移植技术细节的玩家",
+    "full_name": "Lightikindle/hunyuan3d-2-webui",
+    "slug": "Lightikindle--hunyuan3d-2-webui",
+    "title_cn": "Hunyuan3D 2 Webui：Windows 便携版 3D 生成界面",
+    "summary_cn": "README 只说明这是 Windows 64 位便携包，带配置管理，未说明具体生成功能。",
+    "audience": "无法判断",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 62,
+    "language": "C++"
+  },
+  {
+    "full_name": "HubArchitect/1-venom-evolution-script-2026",
+    "slug": "HubArchitect--1-venom-evolution-script-2026",
+    "title_cn": "1 Venom Evolution Script：Roblox 脚本执行器 Windows 包",
+    "summary_cn": "README 称这是 Roblox 脚本执行器，可加载脚本；具体功能描述笼统，需谨慎对待。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
     "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 67,
-    "language": ""
+    "stars": 62,
+    "language": "C++"
   },
   {
-    "full_name": "RoninJournal/GTA6",
-    "slug": "RoninJournal--GTA6",
-    "title_cn": "GTA6：GTA 6 Windows 移植概念探索",
-    "summary_cn": "从画质、性能、输入和运行环境角度探讨 GTA 6 移植 Windows 的思路，README 说明这不是完整可玩版本。",
-    "audience": "对 GTA 6 与游戏移植技术感兴趣的读者",
+    "full_name": "GraspCreatorSay/dify-ai-webui",
+    "slug": "GraspCreatorSay--dify-ai-webui",
+    "title_cn": "Dify Ai Webui：Windows 便携版 AI 界面包",
+    "summary_cn": "README 只说明这是 Windows 64 位便携包，带配置管理，未说明具体 AI 功能。",
+    "audience": "无法判断",
     "difficulty": "需要懂技术",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 67,
-    "language": ""
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 62,
+    "language": "C++"
   },
   {
     "full_name": "codecrafters-io/build-your-own-x",
@@ -920,7 +1004,7 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 567350,
+    "stars": 567487,
     "language": "Markdown"
   },
   {
@@ -932,31 +1016,31 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 547367,
+    "stars": 547701,
     "language": ""
   },
   {
     "full_name": "public-apis/public-apis",
     "slug": "public-apis--public-apis",
-    "title_cn": "public-apis：免费公开 API 清单合集",
-    "summary_cn": "一份免费公开 API 清单，按领域整理可调用的接口，做练习项目或小工具时可以来这里找数据来源。",
-    "audience": "需要找免费数据接口的开发者或编程学习者",
-    "difficulty": "需要懂技术",
+    "title_cn": "Public APIs：免费公开 API 清单合集",
+    "summary_cn": "一份按领域分类的免费公开 API 清单合集，涵盖天气、金融、地理等，方便开发者挑选接口。",
+    "audience": "开发者与做小项目的人",
+    "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 502913,
+    "stars": 502992,
     "language": "Python"
   },
   {
     "full_name": "morluto/rea",
     "slug": "morluto--rea",
-    "title_cn": "REA：用 AI 代理逆向分析软件",
-    "summary_cn": "通过 MCP 让 AI 代理分析应用和二进制程序的行为，弄清某个功能是怎么实现的，适合安全与逆向研究。",
-    "audience": "安全研究人员、逆向工程师",
+    "title_cn": "REA：让 AI 帮你逆向分析软件",
+    "summary_cn": "配合编程助手查看 App、游戏或网站内部实现，解释功能原理并给出证据，用于学习借鉴。",
+    "audience": "开发者与安全研究人员",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 489067,
+    "stars": 489728,
     "language": "TypeScript"
   },
   {
@@ -968,7 +1052,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 459915,
+    "stars": 459925,
     "language": "TypeScript"
   },
   {
@@ -980,7 +1064,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 403186,
+    "stars": 403223,
     "language": "Python"
   },
   {
@@ -992,7 +1076,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 395639,
+    "stars": 395660,
     "language": "TypeScript"
   },
   {
@@ -1004,7 +1088,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 379292,
+    "stars": 379354,
     "language": "Python"
   },
   {
@@ -1016,7 +1100,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 373307,
+    "stars": 373317,
     "language": "TypeScript"
   },
   {
@@ -1028,7 +1112,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 365396,
+    "stars": 365395,
     "language": ""
   },
   {
@@ -1040,7 +1124,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 343052,
+    "stars": 343246,
     "language": ""
   },
   {
@@ -1052,7 +1136,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 338935,
+    "stars": 339705,
     "language": "Shell"
   },
   {
@@ -1064,7 +1148,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 337906,
+    "stars": 338026,
     "language": "Python"
   },
   {
@@ -1076,7 +1160,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 332586,
+    "stars": 332912,
     "language": "Shell"
   },
   {
@@ -1088,7 +1172,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 316245,
+    "stars": 316665,
     "language": "JavaScript"
   },
   {
@@ -1100,7 +1184,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 291013,
+    "stars": 291034,
     "language": "Python"
   },
   {
@@ -1112,7 +1196,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 290836,
+    "stars": 291032,
     "language": "TypeScript"
   },
   {
@@ -1124,7 +1208,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 277243,
+    "stars": 277239,
     "language": ""
   },
   {
@@ -1136,7 +1220,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 268217,
+    "stars": 268399,
     "language": "Python"
   },
   {
@@ -1148,7 +1232,7 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 263501,
+    "stars": 263677,
     "language": ""
   },
   {
@@ -1160,7 +1244,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 257422,
+    "stars": 257138,
     "language": "C"
   },
   {
@@ -1172,7 +1256,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 252729,
+    "stars": 252411,
     "language": "JavaScript"
   },
   {
@@ -1184,7 +1268,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 238430,
+    "stars": 238589,
     "language": ""
   },
   {
@@ -1196,7 +1280,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 230982,
+    "stars": 231094,
     "language": "TypeScript"
   },
   {
@@ -1208,7 +1292,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 226635,
+    "stars": 226640,
     "language": "Python"
   },
   {
@@ -1220,7 +1304,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 216651,
+    "stars": 216914,
     "language": "TypeScript"
   },
   {
@@ -1232,7 +1316,7 @@
     "difficulty": "需要简单配置",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 213084,
+    "stars": 213127,
     "language": "TypeScript"
   },
   {
@@ -1244,20 +1328,8 @@
     "difficulty": "需要懂技术",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 212795,
+    "stars": 212958,
     "language": "Python"
-  },
-  {
-    "full_name": "vuejs/vue",
-    "slug": "vuejs--vue",
-    "title_cn": "Vue 2：前端界面开发框架（已停止维护）",
-    "summary_cn": "用来搭建网页界面的前端框架，但 Vue 2 已于 2023 年底停止维护，新项目应改用 Vue 3。",
-    "audience": "前端开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 212210,
-    "language": "TypeScript"
   },
   {
     "full_name": "ossu/computer-science",
@@ -1268,8 +1340,20 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 212174,
+    "stars": 212204,
     "language": "HTML"
+  },
+  {
+    "full_name": "vuejs/vue",
+    "slug": "vuejs--vue",
+    "title_cn": "Vue 2：前端界面开发框架（已停止维护）",
+    "summary_cn": "用来搭建网页界面的前端框架，但 Vue 2 已于 2023 年底停止维护，新项目应改用 Vue 3。",
+    "audience": "前端开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 211886,
+    "language": "TypeScript"
   },
   {
     "full_name": "DigitalPlatDev/FreeDomain",
@@ -1280,7 +1364,7 @@
     "difficulty": "需要简单配置",
     "category": "selfhost",
     "category_name": "自建服务与私有云",
-    "stars": 210081,
+    "stars": 210132,
     "language": "Markdown"
   },
   {
@@ -1292,7 +1376,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 204570,
+    "stars": 204962,
     "language": "JavaScript"
   },
   {
@@ -1304,7 +1388,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 204234,
+    "stars": 204464,
     "language": "Python"
   },
   {
@@ -1316,7 +1400,7 @@
     "difficulty": "需要简单配置",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 202033,
+    "stars": 202108,
     "language": "Batchfile"
   },
   {
@@ -1328,7 +1412,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 201685,
+    "stars": 201371,
     "language": "C++"
   },
   {
@@ -1340,7 +1424,7 @@
     "difficulty": "需要懂技术",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 199741,
+    "stars": 199830,
     "language": "Python"
   },
   {
@@ -1352,7 +1436,7 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 197489,
+    "stars": 197605,
     "language": "Go"
   },
   {
@@ -1364,7 +1448,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 196760,
+    "stars": 196752,
     "language": "JavaScript"
   },
   {
@@ -1376,7 +1460,7 @@
     "difficulty": "直接下载使用",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 195747,
+    "stars": 195407,
     "language": "TypeScript"
   },
   {
@@ -1388,7 +1472,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 194659,
+    "stars": 194649,
     "language": "Rust"
   },
   {
@@ -1400,7 +1484,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 192886,
+    "stars": 193018,
     "language": "Python"
   },
   {
@@ -1424,7 +1508,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 189082,
+    "stars": 189153,
     "language": "Go"
   },
   {
@@ -1436,7 +1520,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 188275,
+    "stars": 188279,
     "language": "Python"
   },
   {
@@ -1448,7 +1532,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 188119,
+    "stars": 188118,
     "language": "Jupyter Notebook"
   },
   {
@@ -1460,7 +1544,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 186650,
+    "stars": 186656,
     "language": "JavaScript"
   },
   {
@@ -1472,7 +1556,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 184848,
+    "stars": 184839,
     "language": ""
   },
   {
@@ -1484,7 +1568,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 181610,
+    "stars": 181606,
     "language": "Dart"
   },
   {
@@ -1496,7 +1580,7 @@
     "difficulty": "直接下载使用",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 179244,
+    "stars": 179286,
     "language": "MDX"
   },
   {
@@ -1508,7 +1592,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 176504,
+    "stars": 176492,
     "language": ""
   },
   {
@@ -1520,7 +1604,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 175137,
+    "stars": 175139,
     "language": "JavaScript"
   },
   {
@@ -1532,7 +1616,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 173059,
+    "stars": 173150,
     "language": "Shell"
   },
   {
@@ -1544,7 +1628,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 169620,
+    "stars": 169630,
     "language": "Python"
   },
   {
@@ -1556,7 +1640,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 165416,
+    "stars": 165404,
     "language": "Python"
   },
   {
@@ -1568,7 +1652,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 162887,
+    "stars": 162882,
     "language": ""
   },
   {
@@ -1580,7 +1664,7 @@
     "difficulty": "需要简单配置",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 162427,
+    "stars": 162546,
     "language": "TypeScript"
   },
   {
@@ -1592,7 +1676,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 162409,
+    "stars": 162436,
     "language": "Python"
   },
   {
@@ -1604,7 +1688,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 160207,
+    "stars": 160255,
     "language": "Svelte"
   },
   {
@@ -1616,7 +1700,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 159787,
+    "stars": 159782,
     "language": "JavaScript"
   },
   {
@@ -1628,19 +1712,19 @@
     "difficulty": "直接下载使用",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 159126,
+    "stars": 159214,
     "language": "Rust"
   },
   {
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "slug": "nextlevelbuilder--ui-ux-pro-max-skill",
-    "title_cn": "UI UX Pro Max：给 AI 编程助手补设计能力的技能包",
-    "summary_cn": "给 AI 编程助手加一套界面设计规则和风格库，让它生成的网页和 App 界面更专业、更好看。",
-    "audience": "用 AI 写前端但不懂设计的开发者",
+    "title_cn": "UI UX Pro Max：给 AI 编程助手的设计技能包",
+    "summary_cn": "给 AI 编程助手加一套界面设计规则和风格库，让它生成的网页和 App 界面更专业好看。",
+    "audience": "用 AI 写前端的人",
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 158534,
+    "stars": 158837,
     "language": "Python"
   },
   {
@@ -1652,20 +1736,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 158068,
+    "stars": 158147,
     "language": "TypeScript"
-  },
-  {
-    "full_name": "langflow-ai/langflow",
-    "slug": "langflow-ai--langflow",
-    "title_cn": "Langflow：可视化搭建 AI 智能体与工作流",
-    "summary_cn": "用拖拽方式把大模型、向量库和工具连成 AI 流程，可测试、导出 API 或作为 MCP 服务使用。",
-    "audience": "想快速试验 AI 流程的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 157099,
-    "language": "Python"
   },
   {
     "full_name": "Graphify-Labs/graphify",
@@ -1676,20 +1748,20 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 156892,
+    "stars": 157157,
     "language": "Python"
   },
   {
-    "full_name": "Genymobile/scrcpy",
-    "slug": "Genymobile--scrcpy",
-    "title_cn": "scrcpy：在电脑上显示和控制安卓手机",
-    "summary_cn": "用数据线或无线把安卓手机画面投到电脑，用键盘鼠标操作，还能录屏和传声音，手机无需装 App。",
-    "audience": "需要投屏或远程操作安卓设备的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "office-tools",
-    "category_name": "办公小工具",
-    "stars": 156547,
-    "language": "C"
+    "full_name": "langflow-ai/langflow",
+    "slug": "langflow-ai--langflow",
+    "title_cn": "Langflow：可视化搭建 AI 智能体与工作流",
+    "summary_cn": "用拖拽方式把大模型、向量库和工具连成 AI 流程，可测试、导出 API 或作为 MCP 服务使用。",
+    "audience": "想快速试验 AI 流程的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 157102,
+    "language": "Python"
   },
   {
     "full_name": "stablyai/orca",
@@ -1700,8 +1772,20 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 155576,
+    "stars": 156786,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "Genymobile/scrcpy",
+    "slug": "Genymobile--scrcpy",
+    "title_cn": "scrcpy：在电脑上显示和控制安卓手机",
+    "summary_cn": "用数据线或无线把安卓手机画面投到电脑，用键盘鼠标操作，还能录屏和传声音，手机无需装 App。",
+    "audience": "需要投屏或远程操作安卓设备的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "office-tools",
+    "category_name": "办公小工具",
+    "stars": 156593,
+    "language": "C"
   },
   {
     "full_name": "github/spec-kit",
@@ -1712,7 +1796,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 153756,
+    "stars": 153841,
     "language": "Python"
   },
   {
@@ -1724,7 +1808,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 150381,
+    "stars": 150399,
     "language": "Python"
   },
   {
@@ -1736,7 +1820,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 149898,
+    "stars": 149985,
     "language": "Python"
   },
   {
@@ -1748,7 +1832,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 148020,
+    "stars": 148021,
     "language": "JavaScript"
   },
   {
@@ -1760,7 +1844,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 147533,
+    "stars": 147583,
     "language": "Python"
   },
   {
@@ -1772,7 +1856,7 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 146839,
+    "stars": 146910,
     "language": "Python"
   },
   {
@@ -1784,7 +1868,7 @@
     "difficulty": "需要简单配置",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 145672,
+    "stars": 145740,
     "language": "TypeScript"
   },
   {
@@ -1796,7 +1880,7 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 145017,
+    "stars": 145028,
     "language": ""
   },
   {
@@ -1808,7 +1892,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 144773,
+    "stars": 144815,
     "language": "HTML"
   },
   {
@@ -1820,7 +1904,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 143978,
+    "stars": 143961,
     "language": "JavaScript"
   },
   {
@@ -1832,7 +1916,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 143866,
+    "stars": 143869,
     "language": "TypeScript"
   },
   {
@@ -1844,7 +1928,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 142474,
+    "stars": 142534,
     "language": "TypeScript"
   },
   {
@@ -1856,7 +1940,7 @@
     "difficulty": "直接下载使用",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 141771,
+    "stars": 141788,
     "language": "C"
   },
   {
@@ -1868,7 +1952,7 @@
     "difficulty": "需要懂技术",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 141727,
+    "stars": 141726,
     "language": "Python"
   },
   {
@@ -1880,7 +1964,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 139776,
+    "stars": 139471,
     "language": "Go"
   },
   {
@@ -1892,7 +1976,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 137304,
+    "stars": 137349,
     "language": "Rust"
   },
   {
@@ -1904,7 +1988,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 137233,
+    "stars": 137329,
     "language": "C++"
   },
   {
@@ -1916,8 +2000,20 @@
     "difficulty": "直接下载使用",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 136887,
+    "stars": 136914,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "VoltAgent/awesome-design-md",
+    "slug": "VoltAgent--awesome-design-md",
+    "title_cn": "awesome-design-md：品牌设计规范清单合集",
+    "summary_cn": "收集 134 份从真实网站提取的 DESIGN.md 设计规范文件，放进项目让 AI 编程助手照着生成统一风格的界面。",
+    "audience": "用 AI 做网页和界面的开发者、设计师",
+    "difficulty": "需要简单配置",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 133653,
+    "language": ""
   },
   {
     "full_name": "rustdesk/rustdesk",
@@ -1928,7 +2024,7 @@
     "difficulty": "需要简单配置",
     "category": "selfhost",
     "category_name": "自建服务与私有云",
-    "stars": 133159,
+    "stars": 133261,
     "language": "Rust"
   },
   {
@@ -1940,20 +2036,8 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 133052,
+    "stars": 133062,
     "language": "Python"
-  },
-  {
-    "full_name": "VoltAgent/awesome-design-md",
-    "slug": "VoltAgent--awesome-design-md",
-    "title_cn": "awesome-design-md：品牌设计规范清单合集",
-    "summary_cn": "收集 134 份从真实网站提取的 DESIGN.md 设计规范文件，放进项目让 AI 编程助手照着生成统一风格的界面。",
-    "audience": "用 AI 做网页和界面的开发者、设计师",
-    "difficulty": "需要简单配置",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 132410,
-    "language": ""
   },
   {
     "full_name": "shadcn-ui/ui",
@@ -1964,7 +2048,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 129949,
+    "stars": 129993,
     "language": "TypeScript"
   },
   {
@@ -1976,7 +2060,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 129667,
+    "stars": 129669,
     "language": "JavaScript"
   },
   {
@@ -1988,7 +2072,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 129219,
+    "stars": 128911,
     "language": "Go"
   },
   {
@@ -2000,7 +2084,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 127305,
+    "stars": 127359,
     "language": ""
   },
   {
@@ -2012,20 +2096,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 127043,
+    "stars": 127049,
     "language": "C++"
-  },
-  {
-    "full_name": "earendil-works/pi",
-    "slug": "earendil-works--pi",
-    "title_cn": "Pi：可定制的 AI 编程助手工具包",
-    "summary_cn": "一个命令行 AI 助手工具，可以接入大模型帮你写代码、执行任务，还能用扩展和模板按自己的习惯定制。",
-    "audience": "习惯命令行的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 125576,
-    "language": "TypeScript"
   },
   {
     "full_name": "Leonxlnx/taste-skill",
@@ -2036,32 +2108,20 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 125428,
+    "stars": 125668,
     "language": "JavaScript"
   },
   {
-    "full_name": "microsoft/generative-ai-for-beginners",
-    "slug": "microsoft--generative-ai-for-beginners",
-    "title_cn": "Generative AI for Beginners：生成式 AI 入门课程",
-    "summary_cn": "微软出的 21 节生成式 AI 入门课程，讲提示词、大模型、语义搜索等基础，并提供多语言翻译，适合零基础自学。",
-    "audience": "想入门生成式 AI 的初学者",
-    "difficulty": "直接下载使用",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 124834,
-    "language": "Jupyter Notebook"
-  },
-  {
-    "full_name": "JuliusBrussee/caveman",
-    "slug": "JuliusBrussee--caveman",
-    "title_cn": "Caveman：让 AI 编程助手少说废话的技能与代理",
-    "summary_cn": "给 AI 编程助手加一层本地代理和技能，让回答和工具输出更短，从而省下 token 费用。",
-    "audience": "常用 Claude Code 等 AI 编程助手的人",
+    "full_name": "earendil-works/pi",
+    "slug": "earendil-works--pi",
+    "title_cn": "Pi：可定制的 AI 编程助手工具包",
+    "summary_cn": "一个命令行 AI 助手工具，可以接入大模型帮你写代码、执行任务，还能用扩展和模板按自己的习惯定制。",
+    "audience": "习惯命令行的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 124821,
-    "language": "Go"
+    "stars": 125647,
+    "language": "TypeScript"
   },
   {
     "full_name": "TauricResearch/TradingAgents",
@@ -2072,8 +2132,32 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 124729,
+    "stars": 125243,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "JuliusBrussee/caveman",
+    "slug": "JuliusBrussee--caveman",
+    "title_cn": "Caveman：让 AI 编程助手少说废话的技能与代理",
+    "summary_cn": "给 AI 编程助手加一层本地代理和技能，让回答和工具输出更短，从而省下 token 费用。",
+    "audience": "常用 Claude Code 等 AI 编程助手的人",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 124942,
+    "language": "Go"
+  },
+  {
+    "full_name": "microsoft/generative-ai-for-beginners",
+    "slug": "microsoft--generative-ai-for-beginners",
+    "title_cn": "Generative AI for Beginners：生成式 AI 入门课程",
+    "summary_cn": "微软出的 21 节生成式 AI 入门课程合集，从基础概念讲到动手搭建应用，含多语言翻译。",
+    "audience": "想入门生成式 AI 的初学者",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 124873,
+    "language": "Jupyter Notebook"
   },
   {
     "full_name": "electron/electron",
@@ -2084,7 +2168,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 124318,
+    "stars": 124323,
     "language": "C++"
   },
   {
@@ -2096,20 +2180,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 123867,
+    "stars": 123564,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "id-Software/DOOM",
-    "slug": "id-Software--DOOM",
-    "title_cn": "DOOM：经典射击游戏的源代码公开版",
-    "summary_cn": "这是 1997 年经典游戏 DOOM 的源代码，供非商业用途学习和实验；要真正运行还需自备正版游戏数据，且原版只能在 Linux 上编译。",
-    "audience": "游戏开发学习者、复古游戏爱好者",
-    "difficulty": "需要懂技术",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 19994,
-    "language": "C++"
   },
   {
     "full_name": "catppuccin/catppuccin",
@@ -2132,7 +2204,7 @@
     "difficulty": "需要懂技术",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 19977,
+    "stars": 19986,
     "language": "Lua"
   },
   {
@@ -2144,7 +2216,7 @@
     "difficulty": "需要简单配置",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 19976,
+    "stars": 19984,
     "language": "C++"
   },
   {
@@ -2156,8 +2228,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19969,
+    "stars": 19972,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "jianchang512/pyvideotrans",
+    "slug": "jianchang512--pyvideotrans",
+    "title_cn": "pyVideoTrans：视频翻译配音工具",
+    "summary_cn": "把视频从一种语言翻译成另一种语言，自动识别语音、翻译字幕并配上配音，支持本地离线或在线接口。",
+    "audience": "需要给视频做多语言字幕和配音的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 19965,
+    "language": "Python"
   },
   {
     "full_name": "dzhng/deep-research",
@@ -2180,19 +2264,43 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19960,
+    "stars": 19959,
     "language": "TypeScript"
   },
   {
-    "full_name": "jianchang512/pyvideotrans",
-    "slug": "jianchang512--pyvideotrans",
-    "title_cn": "pyVideoTrans：视频翻译配音工具",
-    "summary_cn": "把视频从一种语言翻译成另一种语言，自动识别语音、翻译字幕并配上配音，支持本地离线或在线接口。",
-    "audience": "需要给视频做多语言字幕和配音的人",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 19959,
+    "full_name": "mxrch/GHunt",
+    "slug": "mxrch--GHunt",
+    "title_cn": "GHunt：谷歌账号信息调查工具",
+    "summary_cn": "通过邮箱、Gaia ID 等线索查询谷歌账号的公开信息，也能查云端文件和定位 BSSID，主要给安全调查人员用。",
+    "audience": "安全研究人员、渗透测试人员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 19954,
+    "language": "Python"
+  },
+  {
+    "full_name": "elizaOS/eliza",
+    "slug": "elizaOS--eliza",
+    "title_cn": "Eliza：开源 AI 智能体运行框架",
+    "summary_cn": "一个开源的 AI 智能体框架，可接入 Discord、Telegram、Slack 等平台运行自主对话机器人；当前仓库偏规格与开发文档，搭建需要较强技术背景。",
+    "audience": "AI 开发者、机器人爱好者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 19954,
+    "language": "Java"
+  },
+  {
+    "full_name": "ActivityWatch/activitywatch",
+    "slug": "ActivityWatch--activitywatch",
+    "title_cn": "ActivityWatch：自动记录时间去向",
+    "summary_cn": "在电脑上自动记录你用了哪些软件、浏览了哪些网页，生成时间统计报表，数据保存在自己手里。",
+    "audience": "想了解自己时间花在哪的人",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 19953,
     "language": "Python"
   },
   {
@@ -2208,18 +2316,6 @@
     "language": "Python"
   },
   {
-    "full_name": "elizaOS/eliza",
-    "slug": "elizaOS--eliza",
-    "title_cn": "Eliza：开源 AI 智能体运行框架",
-    "summary_cn": "一个开源的 AI 智能体框架，可接入 Discord、Telegram、Slack 等平台运行自主对话机器人；当前仓库偏规格与开发文档，搭建需要较强技术背景。",
-    "audience": "AI 开发者、机器人爱好者",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 19952,
-    "language": "Java"
-  },
-  {
     "full_name": "immersive-translate/immersive-translate",
     "slug": "immersive-translate--immersive-translate",
     "title_cn": "沉浸式翻译：网页和文档双语对照翻译",
@@ -2230,30 +2326,6 @@
     "category_name": "办公小工具",
     "stars": 19951,
     "language": ""
-  },
-  {
-    "full_name": "mxrch/GHunt",
-    "slug": "mxrch--GHunt",
-    "title_cn": "GHunt：谷歌账号信息调查工具",
-    "summary_cn": "通过邮箱、Gaia ID 等线索查询谷歌账号的公开信息，也能查云端文件和定位 BSSID，主要给安全调查人员用。",
-    "audience": "安全研究人员、渗透测试人员",
-    "difficulty": "需要懂技术",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 19946,
-    "language": "Python"
-  },
-  {
-    "full_name": "ActivityWatch/activitywatch",
-    "slug": "ActivityWatch--activitywatch",
-    "title_cn": "ActivityWatch：自动记录时间去向",
-    "summary_cn": "在电脑上自动记录你用了哪些软件、浏览了哪些网页，生成时间统计报表，数据保存在自己手里。",
-    "audience": "想了解自己时间花在哪的人",
-    "difficulty": "直接下载使用",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 19946,
-    "language": "Python"
   },
   {
     "full_name": "tipsy/profile-summary-for-github",
@@ -2268,18 +2340,6 @@
     "language": "Vue"
   },
   {
-    "full_name": "rocketride-org/rocketride-server",
-    "slug": "rocketride-org--rocketride-server",
-    "title_cn": "RocketRide：搭建和部署 AI 智能体的开源平台",
-    "summary_cn": "一个自建的 AI 智能体平台，可在 IDE 或终端里编排、调试和发布 AI 流程，支持多种模型和工具，可部署到自己的服务器。",
-    "audience": "要上线 AI 应用的技术团队和进阶开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 19938,
-    "language": "Python"
-  },
-  {
     "full_name": "tanweai/pua",
     "slug": "tanweai--pua",
     "title_cn": "pua：给 AI 编程助手加“绩效压力”的技能包",
@@ -2292,6 +2352,18 @@
     "language": "Python"
   },
   {
+    "full_name": "rocketride-org/rocketride-server",
+    "slug": "rocketride-org--rocketride-server",
+    "title_cn": "RocketRide：搭建和部署 AI 智能体的开源平台",
+    "summary_cn": "一个自建的 AI 智能体平台，可在 IDE 或终端里编排、调试和发布 AI 流程，支持多种模型和工具，可部署到自己的服务器。",
+    "audience": "要上线 AI 应用的技术团队和进阶开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 19933,
+    "language": "Python"
+  },
+  {
     "full_name": "Unity-Technologies/ml-agents",
     "slug": "Unity-Technologies--ml-agents",
     "title_cn": "ML-Agents：在 Unity 游戏里训练 AI",
@@ -2300,20 +2372,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 19934,
+    "stars": 19932,
     "language": "C#"
-  },
-  {
-    "full_name": "RunaCapital/awesome-oss-alternatives",
-    "slug": "RunaCapital--awesome-oss-alternatives",
-    "title_cn": "开源替代品清单：找商业软件的免费开源版",
-    "summary_cn": "一份清单，收录各类知名付费 SaaS 产品的开源替代方案，想省钱换工具时可以先来这里对照查找。",
-    "audience": "想找免费替代方案的普通用户、创业者",
-    "difficulty": "直接下载使用",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 19919,
-    "language": "Python"
   },
   {
     "full_name": "githubnext/monaspace",
@@ -2324,8 +2384,20 @@
     "difficulty": "直接下载使用",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 19917,
+    "stars": 19922,
     "language": "Shell"
+  },
+  {
+    "full_name": "RunaCapital/awesome-oss-alternatives",
+    "slug": "RunaCapital--awesome-oss-alternatives",
+    "title_cn": "开源替代品清单：找商业软件的免费开源版",
+    "summary_cn": "一份清单，收录各类知名付费 SaaS 产品的开源替代方案，想省钱换工具时可以先来这里对照查找。",
+    "audience": "想找免费替代方案的普通用户、创业者",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 19921,
+    "language": "Python"
   },
   {
     "full_name": "huggingface/trl",
@@ -2336,7 +2408,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19899,
+    "stars": 19904,
     "language": "Python"
   },
   {
@@ -2348,20 +2420,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19893,
+    "stars": 19903,
     "language": "Python"
   },
   {
-    "full_name": "ReactiveX/RxAndroid",
-    "slug": "ReactiveX--RxAndroid",
-    "title_cn": "RxAndroid：安卓上的响应式编程绑定库",
-    "summary_cn": "给安卓开发者用的代码库，方便把后台任务的结果切回主线程处理，普通用户不会直接用到。",
-    "audience": "安卓开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 19890,
-    "language": "Java"
+    "full_name": "tangency-labs/solidcraft",
+    "slug": "tangency-labs--solidcraft",
+    "title_cn": "SolidCraft：开源参数化 3D CAD 建模软件",
+    "summary_cn": "在桌面或浏览器里画草图、加约束、建三维实体，改一个尺寸模型就自动重建，适合做零件设计。",
+    "audience": "3D 建模爱好者、工程制图用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 19901,
+    "language": "Rust"
   },
   {
     "full_name": "mdx-js/mdx",
@@ -2374,6 +2446,18 @@
     "category_name": "开发者基础设施",
     "stars": 19881,
     "language": "JavaScript"
+  },
+  {
+    "full_name": "ReactiveX/RxAndroid",
+    "slug": "ReactiveX--RxAndroid",
+    "title_cn": "RxAndroid：安卓上的响应式编程绑定库",
+    "summary_cn": "给安卓开发者用的代码库，方便把后台任务的结果切回主线程处理，普通用户不会直接用到。",
+    "audience": "安卓开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 19880,
+    "language": "Java"
   },
   {
     "full_name": "Jack-Cherish/python-spider",
@@ -2396,7 +2480,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19872,
+    "stars": 19868,
     "language": "Java"
   },
   {
@@ -2408,7 +2492,7 @@
     "difficulty": "需要懂技术",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 19869,
+    "stars": 19866,
     "language": "Python"
   },
   {
@@ -2420,7 +2504,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19863,
+    "stars": 19862,
     "language": "Perl"
   },
   {
@@ -2432,7 +2516,7 @@
     "difficulty": "需要简单配置",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 19842,
+    "stars": 19859,
     "language": "TypeScript"
   },
   {
@@ -2456,7 +2540,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 19834,
+    "stars": 19836,
     "language": "Python"
   },
   {
@@ -2468,7 +2552,7 @@
     "difficulty": "需要懂技术",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 19826,
+    "stars": 19825,
     "language": "TypeScript"
   },
   {
@@ -2480,7 +2564,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 19816,
+    "stars": 19818,
     "language": "Go"
   },
   {
@@ -2492,7 +2576,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19812,
+    "stars": 19810,
     "language": "Swift"
   },
   {
@@ -2504,20 +2588,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19799,
+    "stars": 19806,
     "language": "TypeScript"
-  },
-  {
-    "full_name": "TGSAN/CMWTAT_Digital_Edition",
-    "slug": "TGSAN--CMWTAT_Digital_Edition",
-    "title_cn": "CMWTAT 数字权利激活工具：给 Win10/11 获取数字许可证",
-    "summary_cn": "在 Windows 10/11 上获取数字许可证激活系统的工具。注意官网曾被入侵，下载请认准 GitHub Releases 的 exe 文件。",
-    "audience": "需要激活 Windows 的普通用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 19799,
-    "language": "C#"
   },
   {
     "full_name": "enzymejs/enzyme",
@@ -2540,8 +2612,20 @@
     "difficulty": "需要懂技术",
     "category": "selfhost",
     "category_name": "自建服务与私有云",
-    "stars": 19798,
+    "stars": 19797,
     "language": "Shell"
+  },
+  {
+    "full_name": "TGSAN/CMWTAT_Digital_Edition",
+    "slug": "TGSAN--CMWTAT_Digital_Edition",
+    "title_cn": "CMWTAT 数字权利激活工具：给 Win10/11 获取数字许可证",
+    "summary_cn": "在 Windows 10/11 上获取数字许可证激活系统的工具。注意官网曾被入侵，下载请认准 GitHub Releases 的 exe 文件。",
+    "audience": "需要激活 Windows 的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 19797,
+    "language": "C#"
   },
   {
     "full_name": "xi-editor/xi-editor",
@@ -2552,32 +2636,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19790,
+    "stars": 19786,
     "language": "Rust"
-  },
-  {
-    "full_name": "tangency-labs/solidcraft",
-    "slug": "tangency-labs--solidcraft",
-    "title_cn": "SolidCraft：开源参数化 3D CAD 建模软件",
-    "summary_cn": "在桌面或浏览器里画草图、加约束、建三维实体，改一个尺寸模型就自动重建，适合做零件设计。",
-    "audience": "3D 建模爱好者、工程制图用户",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 19782,
-    "language": "Rust"
-  },
-  {
-    "full_name": "apollographql/apollo-client",
-    "slug": "apollographql--apollo-client",
-    "title_cn": "Apollo Client：前端开发用的 GraphQL 客户端",
-    "summary_cn": "让前端项目方便地查询 GraphQL 接口并自动缓存数据，支持 React、Vue、Angular 等框架。",
-    "audience": "前端开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 19782,
-    "language": "TypeScript"
   },
   {
     "full_name": "openai/tiktoken",
@@ -2588,7 +2648,31 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19781,
+    "stars": 19783,
+    "language": "Python"
+  },
+  {
+    "full_name": "apollographql/apollo-client",
+    "slug": "apollographql--apollo-client",
+    "title_cn": "Apollo Client：前端开发用的 GraphQL 客户端",
+    "summary_cn": "让前端项目方便地查询 GraphQL 接口并自动缓存数据，支持 React、Vue、Angular 等框架。",
+    "audience": "前端开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 19783,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "stas00/ml-engineering",
+    "slug": "stas00--ml-engineering",
+    "title_cn": "机器学习工程开放书：训练大模型的经验合集",
+    "summary_cn": "一本开源技术书，汇总训练和微调大语言模型的方法、脚本与排错经验，面向训练工程师。",
+    "audience": "大模型训练工程师与运维",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 19775,
     "language": "Python"
   },
   {
@@ -2602,18 +2686,6 @@
     "category_name": "学习成长",
     "stars": 19775,
     "language": "C++"
-  },
-  {
-    "full_name": "stas00/ml-engineering",
-    "slug": "stas00--ml-engineering",
-    "title_cn": "机器学习工程开放书：训练大模型的经验合集",
-    "summary_cn": "一本开源技术书，汇总训练和微调大语言模型的方法、脚本与排错经验，面向训练工程师。",
-    "audience": "大模型训练工程师与运维",
-    "difficulty": "需要懂技术",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 19774,
-    "language": "Python"
   },
   {
     "full_name": "ReactiveCocoa/ReactiveCocoa",
@@ -2636,7 +2708,7 @@
     "difficulty": "需要懂技术",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 19752,
+    "stars": 19750,
     "language": "C++"
   },
   {
@@ -2648,20 +2720,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 19732,
+    "stars": 19743,
     "language": "Rust"
-  },
-  {
-    "full_name": "kvcache-ai/ktransformers",
-    "slug": "kvcache-ai--ktransformers",
-    "title_cn": "KTransformers：用 CPU+GPU 跑大模型的框架",
-    "summary_cn": "让普通显卡配合 CPU 内存运行和微调大模型，降低本地跑大模型的硬件门槛。",
-    "audience": "想本地部署大模型的技术用户",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 19728,
-    "language": "Python"
   },
   {
     "full_name": "nesquena/hermes-webui",
@@ -2672,7 +2732,19 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 19724,
+    "stars": 19735,
+    "language": "Python"
+  },
+  {
+    "full_name": "kvcache-ai/ktransformers",
+    "slug": "kvcache-ai--ktransformers",
+    "title_cn": "KTransformers：用 CPU+GPU 跑大模型的框架",
+    "summary_cn": "让普通显卡配合 CPU 内存运行和微调大模型，降低本地跑大模型的硬件门槛。",
+    "audience": "想本地部署大模型的技术用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 19734,
     "language": "Python"
   },
   {
@@ -2684,7 +2756,7 @@
     "difficulty": "直接下载使用",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 19715,
+    "stars": 19718,
     "language": "Kotlin"
   },
   {
@@ -2708,7 +2780,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19707,
+    "stars": 19706,
     "language": "JavaScript"
   },
   {
@@ -2720,8 +2792,20 @@
     "difficulty": "需要懂技术",
     "category": "selfhost",
     "category_name": "自建服务与私有云",
-    "stars": 19677,
+    "stars": 19679,
     "language": "CSS"
+  },
+  {
+    "full_name": "KlingAIResearch/LivePortrait",
+    "slug": "KlingAIResearch--LivePortrait",
+    "title_cn": "LivePortrait：让静态人像照片动起来",
+    "summary_cn": "把一张人像照片做成会动、会做表情的动画视频，提供 Windows 一键安装包和在线演示。",
+    "audience": "想制作趣味人像动画的普通用户和创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 19677,
+    "language": "Python"
   },
   {
     "full_name": "lewagon/setup",
@@ -2736,18 +2820,6 @@
     "language": "Ruby"
   },
   {
-    "full_name": "KlingAIResearch/LivePortrait",
-    "slug": "KlingAIResearch--LivePortrait",
-    "title_cn": "LivePortrait：让静态人像照片动起来",
-    "summary_cn": "把一张人像照片做成会动、会做表情的动画视频，提供 Windows 一键安装包和在线演示。",
-    "audience": "想制作趣味人像动画的普通用户和创作者",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 19674,
-    "language": "Python"
-  },
-  {
     "full_name": "espressif/esp-idf",
     "slug": "espressif--esp-idf",
     "title_cn": "ESP-IDF：乐鑫芯片官方开发框架",
@@ -2756,7 +2828,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19672,
+    "stars": 19676,
     "language": "C"
   },
   {
@@ -2768,7 +2840,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19671,
+    "stars": 19673,
     "language": ""
   },
   {
@@ -2780,7 +2852,7 @@
     "difficulty": "直接下载使用",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19667,
+    "stars": 19669,
     "language": ""
   },
   {
@@ -2792,7 +2864,7 @@
     "difficulty": "直接下载使用",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 19640,
+    "stars": 19644,
     "language": "C#"
   },
   {
@@ -2804,7 +2876,7 @@
     "difficulty": "需要懂技术",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 19615,
+    "stars": 19616,
     "language": "Rust"
   },
   {
@@ -2816,7 +2888,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19605,
+    "stars": 19603,
     "language": "Jupyter Notebook"
   },
   {
@@ -2828,8 +2900,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19591,
+    "stars": 19590,
     "language": "Rust"
+  },
+  {
+    "full_name": "microsoft/SkillOpt",
+    "slug": "microsoft--SkillOpt",
+    "title_cn": "SkillOpt：像训练模型一样优化 AI 技能",
+    "summary_cn": "微软开源的实验工具，通过反复试跑和筛选，把 AI 智能体的提示词技能打磨成可复用的技能文件，不改模型本身。",
+    "audience": "研究 AI 智能体、想优化提示词的研究者和开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 19581,
+    "language": "Python"
   },
   {
     "full_name": "lin-xin/vue-manage-system",
@@ -2840,7 +2924,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19568,
+    "stars": 19569,
     "language": "Vue"
   },
   {
@@ -2852,20 +2936,20 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 19566,
+    "stars": 19569,
     "language": ""
   },
   {
-    "full_name": "microsoft/SkillOpt",
-    "slug": "microsoft--SkillOpt",
-    "title_cn": "SkillOpt：像训练模型一样优化 AI 技能",
-    "summary_cn": "微软开源的实验工具，通过反复试跑和筛选，把 AI 智能体的提示词技能打磨成可复用的技能文件，不改模型本身。",
-    "audience": "研究 AI 智能体、想优化提示词的研究者和开发者",
+    "full_name": "golangci/golangci-lint",
+    "slug": "golangci--golangci-lint",
+    "title_cn": "golangci-lint：Go 代码检查工具",
+    "summary_cn": "一个快速运行的 Go 代码检查工具，并行执行上百种检查规则，支持配置文件并集成主流编辑器。",
+    "audience": "写 Go 语言的开发者",
     "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 19565,
-    "language": "Python"
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 19567,
+    "language": "Go"
   },
   {
     "full_name": "google/cadvisor",
@@ -2880,18 +2964,6 @@
     "language": "Go"
   },
   {
-    "full_name": "golangci/golangci-lint",
-    "slug": "golangci--golangci-lint",
-    "title_cn": "golangci-lint：Go 代码检查工具",
-    "summary_cn": "一个快速运行的 Go 代码检查工具，并行执行上百种检查规则，支持配置文件并集成主流编辑器。",
-    "audience": "写 Go 语言的开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 19563,
-    "language": "Go"
-  },
-  {
     "full_name": "yudai/gotty",
     "slug": "yudai--gotty",
     "title_cn": "GoTTY：把命令行工具变成网页应用",
@@ -2900,7 +2972,7 @@
     "difficulty": "需要简单配置",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19554,
+    "stars": 19552,
     "language": "Go"
   },
   {
@@ -2912,20 +2984,32 @@
     "difficulty": "需要简单配置",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19550,
+    "stars": 19552,
     "language": "Jupyter Notebook"
   },
   {
-    "full_name": "stitionai/devika",
-    "slug": "stitionai--devika",
-    "title_cn": "Devika：开源的 AI 软件工程师",
-    "summary_cn": "用自然语言提出开发需求，它会拆解步骤、查资料并写代码，项目仍处早期实验阶段。",
-    "audience": "想尝试 AI 自动写代码的开发者",
+    "full_name": "genlayerlabs/genlayer-project-boilerplate",
+    "slug": "genlayerlabs--genlayer-project-boilerplate",
+    "title_cn": "GenLayer 项目模板：智能合约示例脚手架",
+    "summary_cn": "一个足球竞猜智能合约的示例项目模板，包含合约、测试和前端，供开发者参考搭建。",
+    "audience": "了解区块链和智能合约的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 19549,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "greensock/gsap-skills",
+    "slug": "greensock--gsap-skills",
+    "title_cn": "GSAP AI Skills：教 AI 正确写网页动画的官方技能包",
+    "summary_cn": "给 Claude、Cursor 等 AI 编程助手装上 GSAP 动画知识，让它们写出的网页动画代码更规范、少出错。",
+    "audience": "用 AI 写网页动画的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
     "stars": 19547,
-    "language": "Python"
+    "language": ""
   },
   {
     "full_name": "nuysoft/Mock",
@@ -2940,16 +3024,28 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "genlayerlabs/genlayer-project-boilerplate",
-    "slug": "genlayerlabs--genlayer-project-boilerplate",
-    "title_cn": "GenLayer 项目模板：智能合约示例脚手架",
-    "summary_cn": "一个足球竞猜智能合约的示例项目模板，包含合约、测试和前端，供开发者参考搭建。",
-    "audience": "了解区块链和智能合约的开发者",
+    "full_name": "stitionai/devika",
+    "slug": "stitionai--devika",
+    "title_cn": "Devika：开源的 AI 软件工程师",
+    "summary_cn": "用自然语言提出开发需求，它会拆解步骤、查资料并写代码，项目仍处早期实验阶段。",
+    "audience": "想尝试 AI 自动写代码的开发者",
     "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
     "stars": 19545,
-    "language": "TypeScript"
+    "language": "Python"
+  },
+  {
+    "full_name": "rlabbe/Kalman-and-Bayesian-Filters-in-Python",
+    "slug": "rlabbe--Kalman-and-Bayesian-Filters-in-Python",
+    "title_cn": "Kalman与贝叶斯滤波：Python实战教程",
+    "summary_cn": "一本用Jupyter Notebook写的交互式教材，教你用Python实现卡尔曼滤波等算法，适合处理传感器噪声数据。",
+    "audience": "对传感器数据处理感兴趣的初学者",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 19532,
+    "language": "Jupyter Notebook"
   },
   {
     "full_name": "ShusenTang/Dive-into-DL-PyTorch",
@@ -2964,30 +3060,6 @@
     "language": "Jupyter Notebook"
   },
   {
-    "full_name": "rlabbe/Kalman-and-Bayesian-Filters-in-Python",
-    "slug": "rlabbe--Kalman-and-Bayesian-Filters-in-Python",
-    "title_cn": "Kalman与贝叶斯滤波：Python实战教程",
-    "summary_cn": "一本用Jupyter Notebook写的交互式教材，教你用Python实现卡尔曼滤波等算法，适合处理传感器噪声数据。",
-    "audience": "对传感器数据处理感兴趣的初学者",
-    "difficulty": "需要懂技术",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 19530,
-    "language": "Jupyter Notebook"
-  },
-  {
-    "full_name": "greensock/gsap-skills",
-    "slug": "greensock--gsap-skills",
-    "title_cn": "GSAP AI Skills：教 AI 正确写网页动画的官方技能包",
-    "summary_cn": "给 Claude、Cursor 等 AI 编程助手装上 GSAP 动画知识，让它们写出的网页动画代码更规范、少出错。",
-    "audience": "用 AI 写网页动画的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 19525,
-    "language": ""
-  },
-  {
     "full_name": "tj/n",
     "slug": "tj--n",
     "title_cn": "n：Node.js 版本管理器",
@@ -2996,8 +3068,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19520,
+    "stars": 19521,
     "language": "Shell"
+  },
+  {
+    "full_name": "Robbyant/lingbot-map",
+    "slug": "Robbyant--lingbot-map",
+    "title_cn": "LingBot-Map：把视频流实时重建成 3D 场景的模型",
+    "summary_cn": "输入连续视频画面，实时重建出三维场景和相机轨迹，可用于三维扫描、SLAM 等研究场景。",
+    "audience": "三维视觉研究者、SLAM 开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 19515,
+    "language": "Python"
   },
   {
     "full_name": "mrdbourke/pytorch-deep-learning",
@@ -3008,7 +3092,7 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19513,
+    "stars": 19514,
     "language": "Jupyter Notebook"
   },
   {
@@ -3020,7 +3104,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19513,
+    "stars": 19511,
     "language": "Kotlin"
   },
   {
@@ -3032,20 +3116,8 @@
     "difficulty": "需要懂技术",
     "category": "notes",
     "category_name": "笔记、知识库与写作",
-    "stars": 19511,
+    "stars": 19509,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "Robbyant/lingbot-map",
-    "slug": "Robbyant--lingbot-map",
-    "title_cn": "LingBot-Map：把视频流实时重建成 3D 场景的模型",
-    "summary_cn": "输入连续视频画面，实时重建出三维场景和相机轨迹，可用于三维扫描、SLAM 等研究场景。",
-    "audience": "三维视觉研究者、SLAM 开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 19507,
-    "language": "Python"
   },
   {
     "full_name": "joke2k/faker",
@@ -3068,7 +3140,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 19499,
+    "stars": 19498,
     "language": ""
   },
   {
@@ -3080,7 +3152,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19488,
+    "stars": 19494,
     "language": "TypeScript"
   },
   {
@@ -3092,7 +3164,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 19485,
+    "stars": 19486,
     "language": "Python"
   },
   {
@@ -3104,7 +3176,7 @@
     "difficulty": "直接下载使用",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 19470,
+    "stars": 19484,
     "language": "Rust"
   },
   {
@@ -3116,7 +3188,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19465,
+    "stars": 19464,
     "language": "Python"
   },
   {
@@ -3128,7 +3200,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19451,
+    "stars": 19462,
     "language": "Rust"
   },
   {
@@ -3140,7 +3212,7 @@
     "difficulty": "需要简单配置",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 19450,
+    "stars": 19451,
     "language": "Rust"
   },
   {
@@ -3152,19 +3224,7 @@
     "difficulty": "直接下载使用",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 19445,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "mlc-ai/web-llm",
-    "slug": "mlc-ai--web-llm",
-    "title_cn": "WebLLM：在浏览器里跑大语言模型",
-    "summary_cn": "让语言模型直接在网页浏览器中运行，不用服务器，可用来搭建本地 AI 聊天应用。",
-    "audience": "想在自己网页里集成 AI 的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 19436,
+    "stars": 19447,
     "language": "TypeScript"
   },
   {
@@ -3176,8 +3236,20 @@
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 19435,
+    "stars": 19437,
     "language": "Python"
+  },
+  {
+    "full_name": "mlc-ai/web-llm",
+    "slug": "mlc-ai--web-llm",
+    "title_cn": "WebLLM：在浏览器里跑大语言模型",
+    "summary_cn": "让语言模型直接在网页浏览器中运行，不用服务器，可用来搭建本地 AI 聊天应用。",
+    "audience": "想在自己网页里集成 AI 的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 19437,
+    "language": "TypeScript"
   },
   {
     "full_name": "hardikpandya/stop-slop",
@@ -3188,7 +3260,7 @@
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 19422,
+    "stars": 19434,
     "language": ""
   },
   {
@@ -3200,7 +3272,7 @@
     "difficulty": "直接下载使用",
     "category": "media",
     "category_name": "影音与下载",
-    "stars": 19418,
+    "stars": 19414,
     "language": "C++"
   },
   {
@@ -3212,7 +3284,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 19379,
+    "stars": 19382,
     "language": "Python"
   },
   {
@@ -3224,7 +3296,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 19364,
+    "stars": 19372,
     "language": "Python"
   },
   {
@@ -3236,8 +3308,20 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 19343,
+    "stars": 19348,
     "language": "Python"
+  },
+  {
+    "full_name": "a2ui-project/a2ui",
+    "slug": "a2ui-project--a2ui",
+    "title_cn": "A2UI：让 AI 助手用原生界面和你交互的框架",
+    "summary_cn": "一套开源框架，让 AI 助手不只回文字，还能在网页和手机 App 里直接生成按钮、表单等原生界面。",
+    "audience": "开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 19345,
+    "language": "TypeScript"
   },
   {
     "full_name": "probelabs/goreplay",
@@ -3260,7 +3344,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 19334,
+    "stars": 19336,
     "language": "Python"
   },
   {
@@ -3272,44 +3356,68 @@
     "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 19333,
+    "stars": 19334,
     "language": "Python"
   },
   {
-    "full_name": "dhg/Skeleton",
-    "slug": "dhg--Skeleton",
-    "title_cn": "Skeleton：轻量响应式网页起步模板",
-    "summary_cn": "提供约 400 行 CSS 和响应式栅格，帮你快速搭一个手机电脑都能看的简单网页，无需编译安装。",
-    "audience": "网页初学者、小型项目开发者",
-    "difficulty": "需要简单配置",
-    "category": "developer",
-    "category_name": "开发者基础设施",
+    "full_name": "dataelement/dsh-desktop",
+    "slug": "dataelement--dsh-desktop",
+    "title_cn": "DSH Desktop：开箱即用的桌面 AI 助手",
+    "summary_cn": "桌面版 AI 助手，可让 AI 按模板生成可编辑的 Word、Excel、PPT，还能用手机扫码接着聊。",
+    "audience": "普通办公用户",
+    "difficulty": "直接下载使用",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
     "stars": 19327,
-    "language": "CSS"
+    "language": "JavaScript"
   },
   {
     "full_name": "erkamyaman/rust-anything",
     "slug": "erkamyaman--rust-anything",
-    "title_cn": "Rust Anything：把现有项目逐步改写成 Rust 并逐步校验",
-    "summary_cn": "帮开发者把 TypeScript、Python、Go 等代码一块块迁移到 Rust，每一步都和原版对比行为是否一致。",
-    "audience": "做性能优化或语言迁移的开发者",
+    "title_cn": "Rust Anything：把旧项目逐步改写成 Rust 并验证行为一致",
+    "summary_cn": "配合 AI 编程助手把现有程序逐块改写成 Rust，并自动回放原程序行为，确认改写后结果一致。",
+    "audience": "开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 13637,
+    "stars": 14097,
     "language": "Rust"
   },
   {
     "full_name": "ersinkoc/phonebox",
     "slug": "ersinkoc--phonebox",
-    "title_cn": "PhoneBox：把旧安卓手机变成电脑桌面控制面板",
-    "summary_cn": "用旧安卓手机显示电脑 CPU、内存等状态，还能当触控面板控制音乐和自动化，USB 或 Wi-Fi 连接，不需要云服务。",
-    "audience": "想废物利用旧手机的用户",
+    "title_cn": "PhoneBox：把旧安卓手机变成电脑副屏控制台",
+    "summary_cn": "把闲置安卓手机变成电脑的桌面面板，显示 CPU、内存等状态，也能当触控按钮控制音乐和自动化。",
+    "audience": "喜欢折腾的电脑用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 12067,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "keystonejs/keystone",
+    "slug": "keystonejs--keystone",
+    "title_cn": "Keystone：Node.js 无头内容管理系统",
+    "summary_cn": "用 Node.js 搭建带后台管理界面的内容数据库，适合管理网站或应用的内容。",
+    "audience": "Web 开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9999,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "kanboard/kanboard",
+    "slug": "kanboard--kanboard",
+    "title_cn": "Kanboard：看板式项目管理软件",
+    "summary_cn": "一款按看板方法管理任务的软件，可以自己搭建，用卡片和列跟踪项目进度，适合小团队或个人管理待办。",
+    "audience": "需要任务管理的小团队、自建服务爱好者",
     "difficulty": "需要简单配置",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 11701,
-    "language": "JavaScript"
+    "stars": 9999,
+    "language": "PHP"
   },
   {
     "full_name": "cloudflare/computer",
@@ -3324,6 +3432,18 @@
     "language": "TypeScript"
   },
   {
+    "full_name": "DeanChensj/jiangshan-map",
+    "slug": "DeanChensj--jiangshan-map",
+    "title_cn": "江山时序：中国历史交互地图时间轴",
+    "summary_cn": "拖动时间轴就能查看从战国到今天的中国疆域变化，点击古城可了解它在今天的位置和相关的诗词与历史事件。",
+    "audience": "历史爱好者、学生和教师",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 9995,
+    "language": "JavaScript"
+  },
+  {
     "full_name": "awslabs/mcp",
     "slug": "awslabs--mcp",
     "title_cn": "awslabs/mcp：AWS 官方开源 MCP 服务器合集",
@@ -3332,7 +3452,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 9992,
+    "stars": 9993,
     "language": "Python"
   },
   {
@@ -3368,20 +3488,8 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 9986,
+    "stars": 9989,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "gitkraken/vscode-gitlens",
-    "slug": "gitkraken--vscode-gitlens",
-    "title_cn": "GitLens：VS Code 里的 Git 增强插件",
-    "summary_cn": "在 VS Code 里查看每行代码是谁改的、浏览提交历史和分支，让用 Git 管理代码更直观，适合写代码的人。",
-    "audience": "使用 VS Code 和 Git 的开发者",
-    "difficulty": "需要简单配置",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 9985,
-    "language": "TypeScript"
   },
   {
     "full_name": "lk-geimfari/awesomo",
@@ -3392,8 +3500,20 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9983,
+    "stars": 9984,
     "language": "Markdown"
+  },
+  {
+    "full_name": "gitkraken/vscode-gitlens",
+    "slug": "gitkraken--vscode-gitlens",
+    "title_cn": "GitLens：VS Code 里的 Git 增强插件",
+    "summary_cn": "在 VS Code 里查看每行代码是谁改的、浏览提交历史和分支，让用 Git 管理代码更直观，适合写代码的人。",
+    "audience": "使用 VS Code 和 Git 的开发者",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 9983,
+    "language": "TypeScript"
   },
   {
     "full_name": "ThreeDotsLabs/watermill",
@@ -3404,19 +3524,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9982,
-    "language": "Go"
-  },
-  {
-    "full_name": "lib/pq",
-    "slug": "lib--pq",
-    "title_cn": "lib/pq：Go 语言的 PostgreSQL 数据库驱动",
-    "summary_cn": "给写 Go 程序的开发者连接 PostgreSQL 数据库用，普通用户不直接使用。",
-    "audience": "Go 开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9979,
+    "stars": 9983,
     "language": "Go"
   },
   {
@@ -3428,56 +3536,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9979,
+    "stars": 9980,
     "language": "Python"
-  },
-  {
-    "full_name": "luanfujun/deep-photo-styletransfer",
-    "slug": "luanfujun--deep-photo-styletransfer",
-    "title_cn": "deep-photo-styletransfer：照片风格迁移论文代码",
-    "summary_cn": "这是论文配套代码，能把一张照片的画风迁移到另一张照片上，但需要自己配 Torch、Matlab 和 CUDA 环境。",
-    "audience": "研究人员与算法工程师",
-    "difficulty": "需要懂技术",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 9976,
-    "language": "Matlab"
-  },
-  {
-    "full_name": "aalhour/awesome-compilers",
-    "slug": "aalhour--awesome-compilers",
-    "title_cn": "awesome-compilers：编译器与解释器资源清单",
-    "summary_cn": "这是一份编译器、解释器和运行时相关的资源合集，包含书籍、课程、论文、工具和各语言实现项目。",
-    "audience": "想学编译原理的编程学习者",
-    "difficulty": "直接下载使用",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 9976,
-    "language": ""
-  },
-  {
-    "full_name": "DeanChensj/jiangshan-map",
-    "slug": "DeanChensj--jiangshan-map",
-    "title_cn": "江山时序：中国历史交互地图时间轴",
-    "summary_cn": "拖动时间轴就能查看从战国到今天的中国疆域变化，点击古城可了解它在今天的位置和相关的诗词与历史事件。",
-    "audience": "历史爱好者、学生和教师",
-    "difficulty": "直接下载使用",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 9976,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "typicode/hotel",
-    "slug": "typicode--hotel",
-    "title_cn": "hotel：在浏览器里启动本地开发服务的进程管理器",
-    "summary_cn": "开发者用它从浏览器一键启动本地项目，并用 project.localhost 这样的本地域名访问，省去记端口和改 hosts。",
-    "audience": "前端与后端开发者",
-    "difficulty": "需要简单配置",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9975,
-    "language": "JavaScript"
   },
   {
     "full_name": "seemoo-lab/opendrop",
@@ -3488,8 +3548,80 @@
     "difficulty": "需要懂技术",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 9975,
+    "stars": 9978,
     "language": "Python"
+  },
+  {
+    "full_name": "mdiri-ai/SoduWork",
+    "slug": "mdiri-ai--SoduWork",
+    "title_cn": "SoduWork：可自建的多人多 AI 协作工作台",
+    "summary_cn": "把任务交给 AI 干活、另一个 AI 审核，人最后签字确认，还能把成功经验存成团队可复用的插件。",
+    "audience": "想用 AI 协作的团队",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 9978,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "aalhour/awesome-compilers",
+    "slug": "aalhour--awesome-compilers",
+    "title_cn": "awesome-compilers：编译器与解释器资源清单",
+    "summary_cn": "这是一份编译器、解释器和运行时相关的资源合集，包含书籍、课程、论文、工具和各语言实现项目。",
+    "audience": "想学编译原理的编程学习者",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 9977,
+    "language": ""
+  },
+  {
+    "full_name": "luanfujun/deep-photo-styletransfer",
+    "slug": "luanfujun--deep-photo-styletransfer",
+    "title_cn": "deep-photo-styletransfer：照片风格迁移论文代码",
+    "summary_cn": "这是论文配套代码，能把一张照片的画风迁移到另一张照片上，但需要自己配 Torch、Matlab 和 CUDA 环境。",
+    "audience": "研究人员与算法工程师",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 9975,
+    "language": "Matlab"
+  },
+  {
+    "full_name": "lib/pq",
+    "slug": "lib--pq",
+    "title_cn": "lib/pq：Go 语言的 PostgreSQL 数据库驱动",
+    "summary_cn": "给写 Go 程序的开发者连接 PostgreSQL 数据库用，普通用户不直接使用。",
+    "audience": "Go 开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9975,
+    "language": "Go"
+  },
+  {
+    "full_name": "xiaoyang111222/cn-math-taxonomy",
+    "slug": "xiaoyang111222--cn-math-taxonomy",
+    "title_cn": "中小学知识图谱：11 学科知识点与题库数据集",
+    "summary_cn": "一份 JSON 数据集，含 11 个学科 4000 多个知识点、先修关系和 1.7 万道题，可做学习诊断和出题。",
+    "audience": "教育产品开发者、老师",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 9974,
+    "language": "Python"
+  },
+  {
+    "full_name": "typicode/hotel",
+    "slug": "typicode--hotel",
+    "title_cn": "hotel：在浏览器里启动本地开发服务的进程管理器",
+    "summary_cn": "开发者用它从浏览器一键启动本地项目，并用 project.localhost 这样的本地域名访问，省去记端口和改 hosts。",
+    "audience": "前端与后端开发者",
+    "difficulty": "需要简单配置",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9974,
+    "language": "JavaScript"
   },
   {
     "full_name": "egametang/ET",
@@ -3500,8 +3632,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9974,
+    "stars": 9973,
     "language": "C#"
+  },
+  {
+    "full_name": "usekaneo/kaneo",
+    "slug": "usekaneo--kaneo",
+    "title_cn": "Kaneo：轻量的开源项目管理工具",
+    "summary_cn": "用看板、列表、日历和甘特图管理任务，支持自建部署和 GitHub 集成，替代 Jira 类工具。",
+    "audience": "需要管理项目任务的小团队",
+    "difficulty": "需要简单配置",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 9971,
+    "language": "TypeScript"
   },
   {
     "full_name": "o3de/o3de",
@@ -3512,7 +3656,7 @@
     "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 9970,
+    "stars": 9971,
     "language": "C++"
   },
   {
@@ -3524,20 +3668,8 @@
     "difficulty": "需要简单配置",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 9969,
+    "stars": 9970,
     "language": "Python"
-  },
-  {
-    "full_name": "usekaneo/kaneo",
-    "slug": "usekaneo--kaneo",
-    "title_cn": "Kaneo：轻量的开源项目管理工具",
-    "summary_cn": "用看板、列表、日历和甘特图管理任务，支持自建部署和 GitHub 集成，替代 Jira 类工具。",
-    "audience": "需要管理项目任务的小团队",
-    "difficulty": "需要简单配置",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 9967,
-    "language": "TypeScript"
   },
   {
     "full_name": "geerlingguy/ansible-for-devops",
@@ -3560,20 +3692,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9964,
+    "stars": 9965,
     "language": "Python"
-  },
-  {
-    "full_name": "gao-sun/eul",
-    "slug": "gao-sun--eul",
-    "title_cn": "eul：macOS 状态栏监控小工具",
-    "summary_cn": "在 Mac 菜单栏实时查看 CPU、内存、网络等系统状态，还支持蓝牙电量显示。",
-    "audience": "Mac 用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 9964,
-    "language": "Swift"
   },
   {
     "full_name": "cocos/cocos-engine",
@@ -3584,7 +3704,7 @@
     "difficulty": "需要懂技术",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 9962,
+    "stars": 9965,
     "language": "C++"
   },
   {
@@ -3600,6 +3720,18 @@
     "language": "Rust"
   },
   {
+    "full_name": "gao-sun/eul",
+    "slug": "gao-sun--eul",
+    "title_cn": "eul：macOS 状态栏监控小工具",
+    "summary_cn": "在 Mac 菜单栏实时查看 CPU、内存、网络等系统状态，还支持蓝牙电量显示。",
+    "audience": "Mac 用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 9961,
+    "language": "Swift"
+  },
+  {
     "full_name": "NVlabs/Sana",
     "slug": "NVlabs--Sana",
     "title_cn": "SANA：高效图像与视频生成模型",
@@ -3608,20 +3740,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 9961,
-    "language": "Python"
-  },
-  {
-    "full_name": "alexanderepstein/Bash-Snippets",
-    "slug": "alexanderepstein--Bash-Snippets",
-    "title_cn": "Bash-Snippets：终端小脚本合集",
-    "summary_cn": "一组无需额外依赖的终端小脚本合集，能查命令用法、备份仓库、加密文件、查天气等。",
-    "audience": "常用命令行的用户",
-    "difficulty": "需要简单配置",
-    "category": "collections",
-    "category_name": "资源清单与合集",
     "stars": 9957,
-    "language": "Shell"
+    "language": "Python"
   },
   {
     "full_name": "modem-dev/hunk",
@@ -3632,68 +3752,20 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 9954,
+    "stars": 9956,
     "language": "TypeScript"
   },
   {
-    "full_name": "gruntwork-io/terragrunt",
-    "slug": "gruntwork-io--terragrunt",
-    "title_cn": "Terragrunt：让 Terraform 基础设施代码规模化的编排工具",
-    "summary_cn": "帮用 OpenTofu/Terraform 管理云资源的技术团队，把大量基础设施配置组织起来批量管理。",
-    "audience": "使用 Terraform 管理云资源的运维与开发团队",
+    "full_name": "codebymitch/TitanBot",
+    "slug": "codebymitch--TitanBot",
+    "title_cn": "TitanBot：Discord 服务器全能助手机器人",
+    "summary_cn": "给 Discord 服务器管理员用，提供批量封禁、经济系统、抽奖、等级、工单和欢迎消息等管理功能。",
+    "audience": "Discord 服务器管理员",
     "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9952,
-    "language": "Go"
-  },
-  {
-    "full_name": "gorse-io/gorse",
-    "slug": "gorse-io--gorse",
-    "title_cn": "Gorse：开源的 AI 推荐系统引擎",
-    "summary_cn": "导入用户和内容数据后自动训练模型，为网站或应用生成个性化推荐，带图形管理面板。",
-    "audience": "想给产品加推荐功能的开发者与团队",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9948,
-    "language": "Go"
-  },
-  {
-    "full_name": "cloudflare/moltworker",
-    "slug": "cloudflare--moltworker",
-    "title_cn": "Moltworker：在 Cloudflare 上运行个人 AI 助手",
-    "summary_cn": "把 OpenClaw 个人 AI 助手部署到 Cloudflare 云端运行，需要付费套餐和 Anthropic API 密钥。",
-    "audience": "有云服务经验的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 9948,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "shaxiu/XianyuAutoAgent",
-    "slug": "shaxiu--XianyuAutoAgent",
-    "title_cn": "XianyuAutoAgent：闲鱼自动客服机器人",
-    "summary_cn": "接入大模型的闲鱼客服机器人，能自动回复买家、按阶梯策略议价，并切换技术或客服专家，实现 7×24 小时值守。",
-    "audience": "在闲鱼卖东西、想自动回复的卖家",
-    "difficulty": "需要简单配置",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 9946,
-    "language": "Python"
-  },
-  {
-    "full_name": "boto/boto3",
-    "slug": "boto--boto3",
-    "title_cn": "Boto3：Python 调用 AWS 云服务的官方 SDK",
-    "summary_cn": "让 Python 程序连接亚马逊云服务，比如上传文件到 S3、管理 EC2 服务器，是写云上脚本的基础工具。",
-    "audience": "使用 AWS 的 Python 开发者与运维人员",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9946,
-    "language": "Python"
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 9955,
+    "language": "JavaScript"
   },
   {
     "full_name": "igareck/vpn-configs-for-russia",
@@ -3704,8 +3776,80 @@
     "difficulty": "需要简单配置",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 9944,
+    "stars": 9953,
     "language": ""
+  },
+  {
+    "full_name": "gruntwork-io/terragrunt",
+    "slug": "gruntwork-io--terragrunt",
+    "title_cn": "Terragrunt：让 Terraform 基础设施代码规模化的编排工具",
+    "summary_cn": "帮用 OpenTofu/Terraform 管理云资源的技术团队，把大量基础设施配置组织起来批量管理。",
+    "audience": "使用 Terraform 管理云资源的运维与开发团队",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9953,
+    "language": "Go"
+  },
+  {
+    "full_name": "alexanderepstein/Bash-Snippets",
+    "slug": "alexanderepstein--Bash-Snippets",
+    "title_cn": "Bash-Snippets：终端小脚本合集",
+    "summary_cn": "一组无需额外依赖的终端小脚本合集，能查命令用法、备份仓库、加密文件、查天气等。",
+    "audience": "常用命令行的用户",
+    "difficulty": "需要简单配置",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 9953,
+    "language": "Shell"
+  },
+  {
+    "full_name": "shaxiu/XianyuAutoAgent",
+    "slug": "shaxiu--XianyuAutoAgent",
+    "title_cn": "XianyuAutoAgent：闲鱼自动客服机器人",
+    "summary_cn": "接入大模型的闲鱼客服机器人，能自动回复买家、按阶梯策略议价，并切换技术或客服专家，实现 7×24 小时值守。",
+    "audience": "在闲鱼卖东西、想自动回复的卖家",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 9952,
+    "language": "Python"
+  },
+  {
+    "full_name": "gorse-io/gorse",
+    "slug": "gorse-io--gorse",
+    "title_cn": "Gorse：开源的 AI 推荐系统引擎",
+    "summary_cn": "导入用户和内容数据后自动训练模型，为网站或应用生成个性化推荐，带图形管理面板。",
+    "audience": "想给产品加推荐功能的开发者与团队",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9949,
+    "language": "Go"
+  },
+  {
+    "full_name": "boto/boto3",
+    "slug": "boto--boto3",
+    "title_cn": "Boto3：Python 调用 AWS 云服务的官方 SDK",
+    "summary_cn": "让 Python 程序连接亚马逊云服务，比如上传文件到 S3、管理 EC2 服务器，是写云上脚本的基础工具。",
+    "audience": "使用 AWS 的 Python 开发者与运维人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9947,
+    "language": "Python"
+  },
+  {
+    "full_name": "kaomei/stickman-video-director",
+    "slug": "kaomei--stickman-video-director",
+    "title_cn": "Stickman Video Director：让 AI 把脚本做成火柴人动画视频",
+    "summary_cn": "给 AI 一段脚本，自动生成带配音、字幕和音效的火柴人动画视频，适合做短视频和讲解内容。",
+    "audience": "做无露脸短视频的内容创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 9945,
+    "language": "JavaScript"
   },
   {
     "full_name": "brightmart/nlp_chinese_corpus",
@@ -3720,42 +3864,6 @@
     "language": ""
   },
   {
-    "full_name": "GetBindu/Bindu",
-    "slug": "GetBindu--Bindu",
-    "title_cn": "Bindu：AI 智能体之间的身份、通信与支付层",
-    "summary_cn": "给开发者提供一套现成组件，让 AI 智能体能互相通信、验证身份并收款，像收发邮件一样查看对话。",
-    "audience": "AI 智能体开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 9941,
-    "language": "Python"
-  },
-  {
-    "full_name": "pkgxdev/pkgx",
-    "slug": "pkgxdev--pkgx",
-    "title_cn": "pkgx：一个 4MB 小工具，直接运行各种软件",
-    "summary_cn": "不用安装就能临时运行某个工具或指定版本，比如直接跑 node@14，不污染系统环境。",
-    "audience": "需要临时使用多种命令行工具的开发者",
-    "difficulty": "需要简单配置",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9940,
-    "language": "Rust"
-  },
-  {
-    "full_name": "xiaoyang111222/cn-math-taxonomy",
-    "slug": "xiaoyang111222--cn-math-taxonomy",
-    "title_cn": "中小学知识图谱：11 学科知识点与题库数据集",
-    "summary_cn": "一份 JSON 数据集，含 11 个学科 4000 多个知识点、先修关系和 1.7 万道题，可做学习诊断和出题。",
-    "audience": "教育产品开发者、老师",
-    "difficulty": "需要懂技术",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 9939,
-    "language": "Python"
-  },
-  {
     "full_name": "funstory-ai/BabelDOC",
     "slug": "funstory-ai--BabelDOC",
     "title_cn": "BabelDOC：PDF 论文翻译与双语对照工具",
@@ -3764,20 +3872,8 @@
     "difficulty": "需要懂技术",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 9939,
+    "stars": 9941,
     "language": "Rust"
-  },
-  {
-    "full_name": "google/go-cloud",
-    "slug": "google--go-cloud",
-    "title_cn": "Go CDK：让 Go 程序在多家云上通用",
-    "summary_cn": "帮 Go 开发者用统一接口读写云存储、数据库，换云厂商时少改代码。",
-    "audience": "开发云应用的 Go 程序员",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9938,
-    "language": "Go"
   },
   {
     "full_name": "friuns2/BlackFriday-GPTs-Prompts",
@@ -3788,20 +3884,68 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9938,
+    "stars": 9941,
     "language": ""
   },
   {
-    "full_name": "codebymitch/TitanBot",
-    "slug": "codebymitch--TitanBot",
-    "title_cn": "TitanBot：Discord 服务器全能助手机器人",
-    "summary_cn": "给 Discord 服务器管理员用，提供批量封禁、经济系统、抽奖、等级、工单和欢迎消息等管理功能。",
-    "audience": "Discord 服务器管理员",
+    "full_name": "cloudflare/moltworker",
+    "slug": "cloudflare--moltworker",
+    "title_cn": "Moltworker：在 Cloudflare 上运行个人 AI 助手",
+    "summary_cn": "把 OpenClaw 个人 AI 助手部署到 Cloudflare 云端运行，需要付费套餐和 Anthropic API 密钥。",
+    "audience": "有云服务经验的开发者",
     "difficulty": "需要懂技术",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 9938,
-    "language": "JavaScript"
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 9941,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "pkgxdev/pkgx",
+    "slug": "pkgxdev--pkgx",
+    "title_cn": "pkgx：一个 4MB 小工具，直接运行各种软件",
+    "summary_cn": "不用安装就能临时运行某个工具或指定版本，比如直接跑 node@14，不污染系统环境。",
+    "audience": "需要临时使用多种命令行工具的开发者",
+    "difficulty": "需要简单配置",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9939,
+    "language": "Rust"
+  },
+  {
+    "full_name": "GetBindu/Bindu",
+    "slug": "GetBindu--Bindu",
+    "title_cn": "Bindu：AI 智能体之间的身份、通信与支付层",
+    "summary_cn": "给开发者提供一套现成组件，让 AI 智能体能互相通信、验证身份并收款，像收发邮件一样查看对话。",
+    "audience": "AI 智能体开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 9939,
+    "language": "Python"
+  },
+  {
+    "full_name": "google/go-cloud",
+    "slug": "google--go-cloud",
+    "title_cn": "Go CDK：让 Go 程序在多家云上通用",
+    "summary_cn": "帮 Go 开发者用统一接口读写云存储、数据库，换云厂商时少改代码。",
+    "audience": "开发云应用的 Go 程序员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9936,
+    "language": "Go"
+  },
+  {
+    "full_name": "etcd-io/bbolt",
+    "slug": "etcd-io--bbolt",
+    "title_cn": "bbolt：Go 语言用的嵌入式键值数据库",
+    "summary_cn": "一个用 Go 写的轻量键值数据库，直接嵌进程序里用，不需要单独架设数据库服务器，适合存简单数据。",
+    "audience": "写 Go 程序、需要本地存数据的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 9936,
+    "language": "Go"
   },
   {
     "full_name": "evolus/pencil",
@@ -3816,6 +3960,18 @@
     "language": "JavaScript"
   },
   {
+    "full_name": "francescopace/espectre",
+    "slug": "francescopace--espectre",
+    "title_cn": "ESPectre：用 ESP32 做 Wi-Fi 人体移动感应",
+    "summary_cn": "把一块 ESP32 变成不装摄像头的移动传感器，有人经过就触发，可联动智能家居开灯或报警。",
+    "audience": "玩智能家居和硬件的 DIY 爱好者",
+    "difficulty": "需要懂技术",
+    "category": "selfhost",
+    "category_name": "自建服务与私有云",
+    "stars": 9933,
+    "language": "Python"
+  },
+  {
     "full_name": "aksakalli/gtop",
     "slug": "aksakalli--gtop",
     "title_cn": "gtop：终端里的系统监控仪表盘",
@@ -3824,20 +3980,8 @@
     "difficulty": "需要简单配置",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 9933,
+    "stars": 9931,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "etcd-io/bbolt",
-    "slug": "etcd-io--bbolt",
-    "title_cn": "bbolt：Go 语言用的嵌入式键值数据库",
-    "summary_cn": "一个用 Go 写的轻量键值数据库，直接嵌进程序里用，不需要单独架设数据库服务器，适合存简单数据。",
-    "audience": "写 Go 程序、需要本地存数据的开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9932,
-    "language": "Go"
   },
   {
     "full_name": "PDFCraftTool/pdfcraft",
@@ -3848,32 +3992,8 @@
     "difficulty": "直接下载使用",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 9932,
+    "stars": 9931,
     "language": "TypeScript"
-  },
-  {
-    "full_name": "mdiri-ai/SoduWork",
-    "slug": "mdiri-ai--SoduWork",
-    "title_cn": "SoduWork：可自建的多人多 AI 协作工作台",
-    "summary_cn": "把任务交给 AI 干活、另一个 AI 审核，人最后签字确认，还能把成功经验存成团队可复用的插件。",
-    "audience": "想用 AI 协作的团队",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 9931,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "francescopace/espectre",
-    "slug": "francescopace--espectre",
-    "title_cn": "ESPectre：用 ESP32 做 Wi-Fi 人体移动感应",
-    "summary_cn": "把一块 ESP32 变成不装摄像头的移动传感器，有人经过就触发，可联动智能家居开灯或报警。",
-    "audience": "玩智能家居和硬件的 DIY 爱好者",
-    "difficulty": "需要懂技术",
-    "category": "selfhost",
-    "category_name": "自建服务与私有云",
-    "stars": 9931,
-    "language": "Python"
   },
   {
     "full_name": "stanzhai/be-a-professional-programmer",
@@ -3884,7 +4004,7 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9925,
+    "stars": 9927,
     "language": ""
   },
   {
@@ -3908,20 +4028,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9924,
+    "stars": 9923,
     "language": "Go"
-  },
-  {
-    "full_name": "rgcr/m-cli",
-    "slug": "rgcr--m-cli",
-    "title_cn": "m-cli：macOS 终端系统管理瑞士军刀",
-    "summary_cn": "在终端用一条命令开关蓝牙、Wi-Fi、深色模式，查看电池、磁盘、网络，调整 Dock 和 Finder 等系统设置。",
-    "audience": "习惯用命令行的 Mac 用户",
-    "difficulty": "需要简单配置",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 9922,
-    "language": "Shell"
   },
   {
     "full_name": "xuchengsheng/spring-reading",
@@ -3934,6 +4042,18 @@
     "category_name": "学习成长",
     "stars": 9921,
     "language": "Java"
+  },
+  {
+    "full_name": "rgcr/m-cli",
+    "slug": "rgcr--m-cli",
+    "title_cn": "m-cli：macOS 终端系统管理瑞士军刀",
+    "summary_cn": "在终端用一条命令开关蓝牙、Wi-Fi、深色模式，查看电池、磁盘、网络，调整 Dock 和 Finder 等系统设置。",
+    "audience": "习惯用命令行的 Mac 用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 9921,
+    "language": "Shell"
   },
   {
     "full_name": "oblador/react-native-animatable",
@@ -3968,8 +4088,32 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9916,
+    "stars": 9919,
     "language": "Go"
+  },
+  {
+    "full_name": "Meloong-Git/PCL",
+    "slug": "Meloong-Git--PCL",
+    "title_cn": "PCL：Minecraft 启动器",
+    "summary_cn": "一个免费的 Minecraft 启动器，包含下载、启动游戏和界面动画等模块，可用来安装并启动我的世界。",
+    "audience": "Minecraft 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 9910,
+    "language": "Visual Basic .NET"
+  },
+  {
+    "full_name": "owasp-modsecurity/ModSecurity",
+    "slug": "owasp-modsecurity--ModSecurity",
+    "title_cn": "ModSecurity：开源 Web 应用防火墙引擎",
+    "summary_cn": "给网站服务器加一层防护，按规则拦截攻击并记录分析 HTTP 流量，支持 Apache、Nginx、IIS。",
+    "audience": "运维和网站管理员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 9909,
+    "language": "C++"
   },
   {
     "full_name": "happydog-intj/JsBridge",
@@ -3984,18 +4128,6 @@
     "language": "Java"
   },
   {
-    "full_name": "owasp-modsecurity/ModSecurity",
-    "slug": "owasp-modsecurity--ModSecurity",
-    "title_cn": "ModSecurity：开源 Web 应用防火墙引擎",
-    "summary_cn": "给网站服务器加一层防护，按规则拦截攻击并记录分析 HTTP 流量，支持 Apache、Nginx、IIS。",
-    "audience": "运维和网站管理员",
-    "difficulty": "需要懂技术",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 9908,
-    "language": "C++"
-  },
-  {
     "full_name": "xuebinqin/U-2-Net",
     "slug": "xuebinqin--U-2-Net",
     "title_cn": "U-2-Net：抠图与显著目标检测模型",
@@ -4004,20 +4136,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-create",
     "category_name": "AI 创作",
-    "stars": 9905,
+    "stars": 9906,
     "language": "Python"
-  },
-  {
-    "full_name": "Tiiny-AI/PowerInfer",
-    "slug": "Tiiny-AI--PowerInfer",
-    "title_cn": "PowerInfer：消费级显卡本地跑大模型",
-    "summary_cn": "让普通显卡甚至手机本地运行大语言模型的推理引擎，速度快，适合想离线用 AI 的技术用户。",
-    "audience": "AI 开发者、本地部署爱好者",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 9904,
-    "language": "C++"
   },
   {
     "full_name": "macfuse/macfuse",
@@ -4032,16 +4152,16 @@
     "language": ""
   },
   {
-    "full_name": "Meloong-Git/PCL",
-    "slug": "Meloong-Git--PCL",
-    "title_cn": "PCL：Minecraft 启动器",
-    "summary_cn": "一个免费的 Minecraft 启动器，包含下载、启动游戏和界面动画等模块，可用来安装并启动我的世界。",
-    "audience": "Minecraft 玩家",
-    "difficulty": "直接下载使用",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 9902,
-    "language": "Visual Basic .NET"
+    "full_name": "Tiiny-AI/PowerInfer",
+    "slug": "Tiiny-AI--PowerInfer",
+    "title_cn": "PowerInfer：消费级显卡本地跑大模型",
+    "summary_cn": "让普通显卡甚至手机本地运行大语言模型的推理引擎，速度快，适合想离线用 AI 的技术用户。",
+    "audience": "AI 开发者、本地部署爱好者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 9903,
+    "language": "C++"
   },
   {
     "full_name": "lyhue1991/eat_tensorflow2_in_30_days",
@@ -4068,6 +4188,18 @@
     "language": "TypeScript"
   },
   {
+    "full_name": "wealthfolio/wealthfolio",
+    "slug": "wealthfolio--wealthfolio",
+    "title_cn": "Wealthfolio：本地优先的个人投资与财务追踪器",
+    "summary_cn": "在电脑或手机上记录投资组合、净资产和支出，数据只存在自己设备上，无需注册账号，也可手动记账或导入 CSV。",
+    "audience": "想私密管理个人财务的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 9893,
+    "language": "Rust"
+  },
+  {
     "full_name": "DevExpress/testcafe",
     "slug": "DevExpress--testcafe",
     "title_cn": "TestCafe：自动化网页端到端测试工具",
@@ -4088,20 +4220,8 @@
     "difficulty": "直接下载使用",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 9889,
+    "stars": 9892,
     "language": "C#"
-  },
-  {
-    "full_name": "wealthfolio/wealthfolio",
-    "slug": "wealthfolio--wealthfolio",
-    "title_cn": "Wealthfolio：本地优先的个人投资与财务追踪器",
-    "summary_cn": "在电脑或手机上记录投资组合、净资产和支出，数据只存在自己设备上，无需注册账号，也可手动记账或导入 CSV。",
-    "audience": "想私密管理个人财务的普通用户",
-    "difficulty": "直接下载使用",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 9887,
-    "language": "Rust"
   },
   {
     "full_name": "johnthagen/min-sized-rust",
@@ -4136,7 +4256,7 @@
     "difficulty": "需要简单配置",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9880,
+    "stars": 9882,
     "language": ""
   },
   {
@@ -4148,8 +4268,20 @@
     "difficulty": "需要简单配置",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 9878,
+    "stars": 9880,
     "language": "C++"
+  },
+  {
+    "full_name": "ashishb/android-security-awesome",
+    "slug": "ashishb--android-security-awesome",
+    "title_cn": "Android 安全资源清单",
+    "summary_cn": "一份 Android 安全相关的资源清单合集，收录在线分析器、工具、研究论文和漏洞资料。",
+    "audience": "Android 安全研究者与开发者",
+    "difficulty": "需要懂技术",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 9879,
+    "language": "Makefile"
   },
   {
     "full_name": "wpscanteam/wpscan",
@@ -4160,7 +4292,7 @@
     "difficulty": "需要懂技术",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 9877,
+    "stars": 9876,
     "language": "Ruby"
   },
   {
@@ -4172,20 +4304,8 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9877,
+    "stars": 9876,
     "language": "Python"
-  },
-  {
-    "full_name": "ashishb/android-security-awesome",
-    "slug": "ashishb--android-security-awesome",
-    "title_cn": "Android 安全资源清单",
-    "summary_cn": "一份 Android 安全相关的资源清单合集，收录在线分析器、工具、研究论文和漏洞资料。",
-    "audience": "Android 安全研究者与开发者",
-    "difficulty": "需要懂技术",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 9877,
-    "language": "Makefile"
   },
   {
     "full_name": "adobe-fonts/source-han-serif",
@@ -4196,20 +4316,8 @@
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9874,
+    "stars": 9875,
     "language": "Shell"
-  },
-  {
-    "full_name": "havenicec/google-qr-sms-helper",
-    "slug": "havenicec--google-qr-sms-helper",
-    "title_cn": "Google QR SMS Helper：把谷歌扫码验证改回短信验证码",
-    "summary_cn": "装个浏览器插件，把谷歌登录时强制要求的手机扫码验证，一键换回输入手机号收 6 位短信验证码。",
-    "audience": "被谷歌扫码验证卡住的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 9873,
-    "language": "JavaScript"
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -4236,6 +4344,18 @@
     "language": "JavaScript"
   },
   {
+    "full_name": "QwenAudio/SenseVoice",
+    "slug": "QwenAudio--SenseVoice",
+    "title_cn": "SenseVoice：多语种语音识别与情感分析模型",
+    "summary_cn": "把普通话、粤语、英语、日语、韩语的录音转成文字，还能识别说话情绪和笑声、掌声等声音事件。",
+    "audience": "需要语音转文字或音频分析的技术人员",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 9872,
+    "language": "C"
+  },
+  {
     "full_name": "godotengine/godot-demo-projects",
     "slug": "godotengine--godot-demo-projects",
     "title_cn": "Godot 示例项目：官方游戏引擎演示合集",
@@ -4258,18 +4378,6 @@
     "category_name": "资源清单与合集",
     "stars": 9870,
     "language": "Jupyter Notebook"
-  },
-  {
-    "full_name": "QwenAudio/SenseVoice",
-    "slug": "QwenAudio--SenseVoice",
-    "title_cn": "SenseVoice：多语种语音识别与情感分析模型",
-    "summary_cn": "把普通话、粤语、英语、日语、韩语的录音转成文字，还能识别说话情绪和笑声、掌声等声音事件。",
-    "audience": "需要语音转文字或音频分析的技术人员",
-    "difficulty": "需要懂技术",
-    "category": "media",
-    "category_name": "影音与下载",
-    "stars": 9870,
-    "language": "C"
   },
   {
     "full_name": "pymc-devs/pymc",
@@ -4316,20 +4424,8 @@
     "difficulty": "需要简单配置",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 9858,
+    "stars": 9862,
     "language": "Python"
-  },
-  {
-    "full_name": "kaomei/stickman-video-director",
-    "slug": "kaomei--stickman-video-director",
-    "title_cn": "Stickman Video Director：让 AI 把脚本做成火柴人动画视频",
-    "summary_cn": "给 AI 一段脚本，自动生成带配音、字幕和音效的火柴人动画视频，适合做短视频和讲解内容。",
-    "audience": "做无露脸短视频的内容创作者",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 9857,
-    "language": "JavaScript"
   },
   {
     "full_name": "apache/seatunnel",
@@ -4354,6 +4450,18 @@
     "category_name": "游戏与娱乐",
     "stars": 9857,
     "language": "JavaScript"
+  },
+  {
+    "full_name": "MervinPraison/PraisonAI",
+    "slug": "MervinPraison--PraisonAI",
+    "title_cn": "PraisonAI：可完全离线运行的多智能体框架",
+    "summary_cn": "用 Python 搭建能离线运行的 AI 智能体，支持多智能体协作、接入聊天机器人和终端写代码。",
+    "audience": "开发者、对数据隐私敏感的企业",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 9857,
+    "language": "Python"
   },
   {
     "full_name": "google/re2",
@@ -4404,6 +4512,18 @@
     "language": ""
   },
   {
+    "full_name": "meituan-longcat/LongCat-Video",
+    "slug": "meituan-longcat--LongCat-Video",
+    "title_cn": "LongCat-Video：美团开源视频生成模型",
+    "summary_cn": "一个 136 亿参数的开源视频生成模型，可根据文字生成视频，另有数字人版本，需自行部署运行。",
+    "audience": "想尝试 AI 视频生成的开发者与研究者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 9854,
+    "language": "Python"
+  },
+  {
     "full_name": "max-mapper/art-of-node",
     "slug": "max-mapper--art-of-node",
     "title_cn": "The Art of Node：Node.js 入门教程",
@@ -4416,18 +4536,6 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "MervinPraison/PraisonAI",
-    "slug": "MervinPraison--PraisonAI",
-    "title_cn": "PraisonAI：可完全离线运行的多智能体框架",
-    "summary_cn": "用 Python 搭建能离线运行的 AI 智能体，支持多智能体协作、接入聊天机器人和终端写代码。",
-    "audience": "开发者、对数据隐私敏感的企业",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 9853,
-    "language": "Python"
-  },
-  {
     "full_name": "lukeed/clsx",
     "slug": "lukeed--clsx",
     "title_cn": "clsx：极小的条件拼接 className 工具",
@@ -4436,7 +4544,7 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 9851,
+    "stars": 9852,
     "language": "JavaScript"
   },
   {
@@ -4452,18 +4560,6 @@
     "language": "TypeScript"
   },
   {
-    "full_name": "meituan-longcat/LongCat-Video",
-    "slug": "meituan-longcat--LongCat-Video",
-    "title_cn": "LongCat-Video：美团开源视频生成模型",
-    "summary_cn": "一个 136 亿参数的开源视频生成模型，可根据文字生成视频，另有数字人版本，需自行部署运行。",
-    "audience": "想尝试 AI 视频生成的开发者与研究者",
-    "difficulty": "需要懂技术",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 9850,
-    "language": "Python"
-  },
-  {
     "full_name": "juliocesarfort/public-pentesting-reports",
     "slug": "juliocesarfort--public-pentesting-reports",
     "title_cn": "public-pentesting-reports：公开渗透测试报告合集",
@@ -4472,20 +4568,8 @@
     "difficulty": "需要懂技术",
     "category": "collections",
     "category_name": "资源清单与合集",
-    "stars": 9849,
+    "stars": 9851,
     "language": "HTML"
-  },
-  {
-    "full_name": "forkingdog/UITableView-FDTemplateLayoutCell",
-    "slug": "forkingdog--UITableView-FDTemplateLayoutCell",
-    "title_cn": "UITableView-FDTemplateLayoutCell：自动计算表格行高",
-    "summary_cn": "帮 iOS 开发者自动算出列表每一行该多高，省去手写高度计算代码，普通用户用不到。",
-    "audience": "iOS 应用开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 9847,
-    "language": "Objective-C"
   },
   {
     "full_name": "MacDownApp/macdown",
@@ -4508,7 +4592,7 @@
     "difficulty": "需要懂技术",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 9300,
+    "stars": 9321,
     "language": "Swift"
   },
   {
@@ -4520,8 +4604,20 @@
     "difficulty": "直接下载使用",
     "category": "games",
     "category_name": "游戏与娱乐",
-    "stars": 8400,
+    "stars": 8476,
     "language": "JavaScript"
+  },
+  {
+    "full_name": "wrong-nebula/forma",
+    "slug": "wrong-nebula--forma",
+    "title_cn": "Forma：给 AI 用的轻量 3D 建模引擎",
+    "summary_cn": "一个体积很小的命令行 3D 建模工具，让 AI 助手通过文字指令生成和修改立体模型并导出文件，适合做 CAD 类自动化。",
+    "audience": "AI 开发者、3D/CAD 自动化研究者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 8025,
+    "language": "Rust"
   },
   {
     "full_name": "Hut-hzf/ung220z-tool",
@@ -4532,19 +4628,19 @@
     "difficulty": "需要懂技术",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 7225,
+    "stars": 7291,
     "language": "Python"
   },
   {
     "full_name": "nvdriver/nvdriver",
     "slug": "nvdriver--nvdriver",
-    "title_cn": "nvdriver：Linux 上开源的英伟达显卡驱动",
-    "summary_cn": "用 Rust 写的开源英伟达显卡驱动，目标是替代官方闭源驱动，支持 CUDA、图形渲染和桌面显示输出。",
-    "audience": "Linux 高级用户和驱动开发者",
+    "title_cn": "nvdriver：用 Rust 重写的开源 NVIDIA 显卡 Linux 驱动",
+    "summary_cn": "面向 Linux 的开源 NVIDIA 显卡内核驱动，目标是替代官方闭源驱动，支持 CUDA、图形和显示输出。",
+    "audience": "Linux 高级用户",
     "difficulty": "需要懂技术",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 6492,
+    "stars": 6692,
     "language": "Rust"
   },
   {
@@ -4556,20 +4652,8 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 6233,
+    "stars": 6501,
     "language": "Rust"
-  },
-  {
-    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-    "slug": "krisgfx9--Wireless-Device-Battery-Monitor",
-    "title_cn": "BatteryHub：在任务栏看无线设备电量",
-    "summary_cn": "在 Windows 任务栏显示无线鼠标、键盘、耳机和手柄的电量，不用装厂商软件，下载安装即可用。",
-    "audience": "Windows 用户，尤其是用无线外设的人",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 6215,
-    "language": "C++"
   },
   {
     "full_name": "pithings/unkernel",
@@ -4580,56 +4664,44 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 6214,
+    "stars": 6350,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "slug": "krisgfx9--Wireless-Device-Battery-Monitor",
+    "title_cn": "BatteryHub：在任务栏看无线设备电量",
+    "summary_cn": "在 Windows 任务栏显示无线鼠标、键盘、耳机和手柄的电量，不用装厂商软件，下载安装即可用。",
+    "audience": "Windows 用户，尤其是用无线外设的人",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 6258,
+    "language": "C++"
   },
   {
     "full_name": "simplexai-labs/linger",
     "slug": "simplexai-labs--linger",
     "title_cn": "Linger：完全跑在自己电脑上的个人 AI 助手",
-    "summary_cn": "在自己电脑本地运行的个人 AI 助手，能记住重要信息、主动帮你处理事情，数据留在本机，不用付云端调用费。",
-    "audience": "在意隐私、想本地跑 AI 助手的电脑用户",
-    "difficulty": "需要懂技术",
+    "summary_cn": "装在自己电脑上的本地 AI 助手，能记住你的邮件、聊天和会议内容，主动帮你处理事情，数据不出本机。",
+    "audience": "注重隐私的普通用户",
+    "difficulty": "需要简单配置",
     "category": "ai-chat",
     "category_name": "AI 聊天与智能助手",
-    "stars": 6064,
+    "stars": 6116,
     "language": "TypeScript"
   },
   {
     "full_name": "alesha-pro/llm.asm",
     "slug": "alesha-pro--llm.asm",
-    "title_cn": "llm.asm：纯汇编实现的极简大模型推理与裸机系统",
-    "summary_cn": "用纯汇编写的实验项目，能在极小体积下跑 Qwen 小模型推理、启动裸机系统和训练 Mini-GPT，属于技术演示性质。",
-    "audience": "底层系统爱好者、汇编与 AI 研究者",
-    "difficulty": "需要懂技术",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 5685,
-    "language": "Assembly"
-  },
-  {
-    "full_name": "deepseek-ai/chat-demo",
-    "slug": "deepseek-ai--chat-demo",
-    "title_cn": "chat-demo：DeepSeek 官方网页聊天示例",
-    "summary_cn": "一个纯前端聊天页面，填入自己的 DeepSeek API 密钥就能对话，支持多会话、附件、语音输入和公式图表显示。",
-    "audience": "想自己搭一个 AI 聊天页面的用户",
-    "difficulty": "需要简单配置",
-    "category": "ai-chat",
-    "category_name": "AI 聊天与智能助手",
-    "stars": 5646,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "AFK-surf/xnulinux",
-    "slug": "AFK-surf--xnulinux",
-    "title_cn": "xnulinux：在 Linux 里加载 macOS 内核",
-    "summary_cn": "把 macOS 的开源内核编译成 Linux 模块加载，让 macOS 程序与 Linux 程序在同一台 arm64 机器上同时运行。属于实验性技术项目。",
-    "audience": "内核与系统研究人员",
+    "title_cn": "llm.asm：不装系统直接在显卡上跑大模型的实验项目",
+    "summary_cn": "用汇编写的实验性系统，跳过 Linux 和 CUDA，开机直接在 RTX 3090 上运行大语言模型。",
+    "audience": "底层技术爱好者",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 5570,
-    "language": "C"
+    "stars": 5873,
+    "language": "Assembly"
   },
   {
     "full_name": "Eynnzerr/TelemetryCleaner",
@@ -4640,8 +4712,32 @@
     "difficulty": "需要简单配置",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 5564,
+    "stars": 5721,
     "language": "Kotlin"
+  },
+  {
+    "full_name": "deepseek-ai/chat-demo",
+    "slug": "deepseek-ai--chat-demo",
+    "title_cn": "chat-demo：DeepSeek 官方网页聊天示例",
+    "summary_cn": "一个纯前端聊天页面，填入自己的 DeepSeek API 密钥就能对话，支持多会话、附件、语音输入和公式图表显示。",
+    "audience": "想自己搭一个 AI 聊天页面的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "category_name": "AI 聊天与智能助手",
+    "stars": 5660,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "AFK-surf/xnulinux",
+    "slug": "AFK-surf--xnulinux",
+    "title_cn": "xnulinux：在 Linux 里加载 macOS 内核跑苹果软件",
+    "summary_cn": "把 macOS 内核作为模块加载进 arm64 Linux，让 macOS 程序与 Linux 程序在同一台机器上原生运行。",
+    "audience": "系统研究者和极客",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 5641,
+    "language": "C"
   },
   {
     "full_name": "nexu-io/opengame",
@@ -4652,7 +4748,7 @@
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 5375,
+    "stars": 5511,
     "language": "TypeScript"
   },
   {
@@ -4664,20 +4760,8 @@
     "difficulty": "直接下载使用",
     "category": "office-tools",
     "category_name": "办公小工具",
-    "stars": 5035,
+    "stars": 5051,
     "language": "TypeScript"
-  },
-  {
-    "full_name": "togethercomputer/RedPajama-Data",
-    "slug": "togethercomputer--RedPajama-Data",
-    "title_cn": "RedPajama-Data：训练大模型用的开源数据集与处理代码",
-    "summary_cn": "提供约30万亿词元的开源文本数据集及配套处理流程，供训练大语言模型使用，需自行搭建环境运行。",
-    "audience": "大模型训练研究者与数据工程师",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4999,
-    "language": "Python"
   },
   {
     "full_name": "kazzkiq/balloon.css",
@@ -4704,28 +4788,16 @@
     "language": "Ruby"
   },
   {
-    "full_name": "tfutils/tfenv",
-    "slug": "tfutils--tfenv",
-    "title_cn": "tfenv：Terraform 版本管理工具",
-    "summary_cn": "帮你在同一台电脑上安装和切换不同版本的 Terraform，避免项目之间版本冲突。",
-    "audience": "使用 Terraform 的开发者",
+    "full_name": "togethercomputer/RedPajama-Data",
+    "slug": "togethercomputer--RedPajama-Data",
+    "title_cn": "RedPajama-Data：训练大模型用的开源数据集与处理代码",
+    "summary_cn": "提供约30万亿词元的开源文本数据集及配套处理流程，供训练大语言模型使用，需自行搭建环境运行。",
+    "audience": "大模型训练研究者与数据工程师",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
     "stars": 4998,
-    "language": "Shell"
-  },
-  {
-    "full_name": "roncoo/roncoo-pay",
-    "slug": "roncoo--roncoo-pay",
-    "title_cn": "龙果支付系统：开源互联网支付收款系统",
-    "summary_cn": "一套开源的支付系统，已接通支付宝和微信支付，帮企业业务系统实现收款、对账和资金管理。",
-    "audience": "需要接入支付的企业技术团队",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4998,
-    "language": "Java"
+    "language": "Python"
   },
   {
     "full_name": "SCIR-HI/Huatuo-Llama-Med-Chinese",
@@ -4740,16 +4812,16 @@
     "language": "Python"
   },
   {
-    "full_name": "ruiqimao/keyboard-pcb-guide",
-    "slug": "ruiqimao--keyboard-pcb-guide",
-    "title_cn": "键盘 PCB 设计指南：用 KiCad 做键盘电路板",
-    "summary_cn": "一份图文教程，手把手教你在 KiCad 里画键盘电路板，从原理图到生产文件都有讲。",
-    "audience": "想自制键盘的硬件爱好者",
+    "full_name": "tfutils/tfenv",
+    "slug": "tfutils--tfenv",
+    "title_cn": "tfenv：Terraform 版本管理工具",
+    "summary_cn": "帮你在同一台电脑上安装和切换不同版本的 Terraform，避免项目之间版本冲突。",
+    "audience": "使用 Terraform 的开发者",
     "difficulty": "需要懂技术",
-    "category": "learning",
-    "category_name": "学习成长",
+    "category": "developer",
+    "category_name": "开发者基础设施",
     "stars": 4997,
-    "language": ""
+    "language": "Shell"
   },
   {
     "full_name": "sintaxi/harp",
@@ -4764,6 +4836,18 @@
     "language": "JavaScript"
   },
   {
+    "full_name": "ruiqimao/keyboard-pcb-guide",
+    "slug": "ruiqimao--keyboard-pcb-guide",
+    "title_cn": "键盘 PCB 设计指南：用 KiCad 做键盘电路板",
+    "summary_cn": "一份图文教程，手把手教你在 KiCad 里画键盘电路板，从原理图到生产文件都有讲。",
+    "audience": "想自制键盘的硬件爱好者",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "category_name": "学习成长",
+    "stars": 4996,
+    "language": ""
+  },
+  {
     "full_name": "react-native-webrtc/react-native-webrtc",
     "slug": "react-native-webrtc--react-native-webrtc",
     "title_cn": "react-native-webrtc：React Native 的音视频通话模块",
@@ -4774,6 +4858,18 @@
     "category_name": "开发者基础设施",
     "stars": 4996,
     "language": "Java"
+  },
+  {
+    "full_name": "NuvioMedia/NuvioMobile",
+    "slug": "NuvioMedia--NuvioMobile",
+    "title_cn": "Nuvio：手机、电脑和电视上的开源媒体库应用",
+    "summary_cn": "把你自己提供的片源整理成带海报、评分、字幕的媒体库，并在手机、桌面和电视上同步观看进度。",
+    "audience": "想自建影视库的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "category_name": "影音与下载",
+    "stars": 4996,
+    "language": "Kotlin"
   },
   {
     "full_name": "yanshengjia/ml-road",
@@ -4788,18 +4884,6 @@
     "language": "Python"
   },
   {
-    "full_name": "darrenhinde/OpenAgentsControl",
-    "slug": "darrenhinde--OpenAgentsControl",
-    "title_cn": "OpenAgentsControl：按你的代码风格生成代码的 AI 代理框架",
-    "summary_cn": "让 AI 先学你的编码规范再写代码，执行前需你批准，适合团队统一代码风格。",
-    "audience": "使用 OpenCode 的开发者与团队",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 4994,
-    "language": "TypeScript"
-  },
-  {
     "full_name": "TixiaoShan/LIO-SAM",
     "slug": "TixiaoShan--LIO-SAM",
     "title_cn": "LIO-SAM：激光雷达与惯性导航实时建图定位工具",
@@ -4810,6 +4894,18 @@
     "category_name": "开发者基础设施",
     "stars": 4994,
     "language": "C++"
+  },
+  {
+    "full_name": "SwiftOldDriver/iOS-Weekly",
+    "slug": "SwiftOldDriver--iOS-Weekly",
+    "title_cn": "iOS 周报：老司机技术 iOS 资讯合集",
+    "summary_cn": "一份持续更新的 iOS 开发周报合集，收录技术文章、工具和 WWDC 内参，可邮件或 RSS 订阅。",
+    "audience": "iOS 开发者",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 4994,
+    "language": "JavaScript"
   },
   {
     "full_name": "mycolorway/simditor",
@@ -4824,6 +4920,18 @@
     "language": "JavaScript"
   },
   {
+    "full_name": "bitsadmin/wesng",
+    "slug": "bitsadmin--wesng",
+    "title_cn": "WES-NG：Windows 漏洞与补丁检查工具",
+    "summary_cn": "根据 Windows 系统信息列出系统可能存在的漏洞和缺失补丁，并提示是否有可用利用代码，供安全人员排查。",
+    "audience": "安全测试人员、系统管理员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 4993,
+    "language": "Python"
+  },
+  {
     "full_name": "dschep/ntfy",
     "slug": "dschep--ntfy",
     "title_cn": "ntfy：命令跑完自动发通知",
@@ -4832,32 +4940,44 @@
     "difficulty": "需要简单配置",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 4993,
+    "stars": 4992,
     "language": "Python"
-  },
-  {
-    "full_name": "SwiftOldDriver/iOS-Weekly",
-    "slug": "SwiftOldDriver--iOS-Weekly",
-    "title_cn": "iOS 周报：老司机技术 iOS 资讯合集",
-    "summary_cn": "一份持续更新的 iOS 开发周报合集，收录技术文章、工具和 WWDC 内参，可邮件或 RSS 订阅。",
-    "audience": "iOS 开发者",
-    "difficulty": "直接下载使用",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 4993,
-    "language": "JavaScript"
   },
   {
     "full_name": "gayanvoice/top-github-users",
     "slug": "gayanvoice--top-github-users",
-    "title_cn": "Top GitHub Users：各国 GitHub 活跃用户排行榜",
-    "summary_cn": "一份按国家和城市整理的 GitHub 活跃用户榜单合集，可查自己排名，也能生成排名徽章放到主页。",
-    "audience": "想了解或展示 GitHub 排名的用户",
+    "title_cn": "Top GitHub Users：按国家查看 GitHub 活跃用户排行榜",
+    "summary_cn": "一份按国家和城市整理的 GitHub 活跃用户榜单合集，收录 138 个国家、674 个城市，可查自己排名并复制徽章贴到主页。",
+    "audience": "想了解 GitHub 排名或给主页加徽章的开发者",
     "difficulty": "直接下载使用",
     "category": "collections",
     "category_name": "资源清单与合集",
     "stars": 4991,
     "language": ""
+  },
+  {
+    "full_name": "darrenhinde/OpenAgentsControl",
+    "slug": "darrenhinde--OpenAgentsControl",
+    "title_cn": "OpenAgentsControl：按你的代码风格生成代码的 AI 代理框架",
+    "summary_cn": "让 AI 先学你的编码规范再写代码，执行前需你批准，适合团队统一代码风格。",
+    "audience": "使用 OpenCode 的开发者与团队",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 4991,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "cia-foundation/TempleOS",
+    "slug": "cia-foundation--TempleOS",
+    "title_cn": "TempleOS：一个 64 位开源操作系统的最终快照",
+    "summary_cn": "这是 TempleOS 操作系统的最终镜像，需要刻录光盘或挂载 ISO 到虚拟机启动，用其自带的 HolyC 编译器编译源码，属于技术实验项目。",
+    "audience": "操作系统爱好者与研究者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "category_name": "游戏与娱乐",
+    "stars": 4991,
+    "language": "HolyC"
   },
   {
     "full_name": "Trinea/android-common",
@@ -4896,18 +5016,6 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "cia-foundation/TempleOS",
-    "slug": "cia-foundation--TempleOS",
-    "title_cn": "TempleOS：一个 64 位开源操作系统的最终快照",
-    "summary_cn": "这是 TempleOS 操作系统的最终镜像，需要刻录光盘或挂载 ISO 到虚拟机启动，用其自带的 HolyC 编译器编译源码，属于技术实验项目。",
-    "audience": "操作系统爱好者与研究者",
-    "difficulty": "需要懂技术",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 4990,
-    "language": "HolyC"
-  },
-  {
     "full_name": "triwinds/ns-emu-tools",
     "slug": "triwinds--ns-emu-tools",
     "title_cn": "ns-emu-tools：NS 模拟器安装与更新桌面工具",
@@ -4920,18 +5028,6 @@
     "language": "Rust"
   },
   {
-    "full_name": "bitsadmin/wesng",
-    "slug": "bitsadmin--wesng",
-    "title_cn": "WES-NG：Windows 漏洞与补丁检查工具",
-    "summary_cn": "根据 Windows 系统信息列出系统可能存在的漏洞和缺失补丁，并提示是否有可用利用代码，供安全人员排查。",
-    "audience": "安全测试人员、系统管理员",
-    "difficulty": "需要懂技术",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 4989,
-    "language": "Python"
-  },
-  {
     "full_name": "PKUFlyingPig/Self-learning-Computer-Science",
     "slug": "PKUFlyingPig--Self-learning-Computer-Science",
     "title_cn": "计算机自学路线：名校公开课资源合集",
@@ -4941,6 +5037,30 @@
     "category": "learning",
     "category_name": "学习成长",
     "stars": 4989,
+    "language": ""
+  },
+  {
+    "full_name": "Bodmer/TFT_eSPI",
+    "slug": "Bodmer--TFT_eSPI",
+    "title_cn": "TFT_eSPI：单片机驱动 TFT 彩屏的库",
+    "summary_cn": "给 Arduino 和 PlatformIO 用的屏幕驱动库，让 ESP32、树莓派 Pico 等开发板点亮小彩屏并画图写字。",
+    "audience": "玩单片机和电子制作的爱好者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4989,
+    "language": "C"
+  },
+  {
+    "full_name": "may215/awesome-termux-hacking",
+    "slug": "may215--awesome-termux-hacking",
+    "title_cn": "awesome-termux-hacking：Termux 黑客工具清单",
+    "summary_cn": "一份在安卓 Termux 上可用的渗透测试与安全工具清单合集，收录信息收集、WiFi 安全、漏洞查找等各类工具链接。",
+    "audience": "对网络安全和渗透测试感兴趣的人",
+    "difficulty": "需要懂技术",
+    "category": "collections",
+    "category_name": "资源清单与合集",
+    "stars": 4988,
     "language": ""
   },
   {
@@ -4956,40 +5076,16 @@
     "language": "Swift"
   },
   {
-    "full_name": "Bodmer/TFT_eSPI",
-    "slug": "Bodmer--TFT_eSPI",
-    "title_cn": "TFT_eSPI：单片机驱动 TFT 彩屏的库",
-    "summary_cn": "给 Arduino 和 PlatformIO 用的屏幕驱动库，让 ESP32、树莓派 Pico 等开发板点亮小彩屏并画图写字。",
-    "audience": "玩单片机和电子制作的爱好者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4988,
-    "language": "C"
-  },
-  {
-    "full_name": "may215/awesome-termux-hacking",
-    "slug": "may215--awesome-termux-hacking",
-    "title_cn": "awesome-termux-hacking：Termux 黑客工具清单",
-    "summary_cn": "一份在安卓 Termux 上可用的渗透测试与安全工具清单合集，收录信息收集、WiFi 安全、漏洞查找等各类工具链接。",
-    "audience": "对网络安全和渗透测试感兴趣的人",
-    "difficulty": "需要懂技术",
-    "category": "collections",
-    "category_name": "资源清单与合集",
-    "stars": 4987,
-    "language": ""
-  },
-  {
-    "full_name": "jorgebastida/awslogs",
-    "slug": "jorgebastida--awslogs",
-    "title_cn": "awslogs：命令行查询 AWS CloudWatch 日志",
-    "summary_cn": "在命令行里按时间范围查询 AWS 云日志，可跨多个日志流汇总并用 grep 过滤，适合排查线上问题。",
-    "audience": "使用 AWS 的运维和开发人员",
+    "full_name": "apache/dubbo-go",
+    "slug": "apache--dubbo-go",
+    "title_cn": "Dubbo-go：Go 语言微服务框架",
+    "summary_cn": "用 Go 语言搭建微服务的高性能 RPC 框架，支持服务发现、负载均衡和多种通信协议。",
+    "audience": "后端开发者、架构师",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
     "stars": 4987,
-    "language": "Python"
+    "language": "Go"
   },
   {
     "full_name": "alexwolfe/Buttons",
@@ -5002,18 +5098,6 @@
     "category_name": "开发者基础设施",
     "stars": 4987,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "NuvioMedia/NuvioMobile",
-    "slug": "NuvioMedia--NuvioMobile",
-    "title_cn": "Nuvio：手机、电脑和电视上的开源媒体库应用",
-    "summary_cn": "把你自己提供的片源整理成带海报、评分、字幕的媒体库，并在手机、桌面和电视上同步观看进度。",
-    "audience": "想自建影视库的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "media",
-    "category_name": "影音与下载",
-    "stars": 4987,
-    "language": "Kotlin"
   },
   {
     "full_name": "ElasticHQ/elasticsearch-HQ",
@@ -5036,7 +5120,19 @@
     "difficulty": "需要懂技术",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 4985,
+    "stars": 4986,
+    "language": "Python"
+  },
+  {
+    "full_name": "jorgebastida/awslogs",
+    "slug": "jorgebastida--awslogs",
+    "title_cn": "awslogs：命令行查询 AWS CloudWatch 日志",
+    "summary_cn": "在命令行里按时间范围查询 AWS 云日志，可跨多个日志流汇总并用 grep 过滤，适合排查线上问题。",
+    "audience": "使用 AWS 的运维和开发人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4986,
     "language": "Python"
   },
   {
@@ -5048,7 +5144,7 @@
     "difficulty": "需要懂技术",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 4985,
+    "stars": 4986,
     "language": "Rust"
   },
   {
@@ -5060,8 +5156,20 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 4985,
+    "stars": 4986,
     "language": "C#"
+  },
+  {
+    "full_name": "nexu-io/html-video",
+    "slug": "nexu-io--html-video",
+    "title_cn": "html-video：让 AI 把 HTML 变成 MP4 视频",
+    "summary_cn": "用本地 AI 编程助手描述需求或粘贴文章链接，就能生成带动画的 HTML 视频并渲染成 MP4，内置 21 个模板，可加 AI 配乐。",
+    "audience": "想做视频但不想学剪辑的内容创作者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "category_name": "AI 创作",
+    "stars": 4985,
+    "language": "HTML"
   },
   {
     "full_name": "aterrien/jQuery-Knob",
@@ -5076,28 +5184,16 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "apache/dubbo-go",
-    "slug": "apache--dubbo-go",
-    "title_cn": "Dubbo-go：Go 语言微服务框架",
-    "summary_cn": "用 Go 语言搭建微服务的高性能 RPC 框架，支持服务发现、负载均衡和多种通信协议。",
-    "audience": "后端开发者、架构师",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
+    "full_name": "andrewekhalel/MLQuestions",
+    "slug": "andrewekhalel--MLQuestions",
+    "title_cn": "MLQuestions：机器学习面试题合集",
+    "summary_cn": "这是一份包含69道机器学习面试题与答案的清单，覆盖深度学习、计算机视觉、自然语言处理等主题，适合准备面试的人复习。",
+    "audience": "准备机器学习相关岗位面试的人",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "category_name": "学习成长",
     "stars": 4985,
-    "language": "Go"
-  },
-  {
-    "full_name": "anthropics/claude-plugins-community",
-    "slug": "anthropics--claude-plugins-community",
-    "title_cn": "Claude 社区插件市场：官方审核过的插件清单",
-    "summary_cn": "这是一份社区插件清单，收录经安全扫描审核、可在 Claude Cowork 和 Claude Code 中安装的插件，按说明一条命令即可装。",
-    "audience": "使用 Claude Code 或 Claude Cowork 的用户",
-    "difficulty": "需要简单配置",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 4985,
-    "language": "JavaScript"
+    "language": "Python"
   },
   {
     "full_name": "hashicorp/terraform-provider-azurerm",
@@ -5110,30 +5206,6 @@
     "category_name": "开发者基础设施",
     "stars": 4984,
     "language": "Go"
-  },
-  {
-    "full_name": "andrewekhalel/MLQuestions",
-    "slug": "andrewekhalel--MLQuestions",
-    "title_cn": "MLQuestions：机器学习面试题合集",
-    "summary_cn": "这是一份包含69道机器学习面试题与答案的清单，覆盖深度学习、计算机视觉、自然语言处理等主题，适合准备面试的人复习。",
-    "audience": "准备机器学习相关岗位面试的人",
-    "difficulty": "直接下载使用",
-    "category": "learning",
-    "category_name": "学习成长",
-    "stars": 4984,
-    "language": "Python"
-  },
-  {
-    "full_name": "nexu-io/html-video",
-    "slug": "nexu-io--html-video",
-    "title_cn": "html-video：让 AI 把 HTML 变成 MP4 视频",
-    "summary_cn": "用本地 AI 编程助手描述需求或粘贴文章链接，就能生成带动画的 HTML 视频并渲染成 MP4，内置 21 个模板，可加 AI 配乐。",
-    "audience": "想做视频但不想学剪辑的内容创作者",
-    "difficulty": "需要懂技术",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 4983,
-    "language": "HTML"
   },
   {
     "full_name": "hudson-and-thames/mlfinlab",
@@ -5196,16 +5268,40 @@
     "language": "Go"
   },
   {
-    "full_name": "WooVictory/Ready-For-Tech-Interview",
-    "slug": "WooVictory--Ready-For-Tech-Interview",
-    "title_cn": "Ready-For-Tech-Interview：新人开发者技术面试知识合集",
-    "summary_cn": "这是一份面向初级开发者的技术面试知识合集，整理了算法、数据结构、操作系统、网络、数据库和 Java 等主题，适合系统复习。",
-    "audience": "准备技术面试的初级开发者",
-    "difficulty": "直接下载使用",
-    "category": "learning",
-    "category_name": "学习成长",
+    "full_name": "deuxfleurs-org/garage",
+    "slug": "deuxfleurs-org--garage",
+    "title_cn": "Garage：适合自建的小规模分布式对象存储",
+    "summary_cn": "一个兼容 S3 的开源对象存储服务，适合在几台不同地点的服务器上自建，数据自动复制，部分机器掉线也能继续用。",
+    "audience": "自建网盘或存储服务的技术用户",
+    "difficulty": "需要懂技术",
+    "category": "selfhost",
+    "category_name": "自建服务与私有云",
     "stars": 4982,
-    "language": ""
+    "language": "Rust"
+  },
+  {
+    "full_name": "anthropics/claude-plugins-community",
+    "slug": "anthropics--claude-plugins-community",
+    "title_cn": "Claude 社区插件市场：官方审核过的插件清单",
+    "summary_cn": "这是一份社区插件清单，收录经安全扫描审核、可在 Claude Cowork 和 Claude Code 中安装的插件，按说明一条命令即可装。",
+    "audience": "使用 Claude Code 或 Claude Cowork 的用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
+    "stars": 4982,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "obsidianmd/pele",
+    "slug": "obsidianmd--pele",
+    "title_cn": "Pele：快速渲染Mermaid图表的工具",
+    "summary_cn": "这是一个能把Mermaid文本图表快速转换成SVG图片的JavaScript库，适合开发者在网页或应用里嵌入图表。",
+    "audience": "前端开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4981,
+    "language": "TypeScript"
   },
   {
     "full_name": "googlemaps/google-maps-services-python",
@@ -5220,18 +5316,6 @@
     "language": "Python"
   },
   {
-    "full_name": "go-mysql-org/go-mysql",
-    "slug": "go-mysql-org--go-mysql",
-    "title_cn": "go-mysql：用 Go 处理 MySQL 协议与复制的工具集",
-    "summary_cn": "给 Go 开发者用的 MySQL 工具库，可处理 MySQL 网络协议和 binlog 复制，还提供简易客户端、模拟服务端和类似 mysqldump 的命令行工",
-    "audience": "使用 Go 的后端开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4981,
-    "language": "Go"
-  },
-  {
     "full_name": "felixge/node-style-guide",
     "slug": "felixge--node-style-guide",
     "title_cn": "Node.js 代码风格指南：写法规范参考",
@@ -5244,40 +5328,40 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "dmtrKovalenko/fframes",
-    "slug": "dmtrKovalenko--fframes",
-    "title_cn": "fframes：用代码快速渲染视频的框架",
-    "summary_cn": "用代码描述画面来生成视频，渲染速度很快，适合让 AI 帮你写代码做动效视频并实时预览。",
-    "audience": "做程序化视频的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-create",
-    "category_name": "AI 创作",
+    "full_name": "WooVictory/Ready-For-Tech-Interview",
+    "slug": "WooVictory--Ready-For-Tech-Interview",
+    "title_cn": "Ready-For-Tech-Interview：新人开发者技术面试知识合集",
+    "summary_cn": "这是一份面向初级开发者的技术面试知识合集，整理了算法、数据结构、操作系统、网络、数据库和 Java 等主题，适合系统复习。",
+    "audience": "准备技术面试的初级开发者",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "category_name": "学习成长",
     "stars": 4981,
-    "language": "Rust"
+    "language": ""
   },
   {
-    "full_name": "obsidianmd/pele",
-    "slug": "obsidianmd--pele",
-    "title_cn": "Pele：快速渲染Mermaid图表的工具",
-    "summary_cn": "这是一个能把Mermaid文本图表快速转换成SVG图片的JavaScript库，适合开发者在网页或应用里嵌入图表。",
-    "audience": "前端开发者",
+    "full_name": "xiaobaigroup/ClashBox",
+    "slug": "xiaobaigroup--ClashBox",
+    "title_cn": "ClashBox：鸿蒙NEXT的代理客户端",
+    "summary_cn": "这是一个在鸿蒙NEXT系统上使用的代理软件，基于Mihomo内核，帮助用户管理网络代理连接。",
+    "audience": "鸿蒙NEXT用户",
+    "difficulty": "需要简单配置",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 4980,
+    "language": ""
+  },
+  {
+    "full_name": "go-mysql-org/go-mysql",
+    "slug": "go-mysql-org--go-mysql",
+    "title_cn": "go-mysql：用 Go 处理 MySQL 协议与复制的工具集",
+    "summary_cn": "给 Go 开发者用的 MySQL 工具库，可处理 MySQL 网络协议和 binlog 复制，还提供简易客户端、模拟服务端和类似 mysqldump 的命令行工",
+    "audience": "使用 Go 的后端开发者",
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
     "stars": 4980,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "mbleigh/acts-as-taggable-on",
-    "slug": "mbleigh--acts-as-taggable-on",
-    "title_cn": "ActsAsTaggableOn：Rails 标签插件",
-    "summary_cn": "给 Ruby on Rails 网站加标签功能，支持多种标签分类、标签云和标签归属。",
-    "audience": "Rails 开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4980,
-    "language": "Ruby"
+    "language": "Go"
   },
   {
     "full_name": "cssnano/cssnano",
@@ -5316,18 +5400,6 @@
     "language": "Shell"
   },
   {
-    "full_name": "Chlumsky/msdfgen",
-    "slug": "Chlumsky--msdfgen",
-    "title_cn": "msdfgen：多通道距离场生成器",
-    "summary_cn": "这是一个生成多通道有向距离场的工具，用于在实时图形中高质量地渲染字体和矢量形状，适合图形开发者使用。",
-    "audience": "图形开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4980,
-    "language": "C++"
-  },
-  {
     "full_name": "yanx27/Pointnet_Pointnet2_pytorch",
     "slug": "yanx27--Pointnet_Pointnet2_pytorch",
     "title_cn": "PointNet 复现：点云分类与分割模型",
@@ -5340,6 +5412,30 @@
     "language": "Python"
   },
   {
+    "full_name": "quoid/userscripts",
+    "slug": "quoid--userscripts",
+    "title_cn": "Userscripts：Safari 用户脚本管理器",
+    "summary_cn": "在 iPhone、iPad 和 Mac 的 Safari 上安装和管理用户脚本，给网页加自定义功能，开源且可自己写脚本。",
+    "audience": "用 Safari 想给网页加小功能的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "productivity",
+    "category_name": "效率与自动化",
+    "stars": 4979,
+    "language": "Swift"
+  },
+  {
+    "full_name": "mbleigh/acts-as-taggable-on",
+    "slug": "mbleigh--acts-as-taggable-on",
+    "title_cn": "ActsAsTaggableOn：Rails 标签插件",
+    "summary_cn": "给 Ruby on Rails 网站加标签功能，支持多种标签分类、标签云和标签归属。",
+    "audience": "Rails 开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4979,
+    "language": "Ruby"
+  },
+  {
     "full_name": "bitpay/bitcore",
     "slug": "bitpay--bitcore",
     "title_cn": "bitcore：比特币与区块链应用的全栈工具集",
@@ -5350,6 +5446,18 @@
     "category_name": "开发者基础设施",
     "stars": 4979,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "Chlumsky/msdfgen",
+    "slug": "Chlumsky--msdfgen",
+    "title_cn": "msdfgen：多通道距离场生成器",
+    "summary_cn": "这是一个生成多通道有向距离场的工具，用于在实时图形中高质量地渲染字体和矢量形状，适合图形开发者使用。",
+    "audience": "图形开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4979,
+    "language": "C++"
   },
   {
     "full_name": "xiaolin3303/wx-charts",
@@ -5388,16 +5496,16 @@
     "language": ""
   },
   {
-    "full_name": "quoid/userscripts",
-    "slug": "quoid--userscripts",
-    "title_cn": "Userscripts：Safari 用户脚本管理器",
-    "summary_cn": "在 iPhone、iPad 和 Mac 的 Safari 上安装和管理用户脚本，给网页加自定义功能，开源且可自己写脚本。",
-    "audience": "用 Safari 想给网页加小功能的普通用户",
-    "difficulty": "需要简单配置",
-    "category": "productivity",
-    "category_name": "效率与自动化",
+    "full_name": "muzei/muzei",
+    "slug": "muzei--muzei",
+    "title_cn": "Muzei：每日艺术动态壁纸",
+    "summary_cn": "一款 Android 动态壁纸应用，每天自动更换世界名画，并模糊背景突出图标；也可轮播自己的照片。",
+    "audience": "普通用户",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
     "stars": 4978,
-    "language": "Swift"
+    "language": "Kotlin"
   },
   {
     "full_name": "microsoft/tsdoc",
@@ -5436,18 +5544,6 @@
     "language": "Java"
   },
   {
-    "full_name": "deuxfleurs-org/garage",
-    "slug": "deuxfleurs-org--garage",
-    "title_cn": "Garage：适合自建的小规模分布式对象存储",
-    "summary_cn": "一个兼容 S3 的开源对象存储服务，适合在几台不同地点的服务器上自建，数据自动复制，部分机器掉线也能继续用。",
-    "audience": "自建网盘或存储服务的技术用户",
-    "difficulty": "需要懂技术",
-    "category": "selfhost",
-    "category_name": "自建服务与私有云",
-    "stars": 4977,
-    "language": "Rust"
-  },
-  {
     "full_name": "apple/swift-protobuf",
     "slug": "apple--swift-protobuf",
     "title_cn": "swift-protobuf：Swift 的 protobuf 支持",
@@ -5460,30 +5556,6 @@
     "language": "Swift"
   },
   {
-    "full_name": "protobuf-net/protobuf-net",
-    "slug": "protobuf-net--protobuf-net",
-    "title_cn": "protobuf-net：.NET 的数据序列化库",
-    "summary_cn": "给 .NET 开发者用的数据序列化工具，把程序里的对象转成紧凑的二进制格式保存或传输，用法接近常见的 .NET 序列化方式。",
-    "audience": "使用 .NET 写程序的开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4976,
-    "language": "C#"
-  },
-  {
-    "full_name": "muzei/muzei",
-    "slug": "muzei--muzei",
-    "title_cn": "Muzei：每日艺术动态壁纸",
-    "summary_cn": "一款 Android 动态壁纸应用，每天自动更换世界名画，并模糊背景突出图标；也可轮播自己的照片。",
-    "audience": "普通用户",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 4976,
-    "language": "Kotlin"
-  },
-  {
     "full_name": "xinliangnote/Go",
     "slug": "xinliangnote--Go",
     "title_cn": "Go：Go 语言入门学习笔记",
@@ -5492,7 +5564,19 @@
     "difficulty": "需要懂技术",
     "category": "learning",
     "category_name": "学习成长",
-    "stars": 4975,
+    "stars": 4976,
+    "language": "Go"
+  },
+  {
+    "full_name": "goravel/goravel",
+    "slug": "goravel--goravel",
+    "title_cn": "Goravel：Go语言的Web开发框架",
+    "summary_cn": "这是一个类似Laravel风格的Go语言Web框架，提供开发网站所需的各种功能，适合Go开发者快速搭建应用。",
+    "audience": "Go开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4976,
     "language": "Go"
   },
   {
@@ -5532,30 +5616,6 @@
     "language": "JavaScript"
   },
   {
-    "full_name": "coreui/coreui-free-react-admin-template",
-    "slug": "coreui--coreui-free-react-admin-template",
-    "title_cn": "CoreUI React 管理模板：免费后台面板模板",
-    "summary_cn": "一个免费的 React 管理后台模板，提供现成的界面组件和布局，帮助开发者快速搭建管理面板。",
-    "audience": "前端开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4975,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "xiaobaigroup/ClashBox",
-    "slug": "xiaobaigroup--ClashBox",
-    "title_cn": "ClashBox：鸿蒙NEXT的代理客户端",
-    "summary_cn": "这是一个在鸿蒙NEXT系统上使用的代理软件，基于Mihomo内核，帮助用户管理网络代理连接。",
-    "audience": "鸿蒙NEXT用户",
-    "difficulty": "需要简单配置",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 4974,
-    "language": ""
-  },
-  {
     "full_name": "github/explore",
     "slug": "github--explore",
     "title_cn": "GitHub Explore：社区精选话题与合集页",
@@ -5568,6 +5628,42 @@
     "language": "Ruby"
   },
   {
+    "full_name": "coreui/coreui-free-react-admin-template",
+    "slug": "coreui--coreui-free-react-admin-template",
+    "title_cn": "CoreUI React 管理模板：免费后台面板模板",
+    "summary_cn": "一个免费的 React 管理后台模板，提供现成的界面组件和布局，帮助开发者快速搭建管理面板。",
+    "audience": "前端开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4974,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "protobuf-net/protobuf-net",
+    "slug": "protobuf-net--protobuf-net",
+    "title_cn": "protobuf-net：.NET 的数据序列化库",
+    "summary_cn": "给 .NET 开发者用的数据序列化工具，把程序里的对象转成紧凑的二进制格式保存或传输，用法接近常见的 .NET 序列化方式。",
+    "audience": "使用 .NET 写程序的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4973,
+    "language": "C#"
+  },
+  {
+    "full_name": "orailnoor/DroidDesk",
+    "slug": "orailnoor--DroidDesk",
+    "title_cn": "DroidDesk：把安卓手机变成Linux桌面",
+    "summary_cn": "这个项目能让你在安卓手机上运行完整的Linux桌面环境，连接显示器后就能当电脑用，可以运行VS Code、LibreOffice等软件。",
+    "audience": "想在手机上体验Linux桌面的用户",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 4973,
+    "language": "Kotlin"
+  },
+  {
     "full_name": "boxyhq/saas-starter-kit",
     "slug": "boxyhq--saas-starter-kit",
     "title_cn": "SaaS Starter Kit：企业级 Next.js 启动套件",
@@ -5578,6 +5674,18 @@
     "category_name": "开发者基础设施",
     "stars": 4973,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "airbnb/lottie",
+    "slug": "airbnb--lottie",
+    "title_cn": "Lottie：动画文档与播放库索引",
+    "summary_cn": "这是 Lottie 动画格式的官方文档仓库，说明如何在各平台播放 After Effects 导出的动画，并列出各语言库链接。",
+    "audience": "做 App 或网页动画的设计师和开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "category_name": "开发者基础设施",
+    "stars": 4973,
+    "language": "HTML"
   },
   {
     "full_name": "openexchangerates/accounting.js",
@@ -5604,18 +5712,6 @@
     "language": "Objective-C"
   },
   {
-    "full_name": "airbnb/lottie",
-    "slug": "airbnb--lottie",
-    "title_cn": "Lottie：动画文档与播放库索引",
-    "summary_cn": "这是 Lottie 动画格式的官方文档仓库，说明如何在各平台播放 After Effects 导出的动画，并列出各语言库链接。",
-    "audience": "做 App 或网页动画的设计师和开发者",
-    "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
-    "stars": 4972,
-    "language": "HTML"
-  },
-  {
     "full_name": "vuejs/v2.vuejs.org",
     "slug": "vuejs--v2.vuejs.org",
     "title_cn": "Vue 2 文档：官方文档仓库",
@@ -5640,18 +5736,6 @@
     "language": "Java"
   },
   {
-    "full_name": "orailnoor/DroidDesk",
-    "slug": "orailnoor--DroidDesk",
-    "title_cn": "DroidDesk：把安卓手机变成Linux桌面",
-    "summary_cn": "这个项目能让你在安卓手机上运行完整的Linux桌面环境，连接显示器后就能当电脑用，可以运行VS Code、LibreOffice等软件。",
-    "audience": "想在手机上体验Linux桌面的用户",
-    "difficulty": "需要懂技术",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 4971,
-    "language": "Kotlin"
-  },
-  {
     "full_name": "paolo-projects/auto-unlocker",
     "slug": "paolo-projects--auto-unlocker",
     "title_cn": "Auto-Unlocker：VMware macOS 解锁工具",
@@ -5660,7 +5744,7 @@
     "difficulty": "需要简单配置",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 4970,
+    "stars": 4971,
     "language": "C++"
   },
   {
@@ -5676,16 +5760,16 @@
     "language": "TypeScript"
   },
   {
-    "full_name": "goravel/goravel",
-    "slug": "goravel--goravel",
-    "title_cn": "Goravel：Go语言的Web开发框架",
-    "summary_cn": "这是一个类似Laravel风格的Go语言Web框架，提供开发网站所需的各种功能，适合Go开发者快速搭建应用。",
-    "audience": "Go开发者",
+    "full_name": "anonaddy/anonaddy",
+    "slug": "anonaddy--anonaddy",
+    "title_cn": "addy.io：匿名邮件转发服务源码",
+    "summary_cn": "自建匿名邮箱别名服务，注册网站时用别名收信再转发到真实邮箱，支持自有域名和 PGP 加密。",
+    "audience": "重视邮箱隐私、愿意自己搭服务的人",
     "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
+    "category": "privacy",
+    "category_name": "隐私与安全",
     "stars": 4970,
-    "language": "Go"
+    "language": "PHP"
   },
   {
     "full_name": "Tencent/tmagic-editor",
@@ -5708,20 +5792,8 @@
     "difficulty": "需要懂技术",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 4970,
-    "language": "C#"
-  },
-  {
-    "full_name": "anonaddy/anonaddy",
-    "slug": "anonaddy--anonaddy",
-    "title_cn": "addy.io：匿名邮件转发服务源码",
-    "summary_cn": "自建匿名邮箱别名服务，注册网站时用别名收信再转发到真实邮箱，支持自有域名和 PGP 加密。",
-    "audience": "重视邮箱隐私、愿意自己搭服务的人",
-    "difficulty": "需要懂技术",
-    "category": "privacy",
-    "category_name": "隐私与安全",
     "stars": 4969,
-    "language": "PHP"
+    "language": "C#"
   },
   {
     "full_name": "shibing624/text2vec",
@@ -5760,6 +5832,18 @@
     "language": "Swift"
   },
   {
+    "full_name": "its-a-feature/Mythic",
+    "slug": "its-a-feature--Mythic",
+    "title_cn": "Mythic：红队协作渗透测试框架",
+    "summary_cn": "这是一个用于红队协作的跨平台渗透测试框架，提供Web界面管理攻击载荷和C2配置，适合安全专业人员使用。",
+    "audience": "安全研究人员和红队成员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "category_name": "隐私与安全",
+    "stars": 4966,
+    "language": "JavaScript"
+  },
+  {
     "full_name": "DingMouRen/LayoutManagerGroup",
     "slug": "DingMouRen--LayoutManagerGroup",
     "title_cn": "LayoutManagerGroup：安卓列表布局样式合集",
@@ -5770,18 +5854,6 @@
     "category_name": "开发者基础设施",
     "stars": 4966,
     "language": "Java"
-  },
-  {
-    "full_name": "its-a-feature/Mythic",
-    "slug": "its-a-feature--Mythic",
-    "title_cn": "Mythic：红队协作渗透测试框架",
-    "summary_cn": "这是一个用于红队协作的跨平台渗透测试框架，提供Web界面管理攻击载荷和C2配置，适合安全专业人员使用。",
-    "audience": "安全研究人员和红队成员",
-    "difficulty": "需要懂技术",
-    "category": "privacy",
-    "category_name": "隐私与安全",
-    "stars": 4965,
-    "language": "JavaScript"
   },
   {
     "full_name": "Nukem9/dlssg-to-fsr3",
@@ -5796,16 +5868,40 @@
     "language": "C++"
   },
   {
-    "full_name": "apache/age",
-    "slug": "apache--age",
-    "title_cn": "Apache AGE：给 PostgreSQL 加上图数据库能力",
-    "summary_cn": "在已有的 PostgreSQL 数据库上直接做图数据查询和分析，用 openCypher 写复杂关系查询，不用另建一套图数据库。",
-    "audience": "数据库管理员、后端开发者",
+    "full_name": "akinomyoga/ble.sh",
+    "slug": "akinomyoga--ble.sh",
+    "title_cn": "ble.sh：给 Bash 命令行加上高亮和自动补全",
+    "summary_cn": "一个纯 Bash 写的命令行编辑器，替换默认输入方式，让终端里打字有语法高亮、自动建议和 vim 模式。",
+    "audience": "经常使用 Linux 命令行的用户",
     "difficulty": "需要懂技术",
-    "category": "developer",
-    "category_name": "开发者基础设施",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 4964,
+    "language": "Shell"
+  },
+  {
+    "full_name": "Kodezi/Chronos",
+    "slug": "Kodezi--Chronos",
+    "title_cn": "Kodezi Chronos：专注自动调试的代码大模型研究仓库",
+    "summary_cn": "这是调试专用代码模型的研究论文与评测结果仓库，模型本身需付费申请，仓库里没有可直接使用的软件。",
+    "audience": "关注 AI 编程与代码修复的研究者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "category_name": "AI 编程与 Agent",
     "stars": 4963,
-    "language": "C"
+    "language": "Java"
+  },
+  {
+    "full_name": "CachyOS/linux-cachyos",
+    "slug": "CachyOS--linux-cachyos",
+    "title_cn": "CachyOS Linux Kernels：为性能优化的 Arch 内核合集",
+    "summary_cn": "面向 Arch Linux 用户的一组优化内核，提供多种 CPU 调度器和编译优化，可让系统响应和游戏表现更好。",
+    "audience": "使用 Arch Linux 并想调优性能的用户",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "category_name": "系统与桌面美化",
+    "stars": 4963,
+    "language": "Shell"
   },
   {
     "full_name": "Agenta-AI/agenta",
@@ -5852,7 +5948,7 @@
     "difficulty": "需要懂技术",
     "category": "productivity",
     "category_name": "效率与自动化",
-    "stars": 4899,
+    "stars": 4939,
     "language": "JavaScript"
   },
   {
@@ -5864,19 +5960,19 @@
     "difficulty": "需要懂技术",
     "category": "developer",
     "category_name": "开发者基础设施",
-    "stars": 4812,
+    "stars": 4863,
     "language": "Swift"
   },
   {
     "full_name": "WhiteBr1ck/agy-powertools",
     "slug": "WhiteBr1ck--agy-powertools",
-    "title_cn": "Agy Powertools：Antigravity 界面增强插件",
-    "summary_cn": "给 Antigravity 编程工具加中文界面、上下文和用量统计、会话分支、多账号切换等增强，不改动原客户端文件。",
-    "audience": "使用 Antigravity 编程工具的开发者",
+    "title_cn": "Agy Powertools：Antigravity 编辑器的界面增强插件",
+    "summary_cn": "给 Antigravity 2.0 加中文界面、紧凑排版、上下文与用量统计、会话分支和多账号切换等增强功能。",
+    "audience": "使用 Antigravity 编辑器的开发者",
     "difficulty": "需要简单配置",
     "category": "ai-coding",
     "category_name": "AI 编程与 Agent",
-    "stars": 4560,
+    "stars": 4674,
     "language": "JavaScript"
   },
   {
@@ -5888,115 +5984,19 @@
     "difficulty": "需要简单配置",
     "category": "privacy",
     "category_name": "隐私与安全",
-    "stars": 4460,
+    "stars": 4591,
     "language": "Python"
   },
   {
     "full_name": "RMvdesi/obsidian-prism",
     "slug": "RMvdesi--obsidian-prism",
-    "title_cn": "Obsidian Prism：Antigravity 的界面美化套件",
-    "summary_cn": "给 Google Antigravity 换四套深浅主题、加动画和像素小宠物等界面装饰，属于桌面美化类工具。",
-    "audience": "使用 Antigravity 并想美化界面的人",
+    "title_cn": "Obsidian Prism：Antigravity 的界面主题美化套件",
+    "summary_cn": "为 Google Antigravity 提供四套深浅主题、模型选择器、上下文显示和像素小宠物等界面美化选项。",
+    "audience": "想美化 Antigravity 界面的用户",
     "difficulty": "需要简单配置",
     "category": "desktop",
     "category_name": "系统与桌面美化",
-    "stars": 4451,
+    "stars": 4536,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "tangerineturtle1/NX2navi",
-    "slug": "tangerineturtle1--NX2navi",
-    "title_cn": "NX2navi：把《塞尔达传说 时之笛》重编译到 Windows",
-    "summary_cn": "将 Switch 版《塞尔达传说 时之笛》静态重编译为 Windows 原生程序，支持高帧率、宽屏和画质增强；需自备合法游戏文件。项目已并入 Triforce。",
-    "audience": "拥有正版游戏文件、想在高配 PC 上玩的玩家",
-    "difficulty": "需要懂技术",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 4351,
-    "language": "C"
-  },
-  {
-    "full_name": "jhaizhou-ops/S2Arm",
-    "slug": "jhaizhou-ops--S2Arm",
-    "title_cn": "S2Arm：在 iPhone、iPad 和 Mac 上原生运行自己的 Switch 游戏",
-    "summary_cn": "把你自己拥有的 Switch 游戏重编译成 ARM64 原生应用，在 iPhone、iPad 或 Mac 上直接运行，支持快照存档和多设备导入。",
-    "audience": "拥有正版 Switch 游戏、想在苹果设备上游玩的玩家",
-    "difficulty": "需要简单配置",
-    "category": "games",
-    "category_name": "游戏与娱乐",
-    "stars": 4315,
-    "language": "C#"
-  },
-  {
-    "full_name": "FrigadeHQ/yogurt",
-    "slug": "FrigadeHQ--yogurt",
-    "title_cn": "Yogurt：本地运行的 AI 会议笔记",
-    "summary_cn": "在电脑上录制会议音频并转写、总结，不需要会议机器人，音频和 AI 处理都留在本机。",
-    "audience": "经常开线上会议、在意隐私的人",
-    "difficulty": "直接下载使用",
-    "category": "office-tools",
-    "category_name": "办公小工具",
-    "stars": 4179,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "slug": "DeadInternetStudios--100x-engineer-skill",
-    "title_cn": "100x Engineer Skill：让 AI 写出可验证的代码",
-    "summary_cn": "一个给 AI 编程助手用的技能，把提示词变成经过形式化验证、可直接上线的代码。",
-    "audience": "使用 Cursor、Claude Code 等 AI 编程工具的开发者",
-    "difficulty": "需要懂技术",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 4151,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "INK-Q/agy-fast",
-    "slug": "INK-Q--agy-fast",
-    "title_cn": "agy-fast：Antigravity 加速插件",
-    "summary_cn": "给 Google Antigravity 编程工具用的本地插件，通过合并搜索和批量操作减少对话轮次、Token 消耗和上传流量。",
-    "audience": "使用 Google Antigravity 的开发者",
-    "difficulty": "需要简单配置",
-    "category": "ai-coding",
-    "category_name": "AI 编程与 Agent",
-    "stars": 3883,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "jamesondh/chimera-vocal-synth",
-    "slug": "jamesondh--chimera-vocal-synth",
-    "title_cn": "Chimera：浏览器里的物理建模人声合成器",
-    "summary_cn": "在浏览器中通过模拟人体发声器官来合成人声，可以说话、唱歌、打节拍，还能导出演唱视频。",
-    "audience": "做音乐、配音或语音实验的创作者",
-    "difficulty": "需要简单配置",
-    "category": "ai-create",
-    "category_name": "AI 创作",
-    "stars": 3799,
-    "language": "Rust"
-  },
-  {
-    "full_name": "Koimsurai/Arke",
-    "slug": "Koimsurai--Arke",
-    "title_cn": "Arke：不会卡死的 Windows 文件管理器",
-    "summary_cn": "Windows 上的文件管理器替代品，浏览大文件夹或断网共享盘时不卡界面，支持标签页、双栏对比和秒级文件名搜索。",
-    "audience": "Windows 10/11 用户、经常整理大量文件的人",
-    "difficulty": "直接下载使用",
-    "category": "desktop",
-    "category_name": "系统与桌面美化",
-    "stars": 3639,
-    "language": "Rust"
-  },
-  {
-    "full_name": "ZiChuanLan/freebie-radar",
-    "slug": "ZiChuanLan--freebie-radar",
-    "title_cn": "资源雷达：福利与资讯聚合推送站",
-    "summary_cn": "定时从上百个源采集免费福利、好价、开源项目和新闻，用 AI 过滤假福利并推送到 Telegram。",
-    "audience": "喜欢蹲免费福利、关注资讯的人",
-    "difficulty": "需要懂技术",
-    "category": "productivity",
-    "category_name": "效率与自动化",
-    "stars": 3561,
-    "language": "TypeScript"
   }
 ]
