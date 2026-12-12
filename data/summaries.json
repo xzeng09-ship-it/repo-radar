@@ -1421,10 +1421,10 @@
   },
   "Genymobile/scrcpy": {
     "desc_hash": "0bbf96443abd77159910f976e8b3ce31947dc3e14fac26ff82ec1dcb7658617a",
-    "readme_hash": "b6949487110805af4de0fba391b246fbdbeae10651202d120c0388219a816aa2",
-    "title_cn": "scrcpy：在电脑上显示和控制安卓手机",
-    "summary_cn": "用数据线或无线把安卓手机画面投到电脑，用键盘鼠标操作，还能录屏和传声音，手机无需装 App。",
-    "audience": "需要投屏或远程操作安卓设备的普通用户",
+    "readme_hash": "185140c7313b38c7bc329d05138bcce4675e52e9225c8fb930760ef68129f004",
+    "title_cn": "scrcpy：在电脑上显示并控制安卓手机",
+    "summary_cn": "用 USB 或 Wi-Fi 把安卓手机画面投到电脑，并用键盘鼠标操作，还能录音录像，手机不用装 App。",
+    "audience": "需要在电脑上操作安卓手机的人",
     "difficulty": "需要简单配置",
     "category": "office-tools",
     "secondary_categories": [
@@ -1434,7 +1434,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "desc_hash": "cbf1ccdfb3bcda400e8ae966981cf7d3f097ed5247189ad7de9e2482194ec9b1",
@@ -3776,10 +3776,10 @@
   },
   "erkamyaman/rust-anything": {
     "desc_hash": "991e3a7fe33c8bd775d5928ac4cfacdbe3cd834dc76d6fc27fc24c5f757b247d",
-    "readme_hash": "5a3c11de5a12fffe59a6765b0ad1e3d081f846178528fefa934901787f7154b3",
-    "title_cn": "Rust Anything：把项目逐步改写成 Rust",
-    "summary_cn": "配合 AI 编程助手把现有项目一块块改写成 Rust，并自动比对改写前后行为是否一致。",
-    "audience": "做性能优化的开发者",
+    "readme_hash": "57e3d70c86bef753f2200e3205f88bba03741d4f80ea33ec19e1d445688ad3c2",
+    "title_cn": "Rust Anything：把现有应用逐步改写成 Rust 并验证行为一致",
+    "summary_cn": "配合你的 AI 编程助手，把 TypeScript、Python、Go 等代码逐块改写成 Rust，并自动回放原程序行为，确认改写后结果一致。",
+    "audience": "需要迁移或优化代码的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
@@ -3789,7 +3789,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-10T11:59:57+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "zortos293/Lichii": {
     "desc_hash": "49bf63e81245b6f34421771bdc4debd836adcbae8179fc1e52b2c065471df3c2",
@@ -5980,18 +5980,20 @@
   },
   "gayanvoice/top-github-users": {
     "desc_hash": "8fc116cf2b69ee6010f83c74f3cb8ebf3406b7a39108a3e65f685098add8f33c",
-    "readme_hash": "a6f99dce257567ba0321f5185581bf250a6fd016c3a235727378ca0832cdd1fe",
-    "title_cn": "Top GitHub Users：各国 GitHub 活跃用户榜单",
-    "summary_cn": "一份按国家和城市统计的 GitHub 活跃用户排行榜合集，可查自己的排名并生成徽章。",
+    "readme_hash": "24eee159c22cce88ec2c7011759823ab63e7f2ded7957737192b1b013fa51cb5",
+    "title_cn": "top-github-users：按国家统计的 GitHub 活跃用户榜单",
+    "summary_cn": "这是一份按国家和城市整理的 GitHub 活跃用户排行榜清单，覆盖 138 个国家，可查看排名并生成个人徽章。",
     "audience": "关注 GitHub 排名的开发者",
     "difficulty": "直接下载使用",
     "category": "collections",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "developer"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "Trinea/android-common": {
     "desc_hash": "fb2a5f0afed094841f5306024ae7987c95ba17f12c9104785a8de2530e948607",
@@ -7260,10 +7262,10 @@
   },
   "EL4CTEO/fast-anything": {
     "desc_hash": "faf1a6b6b555e1ae1a7f6bc6a54b23998f4f883c7282f9482c6491af04ea1088",
-    "readme_hash": "789a0b2305cb87684eeeb87239e9c66d04d8675e404d50260d8796f84aed96c9",
-    "title_cn": "fast-anything：只把最慢的那部分改写成 Rust",
-    "summary_cn": "先分析程序哪里最慢，再让你的 AI 编程助手只把那几个函数改写成 Rust，并验证结果一致，从而提速。",
-    "audience": "有性能优化需求、会用 AI 编程助手的开发者",
+    "readme_hash": "91ee4ce0e88d3bb8234d7821685e84fb5dbe7e6e318fc9bfbb6f9c3966e9389c",
+    "title_cn": "fast-anything：只把最慢的那部分代码改写成 Rust",
+    "summary_cn": "先分析出程序里最耗时的几个函数，再让 AI 编程助手只把这些函数改写成 Rust，并验证结果一致后替换。",
+    "audience": "想给程序提速的开发者",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
     "secondary_categories": [
@@ -7273,7 +7275,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-10T11:59:57+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "AFK-surf/xnulinux": {
     "desc_hash": "6a1f4682ef24fe2910a60b10f3e70e9a0411ec3f996c120187623a4006f3ed40",
@@ -7527,20 +7529,18 @@
   },
   "RMvdesi/obsidian-prism": {
     "desc_hash": "9fd4f3c4c67641358e1075f74e5fd667ead84ec9f9f39ebf7a50cd4237844c6a",
-    "readme_hash": "1f0b2b8e51b685e1aae47b4e02b876a450283a0ceb8e11a909fdc7cf887b279b",
-    "title_cn": "Obsidian Prism：给 Google Antigravity 换一套光学风格界面",
-    "summary_cn": "为 Google Antigravity 提供四套明暗主题、右侧可隐藏工具栏、像素小吉祥物和动态壁纸，让界面更好看。",
-    "audience": "使用 Google Antigravity 并想美化界面的用户",
+    "readme_hash": "cf6481f04f310faec6ee20b316297fb7403defcb2d904564d9a4784e54899c49",
+    "title_cn": "Obsidian Prism：给 Google Antigravity 换主题和界面的美化套件",
+    "summary_cn": "为 Google Antigravity 提供四套明暗主题、右侧停靠栏、模型选择器和像素小宠物等界面美化选项。",
+    "audience": "使用 Google Antigravity 的用户",
     "difficulty": "需要简单配置",
     "category": "desktop",
-    "secondary_categories": [
-      "ai-coding"
-    ],
+    "secondary_categories": [],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-09T08:31:02+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "sarpstar/cinecode": {
     "desc_hash": "f76e3be56cf1eb8fcf69f85f9dc2563a47e4ffee43b1df35adf27c253e5b62ab",
@@ -15428,25 +15428,27 @@
   },
   "baidu/Unlimited-SVG": {
     "desc_hash": "80dcab9c78a97907196714f05a28f5ec2421b9b1af6014d7999958b4e3965fa8",
-    "readme_hash": "1894a71307c85f9d6c9baa21c8f073d56abf6c26483f2ed5317a92e4ef15088e",
-    "title_cn": "Unlimited SVG：把图片转成可编辑 SVG",
-    "summary_cn": "百度开源的多模态模型，能把任意图片重绘成结构清晰、可编辑的矢量 SVG 文件。",
-    "audience": "需要矢量图的设计与开发人员",
+    "readme_hash": "10a5eeea66fe113c497fac64b44d30a7070808da36b342dff94963a94dd24263",
+    "title_cn": "Unlimited SVG：把图片转成可编辑 SVG 的模型",
+    "summary_cn": "一个 AI 模型，能把任意图片重绘成结构清晰、可编辑的 SVG 矢量图，复杂大图也能较快生成。",
+    "audience": "做设计、需要矢量素材的技术用户",
     "difficulty": "需要懂技术",
     "category": "ai-create",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "developer"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-08T08:59:21+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "larpcity/larp": {
     "desc_hash": "5833b7b92dfa052e3bb24499d1af7aaa7261c1cd2734002987aad2608098991e",
-    "readme_hash": "c99e4cfa3af37dbe349a818db6743ec056a0ec86751337a4aa2fa842d16f724d",
-    "title_cn": "LarpCity：Xbox 游戏兼容运行层",
-    "summary_cn": "一个兼容层项目，让某款 Xbox Series 游戏能在 Windows 上原生运行，但需要你自己提供游戏文件。",
-    "audience": "折腾游戏兼容的玩家",
+    "readme_hash": "12f638fb5a2862694995dc5df80ab4d751f2d60b40cff7075fd8cbac6c2587a1",
+    "title_cn": "LarpCity：在 Windows 上运行某款 Xbox 游戏的兼容层",
+    "summary_cn": "一个兼容层，让某款 Xbox Series 游戏在 Windows 上原生运行，游戏文件需自备，仓库不含游戏内容。",
+    "audience": "拥有该游戏正版文件、想在 PC 上运行的玩家",
     "difficulty": "需要懂技术",
     "category": "games",
     "secondary_categories": [],
@@ -15454,7 +15456,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "HKUDS/Game-Anything": {
     "desc_hash": "ab41334f0acec14dd6f55f85132af4ee0d8c2437f05bb517cd3db14d9e489de2",
@@ -16604,21 +16606,21 @@
   },
   "galaxy-s10/billd-desk": {
     "desc_hash": "0a743dfb351e3a459668b05d4de6606bf099002ae805766c580d3ffafb2b955f",
-    "readme_hash": "2938b03971026a5e4b5fddfc1d21b4b16f8ffd51b493db1cb7b2b48fb4c896b7",
-    "title_cn": "BilldDesk：开源远程桌面与串流",
-    "summary_cn": "类似 ToDesk 的开源远程桌面工具，支持网页、电脑、安卓互相控制，可传文件、多屏和游戏串流。",
-    "audience": "需要远程控制电脑的用户",
+    "readme_hash": "6dcd0cc4168205eb0a8204fcdcd12fb663b51b15d094e1da35785b8663b7476a",
+    "title_cn": "BilldDesk：开源的跨平台远程桌面与游戏串流",
+    "summary_cn": "用浏览器或客户端远程控制 Windows、macOS、安卓电脑，支持文件传输、多屏群控和游戏串流，可自建服务器。",
+    "audience": "需要远程办公或远程玩游戏的人",
     "difficulty": "需要懂技术",
     "category": "selfhost",
     "secondary_categories": [
       "productivity",
-      "media"
+      "games"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "tobymao/sqlglot": {
     "desc_hash": "4e4dd02e380ca3ae0ab3fc66137f52dd223a98d19dfe7f0738ce082681a0a9bf",
@@ -17204,18 +17206,20 @@
   },
   "pbakaus/impeccable": {
     "desc_hash": "1807e46f985f2a3c3f62a9b0f014d7010e945e466771059024488bdd2b7fb722",
-    "readme_hash": "4d5bee14288d59e4602eb6c331c012d9dd340b0376e585343e94feb4bd5c87ba",
-    "title_cn": "Impeccable：给 AI 编程助手的设计规范",
-    "summary_cn": "装进 AI 编程工具后，用指令让 AI 做的页面更好看，并检查可访问性和常见设计毛病。",
-    "audience": "用 AI 做网页和界面的开发者",
-    "difficulty": "需要懂技术",
+    "readme_hash": "6185a7ba8aab67ced93d814c8b78220959a9dba364f44bb779f51c6b4d6b7562",
+    "title_cn": "Impeccable：给 AI 编程助手加设计审美的技能包",
+    "summary_cn": "给 Claude Code 等 AI 编程工具装一套设计技能，用 critique、audit 等命令检查并改进页面设计。",
+    "audience": "用 AI 编程助手做网页、想提升界面设计的人",
+    "difficulty": "需要简单配置",
     "category": "ai-coding",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "collections"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-10T11:59:57+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "Wan-Video/Wan2.2": {
     "desc_hash": "f42284ac318cb1495e8bf860ed5c9052871b4323add81918651eca9c55bd7506",
@@ -20197,10 +20201,10 @@
   },
   "anomalyco/tear": {
     "desc_hash": "bf8c4807281c6eaed3795457d4757d1c34f379244ce547a74ae36d481d5005ef",
-    "readme_hash": "5212d9aeb6fb0c58633c49e6e4bc31c56393c46d6f1cb90c55a1b20581e4825c",
-    "title_cn": "tear：给程序找并发和状态 Bug 的测试工具",
-    "summary_cn": "用模拟真实操作的方式反复测试你的程序，自动找出并发冲突、状态错乱等隐藏 Bug，并给出可复现记录。",
-    "audience": "写代码的开发者、测试工程师",
+    "readme_hash": "145d2e8801fd889959112f2873ddf12fc6857205bf1a90d25359776f4ca41df3",
+    "title_cn": "Tear：给程序做压力测试找隐藏 bug 的工具",
+    "summary_cn": "它按成千上万种顺序模拟用户操作，帮开发者在真实程序里找出并发和状态相关的 bug，并给出可复现的失败记录。",
+    "audience": "软件开发者、测试工程师",
     "difficulty": "需要懂技术",
     "category": "developer",
     "secondary_categories": [
@@ -20210,7 +20214,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "RitOnchain/awesome-free-ai-apis": {
     "desc_hash": "7182a61a9f7b3434bfabba32925bf4cde6952f07cbbaad41296323538935335b",
@@ -20870,10 +20874,10 @@
   },
   "donutbrowser/donutbrowser": {
     "desc_hash": "e55cf77ad3e7b1552cc20bd90bb7aa66a91a5fc9ee6fc6c887ebc0d08a4db5f4",
-    "readme_hash": "ffca04e79f559097c8c23eb13a0117e2a9634d4b2403950f35664a03dc04a703",
+    "readme_hash": "aaa9d597c9271cf5be4cf873c4b59d356b79ad4985baed83b7e8f03bf668bb54",
     "title_cn": "Donut Browser：多账号隔离的反检测浏览器",
-    "summary_cn": "给每个账号单独一个浏览器身份、Cookie 和代理，避免网站把同一设备上的多个账号关联起来。",
-    "audience": "需要管理多个账号、在意浏览隐私的普通用户",
+    "summary_cn": "给每个账号单独一个浏览器身份，各自有独立的指纹、Cookie 和代理，避免网站把同一台设备上的多个账号关联起来。",
+    "audience": "需要管理多个平台账号、在意浏览器隐私的用户",
     "difficulty": "直接下载使用",
     "category": "privacy",
     "secondary_categories": [
@@ -20883,7 +20887,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-12T12:56:19+00:00"
   },
   "tangshimin/MuJing": {
     "desc_hash": "27bf79f18b33c40d3814806f5cbf5f317fd24a75fd390727ba13a7c3b8905bb0",
@@ -20948,5 +20952,1237 @@
     "provider": "deepseek",
     "llm_success": true,
     "updated_at": "2026-12-11T12:45:45+00:00"
+  },
+  "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+    "desc_hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "readme_hash": "7efbe72e9b44984749740d3999a98aac7c1135658c2b71ed9ec78820dca89b98",
+    "title_cn": "Lossless Scaling Desktop：无损放大图片和视频的 Windows 工具",
+    "summary_cn": "把图片和视频放大到更高分辨率而不明显损失画质，支持多种格式和算法，解压后双击 setup 即可运行。",
+    "audience": "需要放大素材的普通用户、视频爱好者",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "desc_hash": "e90be27c21630c0bb117a530f321a5e099c9066536dc9fe946f50609a29ed4e7",
+    "readme_hash": "7793fe24ae936c6017a10d1eb41f7309d32e1f239f83161525860935845763e7",
+    "title_cn": "ACE Music V1 Flash：在自己电脑上把文字变成整首歌",
+    "summary_cn": "输入文字描述，就能在本机生成完整歌曲，生成速度快于播放速度；不想安装也可以去官网在线试用。",
+    "audience": "音乐爱好者、AI 创作玩家",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "51bodila/awesome-chatgpt-trading": {
+    "desc_hash": "cab57c25b6068900e08a8cd0893721505e52bc635a8fe40ceb31ebca387bb8d2",
+    "readme_hash": "2f20f3f23ca9a9c32a9dcc5bc906f5bb90cfbc5706b48b7c3b3d1095a6d4c30e",
+    "title_cn": "Awesome ChatGPT Trading：量化交易学习清单与 AI 交易代理合集",
+    "summary_cn": "这是一个合集：包含量化交易学习路线、44 种策略、13 个可运行回测和 100 条 ChatGPT 提示词，也有用 AI 代理做模拟交易的方案。",
+    "audience": "想学量化交易的人、对 AI 交易感兴趣的投资者",
+    "difficulty": "需要懂技术",
+    "category": "collections",
+    "secondary_categories": [
+      "learning",
+      "ai-coding"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "anomalyco/blood": {
+    "desc_hash": "d0845345262b381b5c01a76d1e7588e6723bc7f8929744149e73464964f0625f",
+    "readme_hash": "2cd6a588feb911d1f313f86819fbdb968399969428c88ed171ee766835120c88",
+    "title_cn": "Blood：一门没有 unsafe 的安全系统编程语言",
+    "summary_cn": "面向程序员的系统编程语言，主打零 unsafe 和类型化副作用；目前可先试用它写的五个命令行工具，编译器源码尚未放出。",
+    "audience": "系统程序员、编程语言爱好者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "CustodianSpire/Lossless-Scaling-2026": {
+    "desc_hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "readme_hash": "84538a44c834b9825c679b6fe15bfb09e2b4f53b7da9068860ee211aee979b6b",
+    "title_cn": "Lossless Scaling 2026：无损缩放图片视频的 Windows 应用",
+    "summary_cn": "用于放大图片和视频并尽量保持清晰度，下载 zip 解压后从文件夹运行 setup 即可，可放在移动硬盘上使用。",
+    "audience": "需要处理图片视频的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "petergpt/cpp-3d-styles": {
+    "desc_hash": "efe63d95720c1d6a08cf38361b06cb52bc6fbf9cbeea6b2b1ae9477198f15547",
+    "readme_hash": "c287c2c39dec786ab575cbe24390bdf53d2cc51055730b61056b5ffd872e20d0",
+    "title_cn": "C++ 3D Styles：630 种 3D 动画风格库与 AI 拍片配方",
+    "summary_cn": "这是一个风格合集：收录 630 种 C++ 3D 动画风格，每种附短片和代码配方，可让 AI 编程助手照着改拍成自己的小电影。",
+    "audience": "想用 AI 做 3D 短片的人、创意编程爱好者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "collections",
+      "ai-coding"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "matedor159/almacen-mvp": {
+    "desc_hash": "ea40451f3216227cf47e68124b7d500744706fbdf643cbe8fb8ae551948172f9",
+    "readme_hash": "82a9daed1f97d9b57a62dbad1509a104188f0ac3586b0b6cfcc07664ba0179c7",
+    "title_cn": "Almacén MVP：Windows 上的本地仓库库存管理软件",
+    "summary_cn": "在 Windows 电脑上管理商品库存、出入库记录和出库单，支持从 Excel 导入商品，数据存在本机、无需联网。",
+    "audience": "小仓库管理员、小店店主",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "openface-ai/openface": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "a8b5362fef4dfb1dbbe61468014541737a8e7d5b4010c55f28b708cf2dd6f4f3",
+    "title_cn": "OpenFace：开源 AI 模型与数据集的永久存档下载工具",
+    "summary_cn": "用命令行下载开源 AI 模型和数据集，通过社区做种和校验保证即使原站点下线也能继续下载。",
+    "audience": "需要长期获取开源模型/数据集的开发者与研究者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "selfhost",
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "lmdk321321/AI-API-Gateway-Rankings": {
+    "desc_hash": "fccf0ae3aa2bde5d2bbae51b2af0a7ed0c0308318e5e310d368698933a24a502",
+    "readme_hash": "51d144c297632b650729866286daa01b743c46581fbd9021ad7b619b2de8a024",
+    "title_cn": "AI API Gateway Rankings：AI API 中转站价格与性价比排行清单",
+    "summary_cn": "这是一份 AI API 中转站排行清单，按价格、模型真实性、缓存和用户反馈分档，方便挑选便宜的 GPT/Claude 接口。",
+    "audience": "想找便宜 AI API 接口的个人用户和小团队",
+    "difficulty": "直接下载使用",
+    "category": "collections",
+    "secondary_categories": [
+      "ai-chat"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "lostfnm/hotd0g": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "81fdb714f8bc8bf43865a21a587afa361401dc81781bacdd543dc269633ca17d",
+    "title_cn": "hotd0g：iOS 沙盒逃逸漏洞技术分析",
+    "summary_cn": "一篇 iOS 沙盒逃逸漏洞的技术研究文章，讲解如何利用快捷指令和照片服务读取系统目录，面向安全研究者。",
+    "audience": "iOS 安全研究人员与越狱爱好者",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "MANMAY01-bug/local-llm-chat-ui": {
+    "desc_hash": "11a6cdf5444de0b92f5074d767fee998a05402b27e3500eeb235e101afbac9e3",
+    "readme_hash": "256ee10eb01e0464046df8e62fca96431e07e7f7bae510169163b82b2e061d4f",
+    "title_cn": "local-llm-chat-ui：免安装的 Windows 本地大模型聊天工具",
+    "summary_cn": "下载一个 exe 和两个配套文件，选好自己下载的 GGUF 模型，就能在浏览器里离线聊天，不用联网也不用 API 密钥。",
+    "audience": "想在 Windows 上离线用本地大模型的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "YottaFlamingo/GTA6-Vice-City-Desktop-Research": {
+    "desc_hash": "13d9433e96006c09d8724046d57e7f2a77f602c009db17a7b1c1f0ee804027d4",
+    "readme_hash": "bfe3cc649643a4bd9bf36680eae7c6d24571693f8be89c053eb6a166af15e4d8",
+    "title_cn": "GTA6-Vice-City-Desktop-Research：GTA6 桌面版移植技术研究",
+    "summary_cn": "一个非官方的研究项目，讨论 GTA6 移植到 Windows 时涉及的画面、性能、手柄和运行环境问题，并非可玩的游戏。",
+    "audience": "关注 GTA6 PC 版技术话题的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "WraithRegentBeam/GTA6-Vice-City-Windows-Research": {
+    "desc_hash": "fe59bd0d6a3e7eec0cc8d51f088cfd7beca4ca2b517547136efdc1f4d392518c",
+    "readme_hash": "ad80be23c460130b0d9a9605e639f6c7a138ebd7b3e88555047071affde81d73",
+    "title_cn": "GTA6-Vice-City-Windows-Research：GTA6 Windows 移植概念研究",
+    "summary_cn": "非官方研究项目，整理 GTA6 移植到 Windows 时画面、性能、输入和兼容性方面的研究话题，不保证有可玩版本。",
+    "audience": "对 GTA6 PC 移植感兴趣的玩家和读者",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Villageuepincers/GTA6-Vice-City-Port-Research": {
+    "desc_hash": "db07772298194f86a737eafc4aa06e6137358952b35639dd45d3a35c6542dc45",
+    "readme_hash": "61c8341e8c3a9885c28256e2f2fe2c48da482b4ea7f3a7e0f95da77cd98f1fc5",
+    "title_cn": "GTA6-Vice-City-Port-Research：GTA6 移植挑战研究合集",
+    "summary_cn": "非官方项目，围绕把 GTA6 搬到 Windows 桌面展开研究，涵盖画面、性能、输入和运行环境，属于概念探讨而非成品游戏。",
+    "audience": "想了解 GTA6 PC 版技术难点的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "UniteArrowChaos/GTA6-Vice-City-PC-Research": {
+    "desc_hash": "0d5acea94df4199ae902f739d694fc82aaabfca402187308785e892f1d7d08d5",
+    "readme_hash": "e2a2014114057d9f668662f4baa8826815ba595cf2db0aa9430c6f0bde95a3f0",
+    "title_cn": "GTA6-Vice-City-PC-Research：GTA6 PC 版非官方研究项目",
+    "summary_cn": "非官方研究项目，探讨 GTA6 在 Windows 上的画面、性能、手柄和兼容性话题，明确说明不是可玩的 PC 版本。",
+    "audience": "关注 GTA6 PC 版动态的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "hejingzhouai/geminidock": {
+    "desc_hash": "1a084fa519dfe9fac554db0feb0752995b23328f0adf5cda11659142f0818e64",
+    "readme_hash": "cff277a7844e25fbd84df9ddce6c025e0d2a49a44f470d6a48289054bff19e03",
+    "title_cn": "GeminiDock：把 macOS 上的 Gemini 变成后台编码助手",
+    "summary_cn": "让 Antigravity、Codex、Claude Code 等编程助手在后台调用本机 Gemini 应用执行编码任务，不弹窗不抢焦点。",
+    "audience": "使用 macOS 的开发者，尤其是用 AI 编程助手的人",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "maobao-ai/banana3-3d-poster": {
+    "desc_hash": "d2ab6bbdc9fd6cdc502cedee8270370ec2030b1ac364c24d666a4be36186b420",
+    "readme_hash": "e361daa3bd0c375735023ac1a99a2251ab663f8d082559b1f1cd803552083fb5",
+    "title_cn": "banana3-3d-poster：一张照片生成 3D 动态海报",
+    "summary_cn": "把商品图或人像变成 60fps 的 3D 空间文字动态海报，自动拆层、排版并生成商业文案。",
+    "audience": "电商卖家、设计师、内容创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "letaidowaht/threads-themes": {
+    "desc_hash": "8e96981c0ad40883b589fa97d3c51797085add41220ec2cf38c98f2ac0df41d6",
+    "readme_hash": "3d7ad8328c35e017f0d99d2f5d59494dc171bd10698cec4b0463a74e692109b4",
+    "title_cn": "Threads Themes：把 Threads 伪装成邮箱界面",
+    "summary_cn": "一个浏览器扩展，将 Threads 页面换成 Outlook 或 Gmail 外观，支持老板键和图片模糊，适合上班摸鱼。",
+    "audience": "上班时想刷 Threads 又不想被发现的人",
+    "difficulty": "直接下载使用",
+    "category": "desktop",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "hurrell87/family-locator": {
+    "desc_hash": "01a85ce3d31a7b3925304578f58db585854b65a8ab875e843a5b151f2b4e8e2b",
+    "readme_hash": "0534e82708a6cafb7d479a70b997359007e49b1871315129133c9c72489f6324",
+    "title_cn": "Family Locator：家庭定位器，数据存在自己家",
+    "summary_cn": "在 Home Assistant 里搭建家庭定位服务，实时看家人位置、行车轨迹和到达提醒，位置端到端加密。",
+    "audience": "有 Home Assistant 的家庭用户",
+    "difficulty": "需要懂技术",
+    "category": "selfhost",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "seg6/underlay": {
+    "desc_hash": "7a11e853b65f94fdc557a1c13b8c80a7806f0fb7dd324df6568862d04cf6aecd",
+    "readme_hash": "16b29d7540845a5288f887f39060acfc1dc672136101e22af69432e6be22e21e",
+    "title_cn": "Underlay：在 Mac 上全屏运行 Arch Linux",
+    "summary_cn": "把 Arch Linux 装进 Mac 应用，全屏使用 Linux 桌面，同时保留 macOS 驱动和硬件支持。",
+    "audience": "想在 Mac 上体验 Linux 的开发者或爱好者",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Steelman-Labs/dexter": {
+    "desc_hash": "c1b0774ffc43bd565255161e3bf8a0d19f1d601194593dcc3acb895a34604062",
+    "readme_hash": "b7e1cf3731fa42315b26f926294e7904735d5c6d1503549aca6ebe66e97bf63f",
+    "title_cn": "Dexter-1：让 AI 帮你操作鼠标的视觉语言动作模型",
+    "summary_cn": "一个 0.8B 模型，能根据屏幕画面执行鼠标移动、点击、拖拽和滚动，需要配合客户端和服务器使用。",
+    "audience": "AI 研究者、自动化工具开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "SamG-Coder/ProcThreeTree": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "15dc672caf5e42dff498baeef166de0d078c0860c48dd504b2482ab4672caf68",
+    "title_cn": "TreeGen Studio：在浏览器里生成 3D 树木和植被",
+    "summary_cn": "一个网页编辑器，能程序化生成树木、真菌、礁石等 3D 模型，带材质和 LOD，可导出用于 Three.js 项目。",
+    "audience": "3D 艺术家、游戏开发者、Three.js 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "51bodila/jailbreak-ai": {
+    "desc_hash": "298f22bc36f46c2f64e4e939bdad2863d467ef265939069158529513e286a66e",
+    "readme_hash": "14e91f25ccc25a5b2d7723e1e28b7b1b51c8bef0c0ee4ffc88322fcf6e727da4",
+    "title_cn": "jailbreak-ai：一键去除开源模型的拒绝回答",
+    "summary_cn": "通过修改模型权重，减少开源大模型的拒绝回答、废话和讨好倾向，并生成前后对比报告。",
+    "audience": "本地大模型玩家、AI 研究者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "portable-markdown/pmd-rs": {
+    "desc_hash": "7ee946080a42df4330b7f17b324d04bce78957be8c27d858ebb6919fe4712782",
+    "readme_hash": "0bc02997aa5aabe3f5164c5e124a90be18f63a7ed6534a39c5b9f697bc3d0d35",
+    "title_cn": "pmd-rs：把 Markdown 转成可排版 PDF 的工具",
+    "summary_cn": "用命令行把 Markdown 笔记编译成排版固定的 PMD 文件，再导出为 PDF 或 SVG，适合需要稳定版式的人。",
+    "audience": "需要把 Markdown 转成固定版式文档的用户",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [
+      "notes"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "0xSero/anthropic-gdpr-toolkit": {
+    "desc_hash": "85e88093c75ccc2ac5bd7cc30b1f5f74195ae9f4f9262a7938ec9df6143437fc",
+    "readme_hash": "c0adf3fb8bf0d197be8af70fa4b24f8098f982ec239ed709b3841336436e4539",
+    "title_cn": "anthropic-gdpr-toolkit：向 Anthropic 索要数据的模板合集",
+    "summary_cn": "提供一整套隐私权申请邮件模板和离线生成器，帮 Claude 用户向 Anthropic 申请导出或删除个人数据。",
+    "audience": "使用 Claude 并关心个人数据的用户",
+    "difficulty": "直接下载使用",
+    "category": "privacy",
+    "secondary_categories": [
+      "collections"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Infatoshi/cs2.c": {
+    "desc_hash": "b2dafe2e70fee0deb51d583fc4ab8fb83d8abdd9ea4b8437332e314741fb5fd8",
+    "readme_hash": "941a45b03317bdb4169e8220e424750f7e49fc53b22fc2b857df18f0ba9759b0",
+    "title_cn": "cs2.c：用 C/CUDA 重写的 CS2 引擎与光线追踪渲染器",
+    "summary_cn": "一个实验性的反恐精英2引擎复刻，能在 NVIDIA 显卡上跑地图和物理模拟，需要自备正版游戏文件。",
+    "audience": "对游戏引擎和图形渲染感兴趣的开发者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "proofofian/treasury-deposit-tokens": {
+    "desc_hash": "b16e186eb063c5f529b2d3cf48626baa24603098929ffd4835c74a2818bf8f46",
+    "readme_hash": "c1bb2087fe8a6a8e051d43968aebb66248a5cff92dcc467268094e18354ff08f",
+    "title_cn": "treasury-deposit-tokens：银行代币化存款的合约原型",
+    "summary_cn": "用 Solidity 演示企业资金管理中的代币化存款、付款审批和跨行结算，只能在本地测试链上运行。",
+    "audience": "研究区块链支付与资金管理的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Ultimateplusoul/vegas-pro-free-2026": {
+    "desc_hash": "c1e5cc38161527f9f7bd2486731dac093799997c8f215d71d6d352dd6acf08ce",
+    "readme_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "title_cn": "vegas-pro-free-2026：VEGAS Pro 破解安装包",
+    "summary_cn": "这是绕过正版授权的 VEGAS Pro 破解安装包和注册机，属于盗版软件，不建议下载使用。",
+    "audience": "不适用",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "raspy135/Tsuki": {
+    "desc_hash": "3537492a84085e064e5755209a16e5669665733dd5119aef96821624c431468b",
+    "readme_hash": "5335b236a1477004f10b9765d62a1ee27c910bb7a2a76e18b4b0454e47a1c4e8",
+    "title_cn": "Tsuki：让本地大模型夜间自我学习的引擎",
+    "summary_cn": "配合 SmallTide 使用，把白天的对话和纠错在夜间训练成小体积权重补丁，需要 NVIDIA 显卡和编译环境。",
+    "audience": "在本地部署大模型的技术用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "CycloneSmith/lunar-roblox": {
+    "desc_hash": "ffa5df4c5907f47c5dfb153b12e3eae9cf697089ded14eff93abfeb099650a3b",
+    "readme_hash": "e9858f7a51cd95d13a4b209582c4798e0c52839b5f6010981f47b3f637a7d805",
+    "title_cn": "lunar-roblox：Roblox 的 Luau 脚本执行器",
+    "summary_cn": "一个 Roblox 脚本中心，内置 500 多个社区脚本，可分类一键运行并显示 ESP 覆盖层，仅支持 Windows。",
+    "audience": "玩 Roblox 并想用脚本的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ambicuity/whatsmyip": {
+    "desc_hash": "3fd6ad8407e1276abc69f7a0ab6c1eaf53bf70d09ae85575b541f505267177b0",
+    "readme_hash": "1f332d5f301509cdf3a3acce16d081c7d787b6b366d65130856dc32eb67df2f7",
+    "title_cn": "whatsmyip：查看 IP 与网络暴露情况的工具箱",
+    "summary_cn": "在浏览器或终端里查看自己的 IP，并检测 DNS 泄漏、WebRTC 泄漏、端口开放等 29 项网络与隐私问题。",
+    "audience": "关心上网隐私和网络状况的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "privacy",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "GuofuFeng/excel-data-cleaner": {
+    "desc_hash": "72825101f5c34f8345525a1c89e2465e75daf2a74de2bea8333b5ac81e7dfc35",
+    "readme_hash": "4587b7e125966a88b74d5cd3bf79be815b3261b56ce9e4ef2263043efebc8623",
+    "title_cn": "Excel 数据清理工具：把微信聊天记录整理成干净表格",
+    "summary_cn": "把导出的微信聊天记录 Excel 按发言人合并多行消息，输出整洁单列结果，原文件不会被改动。",
+    "audience": "需要整理微信聊天记录导出的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "office-tools",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Carm1ne6/rip-usage-limits": {
+    "desc_hash": "fdb220b17311b16dd227e1bd7031feba3325c6069fdd7c70c459e79aa6068fde",
+    "readme_hash": "abde49c25b836254b5c2bf2760797b43e5092f436ac1a69e05928d83ed7a9c55",
+    "title_cn": "RIP Usage Limits：AI 编程额度用完后自动切到本地模型",
+    "summary_cn": "当 Claude Code 等编程助手额度用满时，把任务转交给本机运行的本地模型继续做，额度恢复后再切回。",
+    "audience": "使用 AI 编程助手、常撞额度上限的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "lonely-dance-lab/viral-topic-distill": {
+    "desc_hash": "de33a5c56f8303738efcd2b716d9e57f6bb9f920d3a5bd4a429f0e00235784b0",
+    "readme_hash": "d5e43304c6705b93342f15d656bb75d8cfd97c7fe5f5db40330a84779ae61808",
+    "title_cn": "爆款选题蒸馏：搜集各平台爆款和热评，生成带依据的选题",
+    "summary_cn": "抓取 YouTube、TikTok、Reddit 等平台的爆款视频和评论，帮你生成 10 个有数据依据的内容选题。",
+    "audience": "做短视频或内容选题的创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "gminustwo/albs": {
+    "desc_hash": "36ad6636101a8ba446c1d97e64984d40136cd65a1d05e0e4d36535bd3b3538fd",
+    "readme_hash": "479742d29db84af7459a4b854b03ddb0aeb2284e63904fe415dbf0eed9fc2e80",
+    "title_cn": "A Link Between Screens：把 3DS 塞尔达搬到单屏电脑上玩",
+    "summary_cn": "用你自己的游戏文件，把《塞尔达传说 众神的三角力量2》重编译成电脑原生程序，单屏宽屏游玩。",
+    "audience": "拥有该游戏正版文件、想在电脑上玩的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "csuyincs-creator/dawnui": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "d0a527ed9f8102e2533f2851a8b59f824e361628f26d2b55a9c59cd9ee1987ad",
+    "title_cn": "DawnUI：180 个网页微交互组件合集",
+    "summary_cn": "收录 180 个按钮、开关、滑块等网页动效组件，纯 HTML/CSS/JS 零依赖，可复制单个文件直接用。",
+    "audience": "做网页、需要现成交互动效的人",
+    "difficulty": "需要简单配置",
+    "category": "collections",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ViceAssuranceEnhance/enshrouded-skill-planner": {
+    "desc_hash": "9cbe38d9df5f0850a3e075e148998d64515f2d7d2b3593676153a91fba2e88f0",
+    "readme_hash": "b1c0222ed5022d6569c4a29b1eee27517011969b9b3b840b984db9bd3b59401b",
+    "title_cn": "Enshrouded 技能规划器：离线规划技能树和属性",
+    "summary_cn": "在 Windows 上离线规划《雾锁王国》的技能树、计算属性并导出配装，数据只存本地文件。",
+    "audience": "玩 Enshrouded 的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "SenseiEmporium/sonnenhain-save-editor": {
+    "desc_hash": "2c323dbf48f484da12893145c63632dc39b0074dd074836e07fb0ede2bf48062",
+    "readme_hash": "8a1fcfa05850ba1a560a1586128f929a678adc44fadd39e27b5b6c7bf40dd56e",
+    "title_cn": "Sonnenhain 存档编辑器：离线改金币、属性和技能",
+    "summary_cn": "在 Windows 上离线修改 Sonnenhain 存档里的金币、属性和技能，支持备份与恢复本地文件。",
+    "audience": "玩 Sonnenhain 的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "PeltOctopusIntroduce/project-zomboid-skill-tracker": {
+    "desc_hash": "175fc9af9423b41745b207404bb99a7735344a76bf706cb1648ca92e55d2af4a",
+    "readme_hash": "adee12679b99c4419f06ef41882066f7ac0306b8c999934d94a1d218ff2dc987",
+    "title_cn": "僵尸毁灭工程技能追踪器：离线记录技能和经验进度",
+    "summary_cn": "在 Windows 上离线记录《僵尸毁灭工程》的技能进度、经验值和游戏日志，数据存成本地文件。",
+    "audience": "玩 Project Zomboid 的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Middledesline/valheim-resource-tracker": {
+    "desc_hash": "b22fd8c484b51bfc088d7373e5ad1ab72fc258dcc1fd8c55bc72d535594bcca9",
+    "readme_hash": "901ae993f71d06b987826521e4f14929b80b3775cd32e0819bb2b93ef1631e97",
+    "title_cn": "Valheim 资源追踪器：离线记录资源与进度",
+    "summary_cn": "给《英灵神殿》玩家用的 Windows 小面板，离线记录资源数量、地图标记和本次游戏日志，数据存在本地文件里。",
+    "audience": "玩《英灵神殿》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "MajestyGiraffe/bg3-dice-roller-save-manager": {
+    "desc_hash": "84d78d36ec3eaf65870536905db2ecd984dd41bb9e45899583f55ab02926cd19",
+    "readme_hash": "d9aad8e7f40f2a371dc957c44c067429c7937a2b225ecede2e735d7b7f885530",
+    "title_cn": "BG3 骰子存档管理器：离线管理骰子配置与存档",
+    "summary_cn": "给《博德之门3》玩家用的 Windows 小工具，离线管理骰子配置、模拟掷骰、查看属性并备份恢复本地存档文件。",
+    "audience": "玩《博德之门3》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "DuelistFollow/hunger-extraction-save-editor": {
+    "desc_hash": "f7a3d755d9c54b11bd6ad47a153baa97f601f2dcfafd2d6e4f16c7236bdf7382",
+    "readme_hash": "140f26c89c9d4d3333e4e894d3aee38008e75ad7ef609882ac52eead5875d5cd",
+    "title_cn": "Hunger Extraction 存档编辑器：离线改属性与解锁武器",
+    "summary_cn": "给《Hunger Extraction》玩家用的 Windows 小面板，离线修改属性、解锁武器、调整资源上限，并备份恢复本地存档。",
+    "audience": "玩《Hunger Extraction》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Dimensionchuflourish/sts2-relic-tracker": {
+    "desc_hash": "bbe05d3b2415c5ab7e4c5ed77c631c341fd0a885ebce5ebb65c650944384609b",
+    "readme_hash": "a06b8459a9481fdf5c2442797da5378728f1351ef23edbf23530c79c6613d109",
+    "title_cn": "STS2 遗物追踪器：离线记录遗物与对局历史",
+    "summary_cn": "给《杀戮尖塔2》玩家用的 Windows 小面板，离线记录遗物进度、卡牌和对局历史，数据存在本地文件里。",
+    "audience": "玩《杀戮尖塔2》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Daemonnyostaple/limbus-company-save-editor": {
+    "desc_hash": "073381b8cdfcdf9f26d5b8804d6bb6d404837af5c166ca7ec577fc787caf0ce0",
+    "readme_hash": "aade4190dee4add0b66c279f2ac3efe7a331cc518cb7748c296bf2af1119b424",
+    "title_cn": "Limbus Company 存档编辑器：离线改身份与资源",
+    "summary_cn": "给《边狱公司》玩家用的 Windows 小面板，离线解锁全部身份、调整 EGO 和狂气数值，并备份恢复本地存档。",
+    "audience": "玩《边狱公司》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "BandHeartDisplay/trollheim-gnomes-save-editor": {
+    "desc_hash": "fb050efe4d5ece6bbeae114e38c151ec1b7fcda2592b206656da83401611ec1d",
+    "readme_hash": "2ce8b861108b4b0421959825448d2c570b75c6ca1f704d558a2da2b293508c32",
+    "title_cn": "Trollheim Gnomes 存档编辑器：离线改资源与解锁",
+    "summary_cn": "给《Trollheim Gnomes》玩家用的 Windows 小面板，离线修改资源、拉满属性、一键解锁，并备份恢复本地存档。",
+    "audience": "玩《Trollheim Gnomes》的单机或离线玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "yarnduckcove/deadlock-shader-cache-cleaner-save-manager": {
+    "desc_hash": "a2882c53395edb16bf3f6b26a78940196ba3d582e4fe5d5c1557ec96f3adea8c",
+    "readme_hash": "57aac58f9384b658c6caebe047322af5ddd9a69c91c4a772a0249149da0fcdc0",
+    "title_cn": "Deadlock 着色器缓存清理器：离线清理与备份",
+    "summary_cn": "给《Deadlock》玩家用的 Windows 小面板，离线清理着色器缓存、尝试缓解卡顿，并备份恢复相关本地文件。",
+    "audience": "玩《Deadlock》并遇到卡顿的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "minotaurmonitorquay/tf2-config-optimizer": {
+    "desc_hash": "5f87dd36b6cfc15b230625ad73082ae26bf0377aea56bb66a5dd5f3aa46b0603",
+    "readme_hash": "ca2f078b48c47674fa1afa8848912597de6906133cc47ced087d6a098e9a0d92",
+    "title_cn": "TF2 配置优化器：离线生成配置与对比预设",
+    "summary_cn": "给《军团要塞2》玩家用的 Windows 小面板，离线生成 autoexec 配置、安装 HUD、调整网络参数，并保存对比测试记录。",
+    "audience": "玩《军团要塞2》并想调画质和性能的玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "matedor159/cotizador-mvp": {
+    "desc_hash": "1461bce5070f65438d506128495e9f770ea4cbef7ffba6cc2bcc39da3026da28",
+    "readme_hash": "f9c816c7b787e14da4fa3251ade3858211f517a8286a93ff3937dec2045c43dc",
+    "title_cn": "Cotizador MVP：小企业报价单与 PDF 生成工具",
+    "summary_cn": "帮小企业记录客户和商品，自动算税、自动编号并生成可发邮件或 WhatsApp 的报价单 PDF，还能跟踪报价是否被接受。",
+    "audience": "需要给客户开报价单的小企业主、个体经营者",
+    "difficulty": "需要简单配置",
+    "category": "office-tools",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "closedswiftday/gran-turismo-7-save-manager": {
+    "desc_hash": "38360d7e75818f2f44a94e5b8f7bf326902d4a10ed6f31ffe555755c184bbd29",
+    "readme_hash": "c977192cad6b827b7b723d865c180f2d08fa0982750ee4c8b72e1e1cef9e0308",
+    "title_cn": "Gran Turismo 7 Save Manager：GT7 存档离线编辑面板",
+    "summary_cn": "在 Windows 上离线修改《Gran Turismo 7》存档里的金币、解锁车辆和数值，改动前会校验文件并保留备份。",
+    "audience": "玩 Gran Turismo 7 的单机玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "bodycheftrowel/digging-a-hole-together-save-editor": {
+    "desc_hash": "2c5776aaceff2a7169233913c8c7fe1dffbbd09de3da39add9213ac755518161",
+    "readme_hash": "278040a899b3a637270cbf03ceb12d3ae71a561eea68317ac74dd70adddb1f00",
+    "title_cn": "Digging A Hole Together Save Editor：挖洞游戏存档编辑器",
+    "summary_cn": "在 Windows 上离线修改《Digging A Hole Together》存档里的金钱、升级和解锁工具，保存前自动留一份备份。",
+    "audience": "玩 Digging A Hole Together 的单机玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ZettaWidowUncover/apex-legends-shader-cache-fix": {
+    "desc_hash": "e9fc804b716b8390d7aea5bc66501a99cfc341e7500333d0e306e2086da900f9",
+    "readme_hash": "d1ffeb42c841d4f5574bf3c31fb74330b0384452ad7813bc6ffdd4b045c939ee",
+    "title_cn": "Apex Legends Shader Cache Fix：Apex 卡顿与着色器缓存记录面板",
+    "summary_cn": "在 Windows 上离线记录《Apex Legends》的报错和每次修复尝试，管理缓存清理、卡顿修复和帧率设置，方便对比前后变化。",
+    "audience": "遇到卡顿或崩溃、想记录排查过程的 Apex 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Varnishvumenhir/pukey-goddess-shot-trick-save-editor": {
+    "desc_hash": "9a19b553b67ded794e3ceaac1ada383701efa8040b31890241e9d0103282d3b8",
+    "readme_hash": "dcfded8d133b23ed2099abf981c5b1dab5edae02952a78cb010991bca70f80fe",
+    "title_cn": "Pukey Goddess Shot Trick Save Editor：游戏存档离线编辑面板",
+    "summary_cn": "在 Windows 上离线修改《Pukey Goddess Shot Trick》存档里的金钱、数值和解锁饮品，带撤销和备份。",
+    "audience": "玩 Pukey Goddess Shot Trick 的单机玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "TameTanagerSwell/aion-2-network-optimizer": {
+    "desc_hash": "5e005f210b80ff26830ff2f6712f06c8966327b719e9e92f5c9fdf18aeafa34f",
+    "readme_hash": "ec6a613b8faac83131ce617f4413fb4d15818d8d3d379292cc516d4b067979fd",
+    "title_cn": "AION 2 Network Optimizer：AION 2 网络与画质预设面板",
+    "summary_cn": "在 Windows 上离线保存和对比《AION 2》的网络、画质与 DNS 预设，记录每次测试结果，方便回滚。",
+    "audience": "想调网络和画质设置的 AION 2 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "SpecterColonelNight/closing-time-mod-menu": {
+    "desc_hash": "9898e1b5980e2f2aecc89eb4106cca61824a137298e538cc46a2a4ef1cd6f884",
+    "readme_hash": "b94d4380a7df0866d6c426b5c2d98d09f6674322173f937caa443134cd7ab137",
+    "title_cn": "Closing Time Mod Menu：Closing Time 存档管理面板",
+    "summary_cn": "在 Windows 上离线管理《Closing Time》的存档配置，支持保存方案、快速恢复、对比和备份列表。",
+    "audience": "玩 Closing Time 的单机玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "GrandeurEnchanter/delta-force-latency-fixer-stutter-fix": {
+    "desc_hash": "ad70fa708f427bc5f8e14dada5dbd8450ba48352b9bb8888808efa824b15335d",
+    "readme_hash": "4624aa9a02bfaf1c01a54a2225feb110e8a65e77d943b85d2d0fcf444240e8ff",
+    "title_cn": "Delta Force Latency Fixer Stutter Fix：三角洲延迟与卡顿记录面板",
+    "summary_cn": "在 Windows 上离线记录《Delta Force》的延迟、卡顿修复尝试和网络设置，管理灵敏度预设并对比配置。",
+    "audience": "想排查延迟和卡顿的 Delta Force 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Eveningchusoar/marvel-rivals-stutter-fix-2": {
+    "desc_hash": "383978ba46ea96c853e7974ab65c5079db4a8e1f4283aee704144f65e451e740",
+    "readme_hash": "f1fda15bee1783730850b60e743efc8f81e50608fed0015708ca75e05b9b263b",
+    "title_cn": "Marvel Rivals Stutter Fix：离线记录卡顿修复尝试的小面板",
+    "summary_cn": "给《漫威争锋》玩家用的离线小工具，把每次报错和改动过的设置记在本地文件里，方便回头对比，不碰游戏本体文件。",
+    "audience": "玩《漫威争锋》且遇到卡顿、想记录调试过程的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "DragonSnailEnergy/poe2-latency-optimizer": {
+    "desc_hash": "84a7a413d88431650b049a588cbb1abf006b44ca1bde6b562a24c4dfe2cb7a62",
+    "readme_hash": "168bfb9c2809b11e42c833eea5955da70a4ed45b7930337a697cbccadf0f30be",
+    "title_cn": "Poe2 Latency Optimizer：离线管理《流放之路2》延迟测试与预设",
+    "summary_cn": "给《流放之路2》玩家记录网络与画质预设、对比每次测试结果并一键恢复的离线面板，不改动游戏核心文件。",
+    "audience": "玩《流放之路2》并想对比延迟/画质设置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "CoveStarlingClippers/guns-of-eschaton-mod-menu": {
+    "desc_hash": "07dcdb797197d7d24d410752783f9bcb1a112f957bd573679c3b60a057c15cd7",
+    "readme_hash": "5440e46230b0cc03e1997f2a57bed812036b23bbe26eb4f5d386774ef13d8151",
+    "title_cn": "Guns of Eschaton Mod Menu：离线管理游戏配置档案",
+    "summary_cn": "给《Guns of Eschaton》玩家保存、备份和恢复本地配置数值的离线面板，改动前自动留备份，可对比不同方案。",
+    "audience": "玩《Guns of Eschaton》并想管理本地配置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Brinkeublast/dirt-town-mod-menu": {
+    "desc_hash": "50c554db30dd22d96f0d52e15261c94849c4dea763fc9cb118874853b802edae",
+    "readme_hash": "1ab8f1b1798488cdb92da1b5507f04399cd567d2ba0dde472e0272c09c7f9c45",
+    "title_cn": "Dirt Town Mod Menu：离线管理游戏配置档案",
+    "summary_cn": "给《Dirt Town》玩家保存、备份和恢复本地配置数值的离线面板，改动前自动留备份，可对比不同方案。",
+    "audience": "玩《Dirt Town》并想管理本地配置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "BlockadeRiver/unknown-caller-mod-menu": {
+    "desc_hash": "55261f361a52fc847da5035a0ecf88d0daf71de26d22cd21d002e2b6c7ae92de",
+    "readme_hash": "c4e7548823a1cdb4028ecf53afec5f7fd8e7e8ad598236464f434248047c1f5e",
+    "title_cn": "Unknown Caller Mod Menu：离线管理游戏配置档案",
+    "summary_cn": "给《Unknown Caller》玩家保存、备份和恢复本地配置数值的离线面板，改动前自动留备份，可对比不同方案。",
+    "audience": "玩《Unknown Caller》并想管理本地配置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "boulderlegendtap/wrapocalypse-mod-menu": {
+    "desc_hash": "4ec775b2c5f9818297ad62065630b877926ddd9477c27b6adb37ef197c25315c",
+    "readme_hash": "42620bad1c62b32decef07e454cf20d8a17f3f12a6ab691f8fc6ce7adab0fada",
+    "title_cn": "Wrapocalypse Mod Menu：离线管理游戏配置档案",
+    "summary_cn": "给《Wrapocalypse》玩家保存、备份和恢复本地配置数值的离线面板，改动前自动留备份，可对比不同方案。",
+    "audience": "玩《Wrapocalypse》并想管理本地配置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "VictorSpearElevator/rayman-legends-retold-save-editor": {
+    "desc_hash": "2bb14bc7c268cc7cee984d575f00217e2a0e672225149241f34c6be59f5a6f63",
+    "readme_hash": "581a9091283f6985cc2624fa3c28b6ae48bad23f6dc83156e28d9e4214f94cdd",
+    "title_cn": "Rayman Legends Retold Save Editor：离线修改《雷曼传奇》存档",
+    "summary_cn": "给《雷曼传奇》玩家离线修改存档的小面板，可解锁关卡、改光虫数量、跳过解谜，并支持备份与恢复。",
+    "audience": "玩《雷曼传奇》并想调整存档的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "LobsterDiscriminate/cyberpunk-2077-mod-menu": {
+    "desc_hash": "9148306dca77216902e9aebbba3e7a04d5113ec2ca9e87ceed4eb4fb26d128a5",
+    "readme_hash": "bcd1de98737df42b2bf03e239f5393ccf55812ed9ae5a8b78dda8965724f8f9a",
+    "title_cn": "Cyberpunk 2077 Mod Menu：离线管理《赛博朋克2077》配置档案",
+    "summary_cn": "给《赛博朋克2077》玩家保存、备份和恢复本地配置数值的离线面板，改动前自动留备份，可对比不同方案。",
+    "audience": "玩《赛博朋克2077》并想管理本地配置的 Windows 玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Dgkncn/antigravity-breakarmor": {
+    "desc_hash": "66a902fa6d68af9467d388a6dc17b0abfa5f419e3354b5dae964cd7008bd75bd",
+    "readme_hash": "16bb57d362ea7c0f61acf3dfb43f1b52bb6c2c82819ab48fb98b836afa3e444e",
+    "title_cn": "Antigravity BreakArmor：Google Antigravity 客户端一键部署套件",
+    "summary_cn": "给 Google Antigravity 桌面客户端做一键部署：装规则、冻结自动更新、加健康悬浮窗，还能一键回滚。",
+    "audience": "使用 Google Antigravity 桌面客户端的 Windows 用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "CatIntroduce/astral-party-mod-menu": {
+    "desc_hash": "de7daa6799b936a1f717c2025603b3a49df9a8daccc396d0d77c67afb8ccfca1",
+    "readme_hash": "8868d22e5159e2b7cfd460000cb18b9c7cf828fc37dad9d85f6723e9afd28721",
+    "title_cn": "Astral Party Mod Menu：离线编辑游戏存档的小面板",
+    "summary_cn": "在 Windows 上离线编辑、备份和恢复 Astral Party 的本地存档数值，改前自动留 .bak 备份。",
+    "audience": "玩 Astral Party 并想改本地存档的 Windows 玩家",
+    "difficulty": "直接下载使用",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Falknat/VoxAuth": {
+    "desc_hash": "43c3b661eac8d5eb480f11b165404db68aac2971cf942e9fee966d0aec6863dd",
+    "readme_hash": "c859a7c6d836a0c0fcf0784dfe17e8cd4825fdf58c06e72f371a41b92c6fe4a4",
+    "title_cn": "VoxAuth：手机一划确认登录的自建验证服务",
+    "summary_cn": "自建推送式二次验证：网站、SSH 或代理登录时，手机收到请求，一划即可允许或拒绝，不用输验证码。",
+    "audience": "想给网站或服务器加二次验证、又不想依赖短信和云服务的人",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "buddyh/dotdot": {
+    "desc_hash": "311c814c3324960c8f1092c6a579a594cf576ce16251c0f560e93f5452a88912",
+    "readme_hash": "2a1ddc0a335a86fd551303034995a4b4b0b6f1dbd3f273c5a202c149e030c4aa",
+    "title_cn": "dotdot：把二代 Echo Dot 改成 Wi-Fi 语音助手",
+    "summary_cn": "把刷了 postmarketOS 的第二代 Amazon Echo Dot 变成连 Wi-Fi 的语音终端，接入自建或开源的语音 AI。",
+    "audience": "有二代 Echo Dot 并愿意刷机折腾的硬件爱好者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "chasmlol/reflex2-framewarp-reshade": {
+    "desc_hash": "3d1fbebc7f8a474b9ab9577810cde25611f195055830b3bd80628d55655aaf8f",
+    "readme_hash": "732312d03b861ca658abd77dd6a165e0fce34fe07586d92502921543e3b9c3cf",
+    "title_cn": "Frame Warp for ReShade：给赛博朋克 2077 加帧扭曲降延迟",
+    "summary_cn": "通过 ReShade 插件在《赛博朋克 2077》里运行 NVIDIA Reflex 2 帧扭曲，让转视角更跟手。",
+    "audience": "玩单机《赛博朋克 2077》并愿意折腾画质插件的玩家",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "tigerless-labs/autoharness": {
+    "desc_hash": "a44f02e9d7607b79137350dde94ebfa4d1ce45c3795f4c0ede080e2616d872d2",
+    "readme_hash": "0e56d3ceb51bf60aa70d8de2db380e31fafc081e6d63b6bafa89d236a98b84fb",
+    "title_cn": "AutoHarness：让 AI 编程助手从实际工作中自动积累技能",
+    "summary_cn": "在 Claude Code 里运行，自动把每次会话的经验整理成可复用技能，合并重复项并清理不再使用的技能。",
+    "audience": "使用 Claude Code 的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "dellacmatt/WOW": {
+    "desc_hash": "f013cb84472a0737e49900a3a40429354024b32b91e3ccc955716c5c9afd77e5",
+    "readme_hash": "bfaf06c9ddcfd265395d4f067ee8ed73f5b95eb58eaa32ffc4f8116e61b61d05",
+    "title_cn": "WOW.js：页面滚动时触发 CSS 动画的小工具",
+    "summary_cn": "给网页元素加上类名，用户向下滚动到该位置时自动播放 animate.css 动画，适合做落地页和产品介绍页。",
+    "audience": "做网页的前端开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ScottSloan/Bili23-Downloader": {
+    "desc_hash": "7321b3743ecafd5c18530d46538a8d1b1ead7b9c18ff4592a44df8fd0d2b4927",
+    "readme_hash": "e16c5a42fe29d0aa610d379d4eae7703f77c719746d8ff60ea53660493433df6",
+    "title_cn": "Bili23-Downloader：跨平台 B 站视频下载工具",
+    "summary_cn": "免费下载 B 站投稿、番剧、课程等视频，可选画质音质，支持弹幕字幕、批量解析和自动分类命名。",
+    "audience": "想保存 B 站视频的普通用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "ombharatiya/ai-system-design-guide": {
+    "desc_hash": "b627488556c58422d361dad34f247aa0d20e86ed8af73abbdb5cd0e53ebb97d2",
+    "readme_hash": "8f27b7f667a483bc8c204b697513875ac4cb279b47c411e3fa2068929754999a",
+    "title_cn": "AI System Design Guide：AI 系统设计与面试指南合集",
+    "summary_cn": "这是一份面向 AI 系统设计与面试的指南合集，讲生产环境 AI 系统、评测和面试题，适合准备面试或想了解 AI 工程的人阅读。",
+    "audience": "准备 AI 岗位面试的工程师、想了解 AI 系统设计的学习者",
+    "difficulty": "直接下载使用",
+    "category": "learning",
+    "secondary_categories": [
+      "collections",
+      "ai-coding"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "spacering-net/codeg": {
+    "desc_hash": "e444b6d05fcc4bd5bd9e121ff7420b88e95679679cbe843d42caad01a2c04e0c",
+    "readme_hash": "9973926cb7763c575cd75aab687cf2b199e125b8c2aeec9367e51145cf6fb62b",
+    "title_cn": "Codeg：多 AI 编程助手统一工作台",
+    "summary_cn": "把 Claude Code、Codex 等多个 AI 编程助手放进同一个界面，能导入和搜索各自的历史会话，还能让它们互相分工协作。",
+    "audience": "同时使用多个 AI 编程工具的开发者",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Minglink/dsh-infinite-gen-5": {
+    "desc_hash": "c63e7d8914a3a143952a9e2633c5c353ce0d26e2521798dbd47195a67b969fd0",
+    "readme_hash": "6d3fe728a31c6eb349f1357833bb2fd6f95f69174ff9cd47d31d7451e8d56819",
+    "title_cn": "无限五代 IG5：AI 逆向工程工作台",
+    "summary_cn": "一套面向逆向工程的分析工作台，整合静态反编译、调试和仿真脱壳等工具，可接入多种 AI 编程助手和 MCP 客户端。",
+    "audience": "做二进制分析、逆向和安全研究的技术人员",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer",
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "3441293738/creatorhub": {
+    "desc_hash": "d7210991412eba6a670d383e9ec01c98a346b29d1d08cb3ca99322345eca33a0",
+    "readme_hash": "1cf5a11ef059ceb097408bf4e7d29d36d77e0c6995cd0a38cc206c5ffe505c79",
+    "title_cn": "CreatorHub：多平台内容创作与矩阵运营工作台",
+    "summary_cn": "在一个本地软件里管理 11 个平台的内容：采集选题、监控数据、提取文案、AI 二创视频，再跨平台错峰发布。",
+    "audience": "做多平台账号运营的自媒体创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "productivity",
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
+  },
+  "Clash-Projects/LastWave-Native": {
+    "desc_hash": "373b951736d54b99e1cee5af7ff5c0f4080acd2af8c2e31712dd15364eb998db",
+    "readme_hash": "cb8cdb4cb830673443bba398ca7094883ae8164a7c61d58a24b3d2cace57bdb5",
+    "title_cn": "LastWave：安卓 YouTube Music 客户端",
+    "summary_cn": "在安卓手机上播放 YouTube Music 的第三方客户端，界面好看，支持无损音质、均衡器和歌词等听歌功能。",
+    "audience": "用安卓手机听歌、追求音质的音乐爱好者",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-12T12:56:19+00:00"
   }
 }
