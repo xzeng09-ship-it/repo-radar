@@ -1738,19 +1738,21 @@
     "updated_at": "2026-11-29T12:36:49+00:00"
   },
   "openai/codex": {
-    "desc_hash": "3671ab8f3e67d8937a46c32d7088d071632ab3b1ba3f1b45cca5e5a6ae79ac31",
+    "desc_hash": "9407707311ae5baef58fd2acd2d77243059c67d8a048ada39f081030992a56c8",
     "readme_hash": "9d652c41e030bdb0e959981745aa4bf067b1fdf248a4306f31d11d814c232df2",
-    "title_cn": "Codex：终端里的 AI 编程助手",
-    "summary_cn": "OpenAI 的编程助手，在终端里用自然语言让它帮你写代码、改代码，需登录 ChatGPT 账号使用。",
-    "audience": "开发者",
+    "title_cn": "Codex CLI：终端里的编程智能体",
+    "summary_cn": "OpenAI 的编程智能体，在电脑终端里运行，可登录 ChatGPT 账号或配置 API 密钥后使用。",
+    "audience": "开发者、想用 AI 辅助写代码的人",
     "difficulty": "需要懂技术",
     "category": "ai-coding",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "developer"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "ggml-org/llama.cpp": {
     "desc_hash": "ef409f05bd5431fa9108c006de94d3dd8178f6e3e935b6e3e6dff38939bcc971",
@@ -2746,10 +2748,10 @@
   },
   "stas00/ml-engineering": {
     "desc_hash": "f9acbbb8c889c02bf9f56dc0489110008df49bfeb461191a03e997f00795ec25",
-    "readme_hash": "d086bd8271e817f66783d210089e3b454a86d4e2af1e18ae1265fb1eb011ea92",
-    "title_cn": "机器学习工程开放书：训练大模型的经验合集",
-    "summary_cn": "一本开源技术书，汇总训练和微调大语言模型的方法、脚本与排错经验，面向训练工程师。",
-    "audience": "大模型训练工程师与运维",
+    "readme_hash": "a4b6cc3ba9c72112a46d987db55f897c35472143d1ee2a24b9174d06f6042acb",
+    "title_cn": "机器学习工程开放书：大模型训练与推理指南",
+    "summary_cn": "一本开源技术书，收录大模型训练、微调与推理的方法、脚本和命令，适合训练工程师查阅。",
+    "audience": "大模型训练工程师、运维人员",
     "difficulty": "需要懂技术",
     "category": "learning",
     "secondary_categories": [
@@ -2759,7 +2761,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "trojan-gfw/trojan": {
     "desc_hash": "fa6a3707be22d428aeaa5040db3eb0cf24b59d577264dc8402ebd754141616b8",
@@ -5012,10 +5014,10 @@
   },
   "etcd-io/bbolt": {
     "desc_hash": "4214648654dadccf9a0d36a25201005f439b522e8e80c6c79b8a224f63883d07",
-    "readme_hash": "fd9d260ce35b63920932d62b460066fccf02f85a5dfd168045004ce0daf4a9a3",
-    "title_cn": "bbolt：Go 语言用的嵌入式键值数据库",
-    "summary_cn": "一个用 Go 写的轻量键值数据库，直接嵌进程序里用，不需要单独架设数据库服务器，适合存简单数据。",
-    "audience": "写 Go 程序、需要本地存数据的开发者",
+    "readme_hash": "bc193aee2a3158425601155b0df89244703c01530bc1c9d5804129604c1bb370",
+    "title_cn": "bbolt：Go 语言的嵌入式键值数据库",
+    "summary_cn": "给 Go 程序用的嵌入式键值数据库，不需要单独部署数据库服务器，适合简单存取数据的场景。",
+    "audience": "Go 开发者",
     "difficulty": "需要懂技术",
     "category": "developer",
     "secondary_categories": [],
@@ -5023,7 +5025,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-02T19:07:44+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "webdriverio/webdriverio": {
     "desc_hash": "98d10fc2e196235b6cabec2f5dfa8dfbda840c0be142e5728dd4cc771d2e0715",
@@ -6323,18 +6325,20 @@
   },
   "hashicorp/terraform-provider-azurerm": {
     "desc_hash": "e72bf1c4849d98b4bb3f7292a671ab473352d7cdee050714a18dff6abfe3141d",
-    "readme_hash": "ffd7eb48f62261d51da2642c0a981a43ab4f69dca0514b4689897c52dc033cf6",
-    "title_cn": "terraform-provider-azurerm：用代码管理 Azure 资源",
-    "summary_cn": "让运维和开发者用 Terraform 配置文件批量创建和管理微软 Azure 云上的服务器、网络等资源。",
-    "audience": "管理 Azure 云资源的运维和开发者",
+    "readme_hash": "bbc90428e26c41460cb108518af93ba1e63cebc166eca66033875dd293ae7d18",
+    "title_cn": "Terraform AzureRM Provider：用代码管理 Azure 资源",
+    "summary_cn": "让开发者用 Terraform 配置文件创建和管理 Azure 上的资源组、虚拟网络等云资源。",
+    "audience": "使用 Azure 的开发者与运维人员",
     "difficulty": "需要懂技术",
     "category": "developer",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "selfhost"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "bitsadmin/wesng": {
     "desc_hash": "4e800f30d0be91502a21bc0e2394c2a8a0af814cbf28a9edf71237372986f44a",
@@ -6688,18 +6692,20 @@
   },
   "Chlumsky/msdfgen": {
     "desc_hash": "56f63a2373b7559daf35ab11fafa31063f7427670b5b7c0f0afa1f098b3519d4",
-    "readme_hash": "e11e398e1e402c4c51eafc248fbc2c7b8f98b0da9cac84091b1fde48a266e5df",
-    "title_cn": "msdfgen：多通道距离场生成器",
-    "summary_cn": "这是一个生成多通道有向距离场的工具，用于在实时图形中高质量地渲染字体和矢量形状，适合图形开发者使用。",
-    "audience": "图形开发者",
+    "readme_hash": "4f596e6f27b6b3b6dce4aedfaca23de0e0feeb23dd9ffe2b231f2e79e9e63952",
+    "title_cn": "msdfgen：多通道有向距离场生成工具",
+    "summary_cn": "把矢量图形和字体字形转成距离场贴图，供实时图形渲染使用，也能生成传统单通道距离场。",
+    "audience": "图形与字体开发者",
     "difficulty": "需要懂技术",
     "category": "developer",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "ai-create"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-11-29T12:36:49+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "spring-cloud/spring-cloud-netflix": {
     "desc_hash": "c88a97ee6aa04b12cd4a808ebd7c52cfe715440a6b3610f35f5b4337829eb767",
@@ -7530,20 +7536,20 @@
   },
   "RMvdesi/obsidian-prism": {
     "desc_hash": "9fd4f3c4c67641358e1075f74e5fd667ead84ec9f9f39ebf7a50cd4237844c6a",
-    "readme_hash": "832509e86070544151c7eb1a296b2c9b83e4ebb9a1b7da070933beabb702ac03",
-    "title_cn": "Obsidian Prism：Antigravity 的光学风格界面主题套件",
-    "summary_cn": "为 Antigravity 提供多套深浅主题、右侧停靠栏、模型选择器和像素小宠物等界面美化。",
+    "readme_hash": "597f608ea724d45c84be44cac5424d468fe2ee261d558d3803885ff7ed22b2c4",
+    "title_cn": "Obsidian Prism：Antigravity 的光学界面主题套件",
+    "summary_cn": "为 Antigravity 换上四套深浅主题、右侧停靠栏、模型选择器和像素小宠物，还能设置动态壁纸。",
     "audience": "想美化 Antigravity 界面的用户",
     "difficulty": "需要简单配置",
     "category": "desktop",
     "secondary_categories": [
-      "ai-coding"
+      "ai-chat"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-14T11:30:58+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "sarpstar/cinecode": {
     "desc_hash": "f76e3be56cf1eb8fcf69f85f9dc2563a47e4ffee43b1df35adf27c253e5b62ab",
@@ -7867,20 +7873,21 @@
   },
   "WhiteBr1ck/agy-powertools": {
     "desc_hash": "3b9556560224688b3d6b1f185a7ee83706728256a22a2845ab1e4b00ad5abdad",
-    "readme_hash": "13e0fa3f6ae18465288db880680ec44ad5d1734c7133672e66d2fc605863cbb3",
-    "title_cn": "Agy Powertools：Antigravity 2.0 的界面增强插件",
-    "summary_cn": "给 Antigravity 2.0 加界面汉化、上下文与用量统计、多账号切换和会话分支等增强功能。",
-    "audience": "使用 Antigravity 2.0 的开发者",
+    "readme_hash": "2cea07b280d1fdb1da4aabd15d3a5e9c0780417d4efc2776b3336985bf6e3000",
+    "title_cn": "Agy Powertools：Antigravity 2.0 界面增强插件",
+    "summary_cn": "给 Antigravity 2.0 加中文界面、紧凑排版、上下文与用量统计、多账号切换和会话分支，方便日常使用。",
+    "audience": "使用 Antigravity 2.0 的普通用户",
     "difficulty": "需要简单配置",
-    "category": "ai-coding",
+    "category": "ai-chat",
     "secondary_categories": [
+      "productivity",
       "desktop"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-14T11:30:58+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "INK-Q/agy-fast": {
     "desc_hash": "350161d13c219954ce6fd0560c21d5ad53d41f5a80fb7e1ddaae21882e499e87",
@@ -10542,12 +10549,12 @@
     "updated_at": "2026-12-01T12:57:51+00:00"
   },
   "mxhm11cr/WSM": {
-    "desc_hash": "0014ad9e5a6e8cd5680799acfc7aa40526275c4bed6dcdb397e5bbd02320d1cb",
-    "readme_hash": "740262da66ab5e5caf836a710fc7f87c9b2c1d96e076993656dfaed188ed2592",
-    "title_cn": "WSM：在 Windows 上运行 macOS 应用",
-    "summary_cn": "在 Windows 里开窗口跑 Mac 软件，还能用 Xcode 和 iOS 模拟器，目前仍在开发中不太稳定。",
-    "audience": "需要在 Windows 上用 Mac 软件的开发者",
-    "difficulty": "需要懂技术",
+    "desc_hash": "30f03c1d1c9aeee69c9047861db8b53eb53988d3fd5c465d1eb312c6884ff2e6",
+    "readme_hash": "647843bc4e5f354b761f53048da618b9c0f1d91b13637703ce7439089d0ede36",
+    "title_cn": "WSM：在 Windows 上运行 Mac 应用",
+    "summary_cn": "在 Windows 里以独立窗口运行 Mac 应用，支持 Xcode 和 iOS 模拟器，并接入开始菜单、任务栏和剪贴板。",
+    "audience": "想在 Windows 上用 Mac 软件或 Xcode 的用户",
+    "difficulty": "需要简单配置",
     "category": "desktop",
     "secondary_categories": [
       "developer"
@@ -10556,7 +10563,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-11T12:45:45+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "SandBar-developer/VIctory-SandBar": {
     "desc_hash": "9e6f2322c7e11928a59bd2b621892d072cfcef4519649ba21b75dad067f394f0",
@@ -13975,21 +13982,21 @@
     "updated_at": "2026-12-04T11:59:56+00:00"
   },
   "nvdriver/nvdriver": {
-    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "desc_hash": "5430acf1710f883aedbfb4e5f00644e7b1e79f2cc3ebd97265743ba0481ee6e4",
     "readme_hash": "7be92b74909c3823855ba0b8f99efe5bcbe0794a32efe434083442c420b6ba37",
-    "title_cn": "nvdriver：Linux 上的开源 NVIDIA 显卡驱动",
-    "summary_cn": "用 Rust 写的 Linux 开源 NVIDIA 显卡驱动，目标是替代官方闭源驱动，支持 CUDA、图形渲染和桌面显示输出。",
-    "audience": "折腾 Linux 显卡驱动的技术用户",
+    "title_cn": "nvdriver：用 Rust 重写的 NVIDIA 显卡 Linux 驱动",
+    "summary_cn": "面向 Linux 的开源 NVIDIA 显卡内核驱动，目标是替代官方闭源驱动，兼容 CUDA、Vulkan 和桌面显示输出。",
+    "audience": "在 Linux 上使用 NVIDIA 显卡的开发者与高级用户",
     "difficulty": "需要懂技术",
-    "category": "desktop",
+    "category": "developer",
     "secondary_categories": [
-      "developer"
+      "desktop"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-06T04:48:06+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "dmtrKovalenko/fframes": {
     "desc_hash": "357c1cbf85616bc7babdd64abb0f122ddfc35f3798ad9173988e5dad6b1a5b18",
@@ -17478,18 +17485,20 @@
   },
   "Lemxy/WinRust": {
     "desc_hash": "626743231cade0462f284a4865c2e69bcc180404e9e5ddad4b43d795ebd5c82c",
-    "readme_hash": "48b4e2244a502558f0fc7b0db8064a6669d037617af6dd35534b0339cd9f9ac5",
-    "title_cn": "WinRust：用 Rust 重写的 Windows 任务栏与文件管理器",
-    "summary_cn": "一个安装包就能替换 Windows 任务栏、文件资源管理器、文件搜索和任务管理器，主打轻量快速；安装前会关闭系统搜索，建议先在备用机试用。",
-    "audience": "想精简 Windows、愿意折腾系统的用户",
+    "readme_hash": "8ba785cd70bf760384152b4f4f69412f830bdcf91d5d18153e7b7a706bcb30e9",
+    "title_cn": "WinRust：用 Rust 重写的 Windows 外壳",
+    "summary_cn": "一个安装包替换 Windows 任务栏、文件管理器、文件搜索和任务管理器，界面原生、体积小、速度快。",
+    "audience": "想精简 Windows 的普通用户",
     "difficulty": "需要简单配置",
     "category": "desktop",
-    "secondary_categories": [],
+    "secondary_categories": [
+      "office-tools"
+    ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-14T11:30:58+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "margbug01/MyDouyin": {
     "desc_hash": "d9917dce3992a5af673714575c7b7a070ad5845fc03f7bd20c47ab8a85b3eee1",
@@ -18855,11 +18864,11 @@
   },
   "tiann/iDroid": {
     "desc_hash": "0e6641e08a4a67c4e9791dc4dd7122098e9461b7fd2e221ac0cbe57da4b243b7",
-    "readme_hash": "d83cdad0db13c3f3f39bd57d0eba193bee66d380ce6436e49de87f20842cb32d",
-    "title_cn": "iDroid：在安卓手机上运行 iOS 的实验项目",
-    "summary_cn": "在安卓手机里以普通应用方式运行未修改的 iOS 系统，可到主屏幕并安装部分 .ipa 应用，无需 root 或刷机。",
-    "audience": "喜欢折腾手机系统的技术爱好者",
-    "difficulty": "需要懂技术",
+    "readme_hash": "5121b4a439b12e3af4bc502d3a6670dfe329c9fc6fd06075b6c4ad1c94239ee2",
+    "title_cn": "iDroid：在安卓上运行 iOS 的应用",
+    "summary_cn": "一个普通安卓应用，无需 root 或刷机即可在手机上运行 iOS 系统与部分应用，目前仍在开发中。",
+    "audience": "安卓玩机爱好者、技术尝鲜者",
+    "difficulty": "需要简单配置",
     "category": "games",
     "secondary_categories": [
       "desktop"
@@ -18868,7 +18877,7 @@
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-14T11:30:58+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "51bodila/quant-trading-math": {
     "desc_hash": "80c55a4907103de1d31ded32d9223074558a942e0ec9c1a529d9560b19b662b4",
@@ -23937,20 +23946,20 @@
   },
   "rokartur/rscode": {
     "desc_hash": "3fe956049e6f64cf34aa4ef3c3a46aa99fd377125b11a1fccba177ce1938a92a",
-    "readme_hash": "cb37fb93f51770d73a3f81e3cf1035d23b78825c82b7a46525269f8c2681c5f8",
+    "readme_hash": "395f3d08014098f8afe66b79265a09200bf6b7fb5db8304313cab65e2ac318a5",
     "title_cn": "RSCode：用 Rust 重写的 VS Code",
-    "summary_cn": "把 VS Code 用 Rust 重写，界面和快捷键保持一致，扩展照常可用，启动更快、内存占用更低。",
-    "audience": "想用更轻量代码编辑器的开发者",
+    "summary_cn": "把 VS Code 用 Rust 重写的编辑器，界面、快捷键和扩展接口保持一致，启动更快、占用内存更少。",
+    "audience": "开发者、对编辑器性能敏感的人",
     "difficulty": "直接下载使用",
-    "category": "ai-coding",
+    "category": "developer",
     "secondary_categories": [
-      "developer"
+      "desktop"
     ],
     "low_confidence": false,
     "model": "deepseek-flash",
     "provider": "deepseek",
     "llm_success": true,
-    "updated_at": "2026-12-14T11:30:58+00:00"
+    "updated_at": "2026-12-15T17:34:27+00:00"
   },
   "KKKKhazix/human-writing": {
     "desc_hash": "5e26607a12fb6e684b9c2dc2adb93f68da67fe96df08dfcf2e531b1362013e0d",
@@ -24034,5 +24043,1754 @@
     "provider": "deepseek",
     "llm_success": true,
     "updated_at": "2026-12-14T11:30:58+00:00"
+  },
+  "walidboulanouar/freefall": {
+    "desc_hash": "0970d2af95190d59881521df959967d28d5c1d9f400813ca621125fe93d3ab62",
+    "readme_hash": "ec94f104e1760f8943500e57d32477d8d61e8979e17f09cee51fd001ba6b5731",
+    "title_cn": "Freefall：macOS 语音加屏幕 AI 助手",
+    "summary_cn": "在 Mac 上用语音说出需求，它会看你的屏幕并帮你点击操作，可接入 OpenAI、Gemini 或本地模型。",
+    "audience": "想用语音操控电脑的 macOS 用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "productivity",
+      "ai-coding"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "saadkamal/opensky": {
+    "desc_hash": "712f5f383d24956504dc59e3f586724b29eea2f737f8cbd7c305a5821f37c442",
+    "readme_hash": "62782b08ed78d17da5f70d18d1ec1152849c71f42d97d722867ad9ee3d143664",
+    "title_cn": "Opensky：跨平台桌面语音控制助手",
+    "summary_cn": "用语音或文字指挥电脑打开应用、点击、输入，支持 macOS、Windows 和 Linux，可自选模型。",
+    "audience": "想用语音或文字操控桌面的普通用户",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "vanwayplus/open_solved_jepa": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "0cf3d5fe2435be985be3d1007c41a6882da6d4fa9f22b1bdea6085691705a157",
+    "title_cn": "open_solved_jepa：JEPA 论文的第三方复现与实测",
+    "summary_cn": "对一篇热传 JEPA 论文做独立复现和基准测试，附技术报告与中文解读，适合关注 AI 研究的人。",
+    "audience": "AI 研究者和想了解该论文的读者",
+    "difficulty": "需要懂技术",
+    "category": "learning",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "ds-kimi/keytremor": {
+    "desc_hash": "701d3fe7faa21abf17e598213ca7233f6b7757d4a577b1b83ce7af90f6363b10",
+    "readme_hash": "d14c6b1fe4675f172d32e964c0b449e79d360711455d18475c4d5338b7e020a8",
+    "title_cn": "keytremor：用笔记本传感器读取按键的实验",
+    "summary_cn": "演示 MacBook 内置运动传感器如何被用来推断你敲了哪些键，并给出检测与防护方法。",
+    "audience": "关注隐私安全的技术爱好者",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "RitOnchain/awesome-free-fable": {
+    "desc_hash": "30af8164656b043e5ac92fca750a37bc526bd953934e82d1d54d9f839ef2be85",
+    "readme_hash": "5df825fd4002cc32a57a5689c61d6e82134c232b9022c50e41ddf425de103c6a",
+    "title_cn": "awesome-free-fable：本地免费编程 AI 部署指南",
+    "summary_cn": "一份分步教程，教你在自己电脑上用 llama.cpp 跑免费编程模型，并接入 VS Code 或 OpenCode，无需 API 密钥。",
+    "audience": "想本地跑编程 AI 的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "IdentityCop/car-negotiation-skill": {
+    "desc_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "readme_hash": "1af23483eb10ec47c0644c0f7b66bc1fcf492d8939a9569847423b0298476c5a",
+    "title_cn": "car-negotiation-skill：Claude 买车砍价技能",
+    "summary_cn": "给 Claude 装上的买车技能，帮你查优惠、比库存、群发邮件向多家经销商询价并核对报价。",
+    "audience": "准备买车的普通消费者",
+    "difficulty": "需要简单配置",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "joranemla/hotd0g-files": {
+    "desc_hash": "d95e613477cb9669bf613c56cfc1aee1966ed88d94eab79a64341f818a36bcef",
+    "readme_hash": "d86fdba24a805fc7a84e49e4db7d970d4cb300743970de1651ce7e6df0ce6bc5",
+    "title_cn": "hotd0g-files：iOS 文件浏览与数据管理工具",
+    "summary_cn": "在 iOS 上浏览各应用的数据目录，备份、恢复、清理缓存，还能查看崩溃日志和数据库文件。",
+    "audience": "想管理 iPhone 应用数据的进阶用户",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "BraDeep-AI/AI-HotStuff": {
+    "desc_hash": "8add01c1c14284c9de7af97a83da7155cf7ce00efe91a9dcd6301f4414aa89e6",
+    "readme_hash": "a6f9259fbcdd83ca0b161b6827e012d3b8f63e6e4b8004ade3fb11dff4ed30bc",
+    "title_cn": "AI-HotStuff：AI 图片视频生成服务",
+    "summary_cn": "一个 AI 生成图片和视频的在线服务，README 内容极少，具体功能与使用方式无法确认。",
+    "audience": "想尝试 AI 生成图片视频的用户",
+    "difficulty": "直接下载使用",
+    "category": "ai-create",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "budongdaimadejilao/BandPilot": {
+    "desc_hash": "8348366d3067ffcfab8a87352b2d2477c1cae1df284ac0b1f7bbbe081d3e1184",
+    "readme_hash": "17231c74b06bc7a184c831b632879730df4b85af918e7ab4d2011e0f6d320c7a",
+    "title_cn": "BandPilot：手机频段诊断与锁定工具",
+    "summary_cn": "帮你查看手机当前驻留的 4G/5G 频段，结合测速推荐更合适的频段，并在有权限时锁定频段。",
+    "audience": "想优化手机网络、愿意折腾 root 或 Shizuku 的用户",
+    "difficulty": "需要懂技术",
+    "category": "desktop",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "icodehq/opensky": {
+    "desc_hash": "978b33beb33956da7710dd4ef4ddc7f6674869444da3eb8540a6b57536ed7fb6",
+    "readme_hash": "7234c6d0c04b1937690f057567a3cc2b01474a9b8049915bc3ef5530d89210c7",
+    "title_cn": "OpenSky：本地优先的电脑操作助手",
+    "summary_cn": "用语音或文字说出目标，让 AI 在电脑上帮你点击、输入、打开应用，模型可跑在本机。",
+    "audience": "想用 AI 自动操作电脑、注重隐私的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "soflomart/proof-of-humanity": {
+    "desc_hash": "21faeb140d68449b1404f8373cefce4d4ab7d5ccb0e26adc0d5e787c1f92e67a",
+    "readme_hash": "28765c26c1ec67c83bd215f3a4d1cc74f74a5df7990124d3b206cf3529e7f14d",
+    "title_cn": "Web4：只认人类的网络层",
+    "summary_cn": "一个实验性项目，尝试验证访问者是真人、拦截 AI 爬虫，并封存 2022 年前的人类网页。",
+    "audience": "关注 AI 内容治理与网络隐私的技术爱好者",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "current/matter": {
+    "desc_hash": "caf29e670360d5e2ad59653a20d59ad2d01f06be127d78de940c9cad48d51cda",
+    "readme_hash": "79bafd1a884d089ae98b847664fb7c9633f1d21fe2200c8307f0060e5724cd8a",
+    "title_cn": "Matter：统一管理多个编程 AI 的工作台",
+    "summary_cn": "在一个窗口里同时运行 Claude Code、Codex 等编程助手，还能用手机或浏览器远程查看和回复。",
+    "audience": "同时使用多个 AI 编程工具的人",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "BioVista-ai/faceswap": {
+    "desc_hash": "6ee4572cd51caa0a14a499527badd763f7912cf6423ff7ff2f167227b12455be",
+    "readme_hash": "b5f79ead5a525a364e53d7b3e95c6d3a13ae1e258cb9aab46f4de6dd9daf36df",
+    "title_cn": "AI Face Swap：实时换脸工具",
+    "summary_cn": "在 Windows 上一键安装，可实时换脸，并通过虚拟摄像头在 Zoom、Meet 等视频会议中使用。",
+    "audience": "想体验实时换脸效果的用户",
+    "difficulty": "直接下载使用",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "CircleWarden/jenny-mod-redesigned": {
+    "desc_hash": "c19c725f23c02fb6f153a2e3ebc181f7daa8c8a27fa0408e26d6aef5a1900181",
+    "readme_hash": "6a3d95d370f10c5cd12f17474cf31051df16fc4bc294082491b0a956993ec6b7",
+    "title_cn": "Jenny Mod 重制版：Minecraft 同伴模组",
+    "summary_cn": "为 Minecraft Java 版 Forge 提供重制界面的同伴 NPC 模组，支持 1.18 到 1.21.11 版本。",
+    "audience": "玩 Minecraft Java 版并会装模组的玩家",
+    "difficulty": "需要简单配置",
+    "category": "games",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "fishaudio/fish-realtime": {
+    "desc_hash": "a8cf532a48a9a35a6316ec9ff844dc9f727431eb8e6fd805496f7673671fc4bc",
+    "readme_hash": "3d63de3f30c9f2bbd20e112b46777ebe493e4b5a37fa94e8e674118524706250",
+    "title_cn": "Fish Realtime：实时语音对话模型",
+    "summary_cn": "开源的实时语音对话模型，可自建部署，配合 Fish Speech 实现低延迟的语音交互。",
+    "audience": "想自建语音助手的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "EschatiaLabs/localdive": {
+    "desc_hash": "997892edbb5b92e9cf33edf1fa93894255978de4fb7e2a788b06916f4aa5c601",
+    "readme_hash": "9386fdcd5a31d2be94a09cae44f702e0a3fb0b9f7874eab927fcc932aa935be4",
+    "title_cn": "localdive：本地语音操控电脑",
+    "summary_cn": "对着电脑说话，它用本地模型听懂、回答并执行点击等操作，数据不出本机。",
+    "audience": "想用语音控制电脑、重视隐私的用户",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "A7s-AI/a7s-builder": {
+    "desc_hash": "10dc73ce877a0f76bf9860ab583cebe433d665d23808a72f78115aba34125482",
+    "readme_hash": "99f0a9dac7293d25cf2238032a3819c9f960b83bde508938a977aa4dd4aee9cd",
+    "title_cn": "a7S Builder：把一句话需求变成可上线的 AI 产品",
+    "summary_cn": "在 Codex、Claude Code 等 AI 编程助手里读一份说明，就能把一句需求做成跑在 Cloudflare 上的产品并本地预览。",
+    "audience": "想用 AI 快速做产品原型的开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer",
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "directed-games/charbaby": {
+    "desc_hash": "18f48c72d9308e3d9c309dbf87b147dcde55c171c3eda8329ce7bc1c4aeb36d3",
+    "readme_hash": "52fda18ef4fb1ba047089a11e7a6c9b2844e921ddfc294390cdf152785f0cec4",
+    "title_cn": "charbaby：用几张照片生成带骨骼和贴图的 3D 角色",
+    "summary_cn": "把一组参考照片在本地转成带骨骼、带贴图的写实 3D 角色，可导出给 Three.js、Blender 或 Unreal 使用。",
+    "audience": "做 3D 角色和游戏美术的人",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "games"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "vibegameengine/mesh-2-hair": {
+    "desc_hash": "3fd029416673cecae09ec490e5b70b1b24ec382c629cb608cacef2e91f090b04",
+    "readme_hash": "5d1b6ddf20fa7e6b398dca01887a0ee7ac7e9bb35122a86aaecf6eba38102e6f",
+    "title_cn": "mesh-2-hair：把单个 GLB 头像变成可梳理的 3D 头发",
+    "summary_cn": "在浏览器里把烘焙成一体的 GLB 头像拆出头发、胡须和眉毛，生成可梳理的毛发曲线并导出给 Blender 或 UE5。",
+    "audience": "做 3D 角色和游戏美术的人",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "games"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "inspatio/InSpatio-R2S2R": {
+    "desc_hash": "3d8d09c0206960c9a1e89fc63a3e8c784480fa455fd4f95beabc956e35c68e63",
+    "readme_hash": "72eff4856f0b0f058f66361ede80536e76cbf6fe2e9750a548d8893727aa1264",
+    "title_cn": "InSpatio-R2S2R：从真实工位到仿真再到真机的机器人操作框架",
+    "summary_cn": "把真实工作台重建到仿真里，用仿真演示训练抓取放置策略，再部署到真实机械臂上执行。",
+    "audience": "机器人研究与具身智能方向的工程师",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "sumjainceo/bitcode": {
+    "desc_hash": "bb1b8b47b7a9e0c7e4409d6f593932b9f3b6968c45073cb8df376396e953559d",
+    "readme_hash": "5cc7c57d9600b4696fb7443e2764e610b8b7ec5364ff7ef9776b9e1e45bc1cdf",
+    "title_cn": "bitcode：用比特币密钥加密的 Solana 代币方案",
+    "summary_cn": "一套把 Solana 代币的发行、余额和记录绑定到比特币密钥与链上的协议实现，含 Rust 核心、合约和 SDK。",
+    "audience": "区块链协议与密码学方向的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "DrHazemAli/well-architected": {
+    "desc_hash": "4331e4e3745988662b68a120e4f4222a5b6fe02085128779c2d9ca04abcd9252",
+    "readme_hash": "ac115e1dcba7959d1ce91bd0326c5df0edfa85c7f2973a785332fd460e8ad4ed",
+    "title_cn": "Well Architected：给 AI 编程助手用的架构技能合集",
+    "summary_cn": "一份面向 AI 辅助开发的架构技能合集，含 138 个技能、参考资料、检查规则和命令行工具，覆盖安全、可靠性等主题。",
+    "audience": "做企业级系统的架构师和开发者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "collections",
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "oil-oil/xhs-check": {
+    "desc_hash": "eff0d2f96d017b566cb84abc80a525f9fac5bb6ec4facffddd9e62e2fe5608b2",
+    "readme_hash": "021d5e9b1fd0c19bfff92a5a261729711074788ffe8f83298d09465824ffe194",
+    "title_cn": "xhs-check：小红书发布前的过审与限流检查技能",
+    "summary_cn": "发布前检查字幕、画面、标题和封面，指出可能被限流的地方并给出改法；发布后可用自己的账号数据校准规则。",
+    "audience": "在小红书发内容的 AI 类创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "octopus7/rustlab": {
+    "desc_hash": "9727e2c9e59e4246775a36ba968395bff8b51080ed42090fd96a7e101d2a01a6",
+    "readme_hash": "746bf1f77f601921099e4043bc7ec10fac65cfba2b357b0c279b79e4a21a5b0f",
+    "title_cn": "Rust Lab：Rust 写的 3D 特效与动画实验合集",
+    "summary_cn": "一个 Rust 实验合集，包含 3D 特效展示与离线渲染工具，可浏览数百个特效并导出图片。",
+    "audience": "对图形特效和 Rust 感兴趣的开发者",
+    "difficulty": "需要懂技术",
+    "category": "games",
+    "secondary_categories": [
+      "ai-create",
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "ruthbhatia/navicat-for-postgresql-17": {
+    "desc_hash": "3befd3f40caadc1d051ad043d16704d7d81a9f4dcfed76ec5871a286b8fc49dc",
+    "readme_hash": "695f382d0c7e08bd78714afa7b39fdb08051156756b30d9fa8728755491f6812",
+    "title_cn": "Navicat for PostgreSQL 17：Windows 上的 PostgreSQL 数据库管理客户端",
+    "summary_cn": "在 Windows 上连接 PostgreSQL 数据库，用可视化查询构建器写 SQL、浏览表结构，还能做数据建模和迁移。",
+    "audience": "需要管理 PostgreSQL 数据库的开发者或运维人员",
+    "difficulty": "需要简单配置",
+    "category": "developer",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "owens-denise/audio-imperia-nucleus": {
+    "desc_hash": "0af1458d5a084ca7b7bb15273e8d1ebdc399860aa3d6443ada9630e44cc58dc0",
+    "readme_hash": "74e17836a92db0dcf4a399359e236f7b4100fa5c7f0b1324c6d9aaea6e2f3fff",
+    "title_cn": "Audio Imperia Nucleus：管弦乐采样音色库",
+    "summary_cn": "给影视和游戏配乐用的管弦乐采样库，可叠加弦乐铜管音色，并用内置琶音器自动生成节奏。",
+    "audience": "影视、游戏配乐的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Mooncoolcache/chaos-vray-6-for-maya": {
+    "desc_hash": "79dcf9643bd6057c635875ae3f9789c35069d23fb241992348e0ce279d684da5",
+    "readme_hash": "c21a320419c1b00c3d8a4b92e4efaa92debfd7a32b625be647218cbcf35aeecd",
+    "title_cn": "Chaos V-Ray 6 for Maya：Maya 的 CPU/GPU 渲染器",
+    "summary_cn": "在 Maya 里用 CPU 或 GPU 渲染三维场景，通过 V-Ray 帧缓冲查看结果并调整采样和灯光缓存。",
+    "audience": "三维美术和建筑可视化从业者",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "smallquietdata/analog-obsession-pre-f00": {
+    "desc_hash": "db02e3ac9d81324a2d835e96e540174b677d98466bc45076a281d0443768d40f",
+    "readme_hash": "f332ddb1c4b1d504680f7d370915be245e2e18a6f16bd2774365327663e02e90",
+    "title_cn": "Analog Obsession Pre F00：模拟经典调音台前级的音频插件",
+    "summary_cn": "加载到 DAW 音轨上，通过增益和音色旋钮给声音加上模拟前级的饱和染色。",
+    "audience": "录音和混音的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "owlsandopen1989/native-instruments-passive-eq": {
+    "desc_hash": "ebfb1d476769787504d394d7fbb51b01ea5b5fc16f3b0850db7efb1c9d6c11f3",
+    "readme_hash": "f043dbad725b03964016a96396f82a93c831e1c6adf739f29f7de6f783cdbe12",
+    "title_cn": "Native Instruments Passive EQ：模拟电子管硬件的四段均衡器插件",
+    "summary_cn": "在 DAW 里对音轨做四段均衡调节，可分别处理左右声道，并对比调整前后的声音。",
+    "audience": "混音和母带处理的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Querfaj/altair-hyperview-2024": {
+    "desc_hash": "ed49c807cd69eb3f153c9a33133a29767f9aa6782aa9c1bd7cf3c2531ce1a550",
+    "readme_hash": "b7fd4e1c953e54d3f338f7c3610bf0423ea80c6012385130d74e5abb71165a96",
+    "title_cn": "Altair Hyperview 2024：FEA/CFD 仿真结果后处理工具",
+    "summary_cn": "打开仿真结果文件，用三维视图查看云图和动画，并导出报告图片，方便工程人员检查计算结果。",
+    "audience": "做仿真分析的 CAE 工程师",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Owl-rock2006/unfiltered-audio-lion": {
+    "desc_hash": "7b88179d64e6264f3421b9606c08d57dd1a12404a9f94d2991cd800d6a114d17",
+    "readme_hash": "43724568e4c0544640a7a4b75f1ec3deed278f036d19578169f71ab6a4653728",
+    "title_cn": "Unfiltered Audio Lion：模块化合成器插件",
+    "summary_cn": "在 DAW 里用双振荡器和拖拽式调制矩阵设计音色，并叠加内置效果器做声音设计。",
+    "audience": "声音设计师和音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "serverlabsowl84/heavyocity-scoring-trailer-percussion": {
+    "desc_hash": "3f5d114cb12744dc1539ddd5508349a38ed43ede8f949697fdfeb80c3cd243d1",
+    "readme_hash": "64ddd1b413ba034f5ebf6b969c9ab03bdaaf215c3b27e7a80f4738158d54981f",
+    "title_cn": "Heavyocity Scoring Trailer Percussion：预告片打击乐采样库",
+    "summary_cn": "给预告片配乐用的打击乐采样库，包含混合鼓组、电影感重击和跟随工程速度的循环节奏。",
+    "audience": "影视配乐和预告片音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "openwaka/openwaka": {
+    "desc_hash": "9fcd911106d1b309aad58a2c4a17232f3d9404e198e9a2a681f1b1d796a20ef0",
+    "readme_hash": "f911f3ab1ba30f391b0de204f24d78f7de08e19a1467a035439b1ecc1ff527a3",
+    "title_cn": "OpenWaka：可自建的团队 AI 员工",
+    "summary_cn": "在 Slack、Telegram 等团队聊天里雇一个 AI 员工，帮你查资料、处理任务并交付结果，可自建部署。",
+    "audience": "想给团队引入 AI 助手、愿意自己部署的技术负责人",
+    "difficulty": "需要懂技术",
+    "category": "ai-chat",
+    "secondary_categories": [
+      "productivity",
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "merge-online/sql-prompt-11": {
+    "desc_hash": "8390558a55b9dcf3de904fb222f230088210f32b87875ac9cdfdd98c90f6f77c",
+    "readme_hash": "db2430ea76b45e2d4f9f936f10e3c161c6d41e0a23afb86781d7faa8ea83d9cf",
+    "title_cn": "SQL Prompt 11：SSMS 里的 SQL 补全与格式化插件",
+    "summary_cn": "在 SQL Server Management Studio 里自动补全 SQL 语句、一键格式化脚本，并插入常用代码片段。",
+    "audience": "使用 SQL Server 的数据库开发人员",
+    "difficulty": "需要简单配置",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Thompsonjessica1995/cinesamples-cinewinds": {
+    "desc_hash": "4755107b976a864050b2e5b4e034824192bd123821606e6ccfebfa24b8d1860f",
+    "readme_hash": "a0cd2b22f34a5e755300cfdbfa6c6963fea197f0c67042db826e85a57ec87ee9",
+    "title_cn": "Cinesamples Cinewinds：影视配乐用的木管采样音源",
+    "summary_cn": "在 Kontakt 里加载木管乐器采样，用 MIDI 键盘演奏连奏、断奏等奏法，为影视和游戏配乐。",
+    "audience": "做影视或游戏配乐的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Riverideowl/fuse-audio-labs-vpre-376": {
+    "desc_hash": "20fc0e6be14718e900558bd1fa34ecabf2a3f2590317d5c6499d1ff35f43d1bd",
+    "readme_hash": "c479b193924db68e9a04b776f0f71c31bd828cef5b0ee0beda9ed841f0420ce8",
+    "title_cn": "Fuse Audio Labs Vpre 376：模拟电子管前级的混音插件",
+    "summary_cn": "在 DAW 里给音轨加上电子管饱和与均衡染色，让人声、鼓组听起来更有复古质感。",
+    "audience": "在电脑上做混音的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Old-tech-fire/reason-studios-reason-13": {
+    "desc_hash": "c73f3f65812574639f9054c5eda1d1de3c7e4d5ffa452417211899522271ccbc",
+    "readme_hash": "52b6cfd2610e1b7660a2334ecbbe1918db3c87fc6740c50c7ddd3151c8c5005e",
+    "title_cn": "Reason 13：带模块化机架的编曲软件",
+    "summary_cn": "用虚拟机架加载乐器、在时间线上录音编曲，并用调音台完成混音，做完整的音乐制作。",
+    "audience": "想自己编曲和混音的音乐爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "t3amch/ptc-windchill-13": {
+    "desc_hash": "32f22a60136a269e56594142385cba6cdd4061fe3dc74efd74378673610d334e",
+    "readme_hash": "36199fe55c9fa2338012b636234e16e39e1696be17d653c98161e0b214d12667",
+    "title_cn": "PTC Windchill 13：企业级产品数据与变更管理平台",
+    "summary_cn": "把 CAD 图纸、物料清单和变更申请集中管理，让工程团队按流程审批和同步修订版本。",
+    "audience": "制造企业的工程与研发团队",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "syncshort/devart-dbforge-studio-oracle-6": {
+    "desc_hash": "1394dccaf08930fb85abc97a435a384136df15fe11a271b55fc5d2a9b2a9742c",
+    "readme_hash": "f05c98e26b9898176fd87ec0ad0661736bdc5b6f05e650d1d6756e9ceb4bc94e",
+    "title_cn": "DbForge Studio for Oracle 6：Oracle 数据库开发工具",
+    "summary_cn": "连接 Oracle 数据库后写 SQL、调试存储过程、对比两个库的结构差异并导出查询结果。",
+    "audience": "使用 Oracle 数据库的开发与运维人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "ai-coding"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "soft-lab-works/dassault-abaqus-explicit-2024": {
+    "desc_hash": "3a9c7ba92d545efcbd4d77262a50e7f75b9f8fa457cd3cc4513582a35aa0fa7f",
+    "readme_hash": "6c37bdeb82d1148b92c12090773027255c0ba52b8cf48515b4d7176a1230aeb3",
+    "title_cn": "Abaqus Explicit 2024：冲击与碰撞的显式动力学仿真",
+    "summary_cn": "打开模型设置显式动力学分析步并提交计算，查看碰撞、冲击等非线性力学事件的仿真结果。",
+    "audience": "做结构仿真分析的工程师与研究人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "shirleyd4327/east-west-hollywood-orchestra-opus": {
+    "desc_hash": "caa6a68c24a713cba2c9e04d0934db516b47b2ecb265ba5e9040f1c7c249badc",
+    "readme_hash": "c12a360e0657ee6e8f4767cb4cff77172b4f0199164d17385a49be863eeef314",
+    "title_cn": "East West Hollywood Orchestra Opus：管弦乐采样音源与播放器",
+    "summary_cn": "在 Windows 上加载管弦乐音色，用 MIDI 键盘演奏弦乐、铜管、木管和打击乐，并在内置混音器里平衡各话筒位置。",
+    "audience": "做配乐或编曲的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "santiagorastogi2008/audiothing-vinyl-strip": {
+    "desc_hash": "84796bbad820b626fed324638fe05088ea4db7a2d222e461f4eb06ec1951429e",
+    "readme_hash": "a6ec6ad46b2ddba39a4b2423576f3ddbf3c551157436ff6efdc9219dd55c57ca",
+    "title_cn": "Audiothing Vinyl Strip：黑胶与磁带质感效果插件",
+    "summary_cn": "在 DAW 音轨上加入唱片和磁带味道，可调抖晃、爆豆噪声和饱和，让声音听起来更复古。",
+    "audience": "音乐制作人和混音爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "repofastsky/klevgrand-tomofon": {
+    "desc_hash": "bcbdfab647353d4f961ff425a553a770bdabf0676e3a178c3e9319abc66de4c5",
+    "readme_hash": "d8a06a75e5c1c86cdd6aa725ee91e08c15324387f7f0c80e3c7889f0a53b7d31",
+    "title_cn": "Klevgrand Tomofon：把音频采样变成可演奏合成音色",
+    "summary_cn": "导入 WAV 或 AIFF 采样，生成音色映射后用 MIDI 键盘演奏，适合做声音设计和实验音色。",
+    "audience": "声音设计师和作曲者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "ramto04/audiothing-outer-space": {
+    "desc_hash": "6515e24a23af323c9e5c84f783ee3966ed284edc6886483d30cfdc9ed77af070",
+    "readme_hash": "698b097317df0723c2c7a6cd87250fb651f5d1e9675a27eb58d2a33ce25260b1",
+    "title_cn": "Audiothing Outer Space：磁带回声延迟插件",
+    "summary_cn": "在音轨上模拟老式开盘磁带延迟，可调回声时间、反馈和磁带抖晃，还能跟随工程速度同步。",
+    "audience": "音乐制作人和混音爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "querybestcool/tal-noisemaker": {
+    "desc_hash": "90dec29e2b91318a8a410c8ea99dbb099a41b8df0da51f29c11f5c0381f8ef01",
+    "readme_hash": "7971434c5eeb873ef3393124b00c099ac81acc048a7145cd4c1d02a0a87d1d80",
+    "title_cn": "Tal Noisemaker：噪声质感与打击乐音色插件",
+    "summary_cn": "用白噪、粉噪、棕噪等噪声源生成质感和打击乐音色，再用滤波和包络塑形，适合做音效铺底。",
+    "audience": "音乐制作人和声音设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "parkeromkar1/tal-togu-vocoder": {
+    "desc_hash": "ebec5a0fb9191a22789de468ce8e4611103d72562f42519d1f5769930e80cd86",
+    "readme_hash": "11eec6ee66a0c5d8080f290c505fa96590208c5bb81526ae4562517339729270",
+    "title_cn": "Tal Togu Vocoder：实时机器人人声效果插件",
+    "summary_cn": "把人声轨变成机器人式合成人声，可调频段和共振峰，也支持麦克风实时输入监听。",
+    "audience": "音乐制作人和人声效果爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "omkarruiz/siemens-solid-edge-2024": {
+    "desc_hash": "e33ca27e478a111814fc90e7e95e0e442ee7b2bd087e34fc2f5e0f8fd3a7ec21",
+    "readme_hash": "7789484a279c75b50d9da9049437cc004bd11d8300a93b45f960387aade9cd3b",
+    "title_cn": "Siemens Solid Edge 2024：机械设计与三维 CAD 软件",
+    "summary_cn": "在 Windows 上做零件和装配体建模，支持同步建模直接改几何，适合机械设计工作。",
+    "audience": "机械工程师和 CAD 使用者",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "labslong2003/origin-lab-originpro-2026": {
+    "desc_hash": "7479befdc276d45789e7730aa7506fa93c5f21c0b21415392b6f1f828b3f88a0",
+    "readme_hash": "f925c4951e316f679257645826ee8ee551b779bbdc0b8f5006466e82a8c0b644",
+    "title_cn": "Origin Lab Originpro 2026：科研数据分析与绘图软件",
+    "summary_cn": "导入实验测量数据，做散点图和曲线拟合，导出适合论文发表的图表。",
+    "audience": "科研人员和工程师",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "kirannovikov/unfiltered-audio-dent-2": {
+    "desc_hash": "0b98bbf8764ae8f46d3bafe456574436356cf09cc0d704e7d06457378a3a4397",
+    "readme_hash": "564c50d86d3de962aba3eeb302e9a28f276b6ac3f5816853fbb90af3a0bb3e2d",
+    "title_cn": "Unfiltered Audio Dent 2：双级失真与调制音效插件",
+    "summary_cn": "在 Windows 的 DAW 里给音轨加失真和波形塑形，还能用调制做出有节奏感的音色变化。",
+    "audience": "做音乐、混音和声音设计的 Windows 用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Taylor-janet-2007/audiothing-wall-of-sound": {
+    "desc_hash": "a3e461b53d8687dc0b1eceda9cd707132d768f300196d4479a2463c435fea60c",
+    "readme_hash": "cf78448f9024e4a4fe783cc1347166f241ef2c6753341bc6c953732e9ac8cdb1",
+    "title_cn": "Audiothing Wall Of Sound：卷积混响与箱体模拟插件",
+    "summary_cn": "给混音加载真实空间采样和箱体模拟，让声音带上房间感和音箱味道。",
+    "audience": "混音师和音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Stardata986/ansys-maxwell-2024-r2": {
+    "desc_hash": "71b6d3ac3eaa066e7a2abbe80d3e2a2338546e9baa26736fce3fa62617e20592",
+    "readme_hash": "499c71cbd1d193aa0c4dc6c2558ff000d86ba4f5b5cb697ae6b3d6ce970253c7",
+    "title_cn": "Ansys Maxwell 2024 R2：三维电磁场仿真软件",
+    "summary_cn": "在 Windows 上对电机、变压器和无线供电部件做电磁场仿真，查看磁场分布、转矩和损耗。",
+    "audience": "电气与电机设计工程师",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Rafaelonline30/ptc-creo-elements-direct-21": {
+    "desc_hash": "2baa04a66c72417fa9ca42fab6346a05dd0302ab50bf864c9989df75e9c7f346",
+    "readme_hash": "29adf6ef443dacc80c28c8ff447c7619ba955ced8746f2a4c29162e5c48bad1e",
+    "title_cn": "PTC Creo Elements/Direct 21：直接建模 CAD 套件",
+    "summary_cn": "在 Windows 上直接拖动面或边修改三维模型，也能画二维工程图并管理装配体。",
+    "audience": "机械设计与 CAD 使用者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Matthewjoshi/boris-fx-optics-2024": {
+    "desc_hash": "2b5f8ea9b62f9d273cfcebe16b0665e57a8ce87ced51934f2c7ce1ee74fc502c",
+    "readme_hash": "8e08ce6ee049a8a153f85fdbc3514270bfc9763fc6a8a8bf08b80b29d52dd3aa",
+    "title_cn": "Boris FX Optics 2024：视频合成与抠像特效插件",
+    "summary_cn": "在剪辑软件里给视频加特效、做抠像和动态图形，效果可叠加并实时预览。",
+    "audience": "视频剪辑与后期制作人员",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Marcusdas39/steinberg-padshop-2": {
+    "desc_hash": "dee64e8b803b1b5c2d03c9844c608744a4ec1b192b5443d0dfe0c39c625c64b5",
+    "readme_hash": "c4860b2c07df69da82357611fc10b967a5f559b87118dfd8bfa50f4d32912b4b",
+    "title_cn": "Steinberg Padshop 2：颗粒与频谱合成器插件",
+    "summary_cn": "把 WAV 或 AIFF 采样拖进插件，用颗粒引擎和调制矩阵做出新的合成音色。",
+    "audience": "做音乐和声音设计的 DAW 用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Lebedev2005/waves-l2-ultramaximizer": {
+    "desc_hash": "b8713ed135e5512a11d2cfc2b82d2a94592a62733aaafddb8a42ecd08d829039",
+    "readme_hash": "d193163cf1ca376d61aa09df980e766fa523229b7598ec06345da18e82607122",
+    "title_cn": "Waves L2 Ultramaximizer：砖墙限幅响度插件",
+    "summary_cn": "放在母带总线上提高整体响度，同时用输出上限防止峰值削波失真。",
+    "audience": "混音与母带处理用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Kowalczykgalih5307/audiobro-la-modern-strings": {
+    "desc_hash": "634b9e9ff26907e39921b3d14cc5a945443c97d2a225a64dda4182c4e9268a18",
+    "readme_hash": "c9321fa8fa4319f7d295a5766a2d7e328fc5f6e56f4ba33bce5bfc5c70b7aba8",
+    "title_cn": "Audiobro La Modern Strings：管弦弦乐采样音源",
+    "summary_cn": "用 MIDI 键盘演奏 60 人弦乐合奏，可切换分奏奏法并让乐句跟随工程速度。",
+    "audience": "影视配乐与编曲创作者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Intelfy-Co/rbx-headless": {
+    "desc_hash": "e92883f6912cb3ad07cea736fe0bc3f85487cc51831d4249ae153628f4f291b7",
+    "readme_hash": "d0b80d89733b955bda637a4b87d6068f338df3df1bdd3511aed7b655ea92cff6",
+    "title_cn": "rbx-headless：不开 Studio 也能跑 Roblox 测试",
+    "summary_cn": "在终端里运行 Roblox Luau 测试，可模拟上百个客户端、注入存档故障，还能让编程助手查看运行中的会话。",
+    "audience": "Roblox 开发者、Luau 脚本作者",
+    "difficulty": "需要懂技术",
+    "category": "ai-coding",
+    "secondary_categories": [
+      "developer",
+      "games"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "stepheny1986/maxon-cinema-4d-2026": {
+    "desc_hash": "fab7450192fbf88d01cd7daeb65bfe6b57c5755298f503daa899f7de78fe4c0d",
+    "readme_hash": "bca3dba3ce331f76e62282bf9d3eb42dad6563adca44c376c281992926915590",
+    "title_cn": "Maxon Cinema 4D 2026：三维建模与动画渲染软件",
+    "summary_cn": "在 Windows 上做三维建模、动画和渲染，打开场景、摆好物体、打光后按快捷键就能出图。",
+    "audience": "三维设计师、动效与可视化从业者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "slowloudsnow20/pixologic-zbrush-2025": {
+    "desc_hash": "bfe8d8209a64d5c953dfac907123fbdc97a27b5ede13896800a684e04562e46c",
+    "readme_hash": "ea7725edbb2c8519afd488b7a0f68be82398e92d197cd364c31fd3d854f03d36",
+    "title_cn": "Pixologic ZBrush 2025：数字雕刻与上色软件",
+    "summary_cn": "用虚拟黏土式的笔刷在 Windows 上雕刻三维模型，还能直接在模型表面绘制细节。",
+    "audience": "三维美术、模型雕刻爱好者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "shell-media478/steinberg-groove-agent-6": {
+    "desc_hash": "18d21c053db82fc07dada147252a6885cf8a95a93da2a10259a067176e52f8bb",
+    "readme_hash": "108f2262b7e69d220665e49bff43a35cde41a2dfa38a20dcaab454e83744b8ef",
+    "title_cn": "Steinberg Groove Agent 6：鼓组与节奏制作插件",
+    "summary_cn": "在音乐软件里加载原声或电子鼓组，挑选节奏型并编辑成完整鼓点，还能把各鼓件分轨输出。",
+    "audience": "音乐制作人、编曲爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "ruby-gomes/waves-greg-wells-pianocentric": {
+    "desc_hash": "56b90a183d74e08cf4458c896fb63c2338c8a47241ddd80cc811bc4e3da3e264",
+    "readme_hash": "1e3063f7ad6dcf5649982d8bf5729444f6c930c91c1c28e602e28245aff0eea8",
+    "title_cn": "Waves Greg Wells Pianocentric：钢琴音色插件",
+    "summary_cn": "在音乐软件里加载钢琴音色，选好预设后用 MIDI 键盘弹奏录音，还能调节话筒与房间混音。",
+    "audience": "音乐制作人、钢琴录音用户",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "red-team4120/boris-fx-mocha-pro-2024": {
+    "desc_hash": "c50803dded963a525cfc137620ccc268698ea32696fd8ed03bd949444418cefe",
+    "readme_hash": "3855c89badb2e9e7eb6d2b5092ca84437b7d00f56f11e64032af4d8020a32036",
+    "title_cn": "Boris FX Mocha Pro 2024：平面跟踪与特效插件",
+    "summary_cn": "在视频后期里跟踪画面中的平面、绘制遮罩、解算三维摄像机运动，并擦除不需要的物体。",
+    "audience": "视频后期、特效制作人员",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "logicfreegood705/tal-pha": {
+    "desc_hash": "fa8c14d19c575435b7f28ff7223b93d88420dd2a26597ee7c21b91d8bf36cdf6",
+    "readme_hash": "8aa475ef8362895ed47661394a7f80d84e58024cd206694eceb892af18e798c4",
+    "title_cn": "Tal Pha：文字转语音与声音克隆工具",
+    "summary_cn": "把文字稿转成语音，可克隆自己的声音并给不同角色分配不同音色，最后导出 WAV 音频。",
+    "audience": "配音、有声内容制作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "lawrencedev2001/waves-smack-attack": {
+    "desc_hash": "9f2aa6931d3586e86ab534bd2ef7446d5724e8a9e33004ca3fc92b9b60a82353",
+    "readme_hash": "fe5539b2501cdd8331bf8e596cdfc91b16fc917e1d0a2a2f82889640304e9272",
+    "title_cn": "Waves Smack Attack：网站流量过滤工具",
+    "summary_cn": "监控网站的访问请求，按来源统计并一键屏蔽可疑来源，被拦截的记录会写入日志。",
+    "audience": "网站管理员、运维人员",
+    "difficulty": "需要简单配置",
+    "category": "privacy",
+    "secondary_categories": [
+      "developer"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "kusumajoaquin/8dio-adagio-violins": {
+    "desc_hash": "26b604253dd428c988f990169be1b3eeb16fffeddb2f3846f53ae31a519f2cbf",
+    "readme_hash": "d49346fa94e4a938d551ffcb1c8582c1b3772f6c448fd2e47c50b9e3c121439c",
+    "title_cn": "8Dio Adagio Violins：Windows 弦乐音色库",
+    "summary_cn": "在 DAW 或采样器里加载独奏与合奏连奏音色，切换三种麦克风位置，用调制轮控制动态弓法。",
+    "audience": "做配乐、编曲的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Tarun-cook/foundry-katana-7": {
+    "desc_hash": "a3936b79350b724e03134003e757bce2a1b5fbeb72fa5ee9b256ae919e6c1128",
+    "readme_hash": "783e93a701c2f4c1c15aee0399d3e35696c90175415f0f61899abd33b73dae5b",
+    "title_cn": "Foundry Katana 7：节点式外观开发与灯光工具",
+    "summary_cn": "用节点图搭建材质和灯光，在 Viewer 里渲染查看效果，可把材质网络存成模板重复使用。",
+    "audience": "3D 美术与灯光师",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Sm3non/u-he-satin": {
+    "desc_hash": "413a4093784f72c70f0e70de2a80e60896850440b7214ba5434b0179dd361f6a",
+    "readme_hash": "fff5dbbe26b6fc95967f5bec772e99a703b6f816af18bce0be0997b0c03cd58b",
+    "title_cn": "U He Satin：人声与总线饱和插件",
+    "summary_cn": "挂在人声轨或混音总线上，调 Drive 给声音加温暖染色，可先听湿干混合再决定是否处理。",
+    "audience": "混音与录音爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Shyammartins/autodesk-navisworks-simulate-2026": {
+    "desc_hash": "ba99066f59e9cb84defa6aad3ee1cd547ca4e36f07376482a3fc64baaf089a5a",
+    "readme_hash": "46598d41f7b66736cac761e3d6df34d074fe283073d5e8cc4ee593f7e23c34cf",
+    "title_cn": "Autodesk Navisworks Simulate 2026：多格式模型协调与审查",
+    "summary_cn": "把不同格式的设计模型合并到一个场景，跑碰撞检测，并挂上进度表做 4D 施工模拟回放。",
+    "audience": "施工与设计协调人员",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "ShirleyRomanov37/autodesk-nastran-in-cad-2026": {
+    "desc_hash": "8de350abf76491cb1faabfd6eccc79d5062e37e3921fc57639c945a30d19b052",
+    "readme_hash": "4e714413871361db4dac02380636d19b3ad4e60294b72d78cd49373ea8a59c47",
+    "title_cn": "Autodesk Nastran In CAD 2026：Inventor 内的有限元分析插件",
+    "summary_cn": "在 Inventor 里给零件或装配体加荷载和约束，生成网格后求解，查看应力、位移和频率结果。",
+    "audience": "机械与结构设计工程师",
+    "difficulty": "需要懂技术",
+    "category": "office-tools",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Real-online92/aescripts-pastiche": {
+    "desc_hash": "5d9ab704b197037e18f7900f105f1b9029486f9b2efb0ded861cd3a2b638790c",
+    "readme_hash": "32793c8fc5bb48f4dd316769467a90fdfedb36cb810faf854b483f471ee570a1",
+    "title_cn": "Aescripts Pastiche：After Effects 形状层变形插件",
+    "summary_cn": "在 AE 里选中多个形状层，一键生成路径变形动画，点数量不同的形状也能自动补点混合。",
+    "audience": "动效与视频设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "RaymondHenderson04/videocopilot-element-3d": {
+    "desc_hash": "7a44b825f82215a5778181a4a0b2300edec42c211d487db65951a3d4be48cdff",
+    "readme_hash": "cfcfbf8d5b35394b3964587066e97bf85ff4e08c82273808ef7188d0fb95439f",
+    "title_cn": "Videocopilot Element 3D：合成时间线内的 3D 动画插件",
+    "summary_cn": "在合成软件里挤出文字、导入模型、套用材质预设并打光，渲染后直接合成进当前项目。",
+    "audience": "动效与视觉特效设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Nikolayworks668/impact-soundworks-shreddage-3-abyss": {
+    "desc_hash": "7242f27104c44882e5da080c87ab5967681580daa7d014351ddea35f7b6f94d8",
+    "readme_hash": "68d16787a43a7228963942e4818c4802f4586ac8ec6a7918a1b70a92cc57eab6",
+    "title_cn": "Shreddage 3 Abyss：降调八弦电吉他音色库",
+    "summary_cn": "在 Kontakt 里加载降调八弦吉他，用键盘触发闷音、颤音拨弦和环境铺底，直接录进 DAW。",
+    "audience": "金属与游戏配乐创作者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "MinhKowalski/harrison-mixbus-32c-10": {
+    "desc_hash": "4c7eb20a8fe80dc7009c8acd3edcdd7635d24ee0d8735017a4c9c44e5bd94734",
+    "readme_hash": "bd8c3baebb6a683d34339e70e5b0e490269dfa01f4254d8ba13b57003b06aa11",
+    "title_cn": "Harrison Mixbus 32C 10：模拟调音台风格的 Windows 音频工作站",
+    "summary_cn": "在 Windows 上做音乐混音的数字音频工作站，用 32C 均衡器和总线求和模拟老式调音台的声音，可加载 VST3 插件。",
+    "audience": "做音乐混音、录音的音频爱好者与制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Linus-Ma/CryptoPerpML": {
+    "desc_hash": "da5e62dde80c1bded5f439f9c18c4838541c8e2cfb1bc0bda95ddcea23c12dde",
+    "readme_hash": "89b83d5d55c5eab17576108875260e149b610846a80665c823b205fda4fe0931",
+    "title_cn": "CryptoPerpML：加密货币永续合约的深度学习交易研究系统",
+    "summary_cn": "用 PyTorch 训练模型研究加密货币永续合约交易，含回测、风险控制和模拟盘，可离线重放验证。",
+    "audience": "量化研究者、懂编程的交易爱好者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "valeryhub62/altair-flux-2024": {
+    "desc_hash": "b450b2183b0d0d8fc2c43456f330c093f9a823539442b8d7d51561483b6bd925",
+    "readme_hash": "4927d8e319ab8f6e49f950d4b239e6df2a72337fe63180f5ff6cfeb5200fb8f9",
+    "title_cn": "Altair Flux 2024：电磁场有限元仿真软件",
+    "summary_cn": "在 Windows 上对电机、执行器等电磁设备做 2D/3D 有限元仿真，查看磁场分布、转矩曲线等结果。",
+    "audience": "电磁设计工程师、电机与执行器设计人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "trivedinatalie/spitfire-audio-ola": {
+    "desc_hash": "35c83fbc42bd04f2d590dc73f3d434dedb6eccd4b4e2b9e2ce75f97f9e2c85e9",
+    "readme_hash": "0eab0ab269e4baad25137bfc63ead1fb3899e9fb3e9b74fcfb95aefc0cbab4df",
+    "title_cn": "Spitfire Audio Ola：人声合成插件",
+    "summary_cn": "在 Windows 上加载人声预设，用变形滑块和共振峰控制塑造元音音色，并用乐句音序器渲染人声片段。",
+    "audience": "音乐制作人、声音设计爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "torres-alan-8693/plogue-sforzando": {
+    "desc_hash": "44b5f5fa970c38b72b61b61746e0a776cc52b36056e41fe0ba238898d1a7b9c2",
+    "readme_hash": "8722e55e50ba68b9783037bc6b3de42131eafd65cd0575a437a72add81789a8a",
+    "title_cn": "Plogue Sforzando：免费 SFZ 采样音色播放器",
+    "summary_cn": "打开 .sfz 音色库文件，用 MIDI 键盘或电脑键盘演奏采样乐器，也可作为插件在宿主软件里使用。",
+    "audience": "使用采样音色库的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "thembab1999/heavyocity-mosaic-keys": {
+    "desc_hash": "d10354ec35b714bea0c44224c4079a5f0e1446d1e72693b421db54be18c8b2e1",
+    "readme_hash": "8e464560c951da3360a03656e5f2eea85bb104c822f9ed036a94a425230b7746",
+    "title_cn": "Heavyocity Mosaic Keys：混合键盘纹理乐器",
+    "summary_cn": "把钢琴、合成器和纹理音色分层叠加成电影感键盘音色，可调各层音量、力度曲线和混响效果。",
+    "audience": "影视配乐与音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "starcool40/arturia-rev-plate-140": {
+    "desc_hash": "038ed86761ad8fadd5657543bee4d68714990441a1fcdd89ac162f56dad03fb2",
+    "readme_hash": "0ccd7fe5a792d8d2323c33704a6be8086817af04df8e021f2fd20dfb8073058f",
+    "title_cn": "Arturia Rev Plate 140：EMT 140 板式混响插件",
+    "summary_cn": "在混音软件里给人声、鼓组或总线加板式混响，可调衰减时间和调制，模拟 EMT 140 硬件的声音。",
+    "audience": "混音与母带处理的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "sophia-zhang103/tal-sampler": {
+    "desc_hash": "258d9c026bb208e5690c537b92bb31140d8222f335096ca28a977f899059afd0",
+    "readme_hash": "c62bc350a2a7bc2f1b80e1ec4eee49189ae69bf0d2db8d3c4b59d8ae119fbd50",
+    "title_cn": "Tal Sampler：音频采样与音色制作工具",
+    "summary_cn": "在 Windows 上录制或导入声音，裁剪后映射到琴键做成可演奏的音色，支持力度分层和导出。",
+    "audience": "做采样音色的音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "softbranchsun422/ansys-icepak-2024-r2": {
+    "desc_hash": "4993f667e53b59cce3725e417bd2765d97a6ea063408ce9e50294045896f110d",
+    "readme_hash": "4d8950a69c5851f4ed5e4de4619fbca990cdd455f2025d3daeb1c950758f05ec",
+    "title_cn": "Ansys Icepak 2024 R2：电子散热仿真参考页",
+    "summary_cn": "面向电子散热设计的 Windows 仿真工具，可对机箱气流、散热片和 PCB 温度建模并导出温度与速度结果。",
+    "audience": "电子散热工程师、硬件设计人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "shengbrooks/softube-vintage-amp-room": {
+    "desc_hash": "a7c09f618236396fd1492a0004ddbda9f363d2394557a1ea2a04693fbc48b037",
+    "readme_hash": "f26a91aa62137bb533b40b97ee86409bb43ff55ee1a3dc20019f39eb81938dc3",
+    "title_cn": "Softube Vintage Amp Room：复古吉他音箱模拟插件",
+    "summary_cn": "在 DAW 里加载的吉他音箱插件，内置四套经典复古音箱与箱体，可调增益、主音量并切换麦克风位置。",
+    "audience": "吉他手、音乐制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "sandstudio6658/waves-f6-rta": {
+    "desc_hash": "3a88f0a27d8e8b56410f7978ea1bebd88d9fc0bfb2cba720c421e888d77859a5",
+    "readme_hash": "8d45b93a2189fbc31c79b63e9c0d783f1a9aa27ab6cc6c4ca90b32b44514b065",
+    "title_cn": "Waves F6 Rta：动态均衡与实时频谱分析插件",
+    "summary_cn": "混音用的六段动态均衡插件，可在同一窗口里看实时频谱，并让每个频段按阈值单独压缩。",
+    "audience": "混音师、音频制作人",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "rainlogicapi/videocopilot-orb": {
+    "desc_hash": "704b099e55f00ad8187b52a74b66c9d2b261e252b4193ebd7eeab751b8ebd8d6",
+    "readme_hash": "09f32e0a524bd212ad70bec1892daabd43123f40ea9fcf4b1baab2a21a294291",
+    "title_cn": "Videocopilot Orb：After Effects 粒子与三维场景插件",
+    "summary_cn": "在 After Effects 里生成粒子系统和三维场景，点 Finish 后把动画烘焙成可编辑图层。",
+    "audience": "动态图形设计师、视频后期人员",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "ai-create"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "pwood752/arturia-pigments-6": {
+    "desc_hash": "46a635e2db012d4b489b5048067bcfb03f20b4cc33289a060b2769a615550043",
+    "readme_hash": "90b148ed148b0a1b7b55e4e1b933958810caaf744335c149ad80da1df93d7afe",
+    "title_cn": "Arturia Pigments 6：分层波表合成器插件",
+    "summary_cn": "可叠加波表、采样和颗粒引擎的合成器，支持双滤波器串并联路由，适合做音色设计。",
+    "audience": "电子音乐制作人、音色设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "patchplus95/klevgrand-pipa": {
+    "desc_hash": "8d4909c83c7268b247b3ff7acea610d400a86924e09e08b807296fab2fee8dd2",
+    "readme_hash": "dd640cc619f9553a94f2e1006f012d6724fa164e74e786ce1fc09a8fa942f9cf",
+    "title_cn": "Klevgrand Pipa：人声合成插件",
+    "summary_cn": "把人声或单音音频录进去分析后，就能用键盘弹奏出可演奏的人声质感。",
+    "audience": "音乐制作人、声音设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "oleg-nair1992/native-instruments-rounds": {
+    "desc_hash": "b94b1d2a83b26fe495ff7d092f583734209f97203b95035cc0ce5644d53b5a0b",
+    "readme_hash": "8ddfb5b7f3414e1e5aec0335e440b8cf01dc527f87a57f7122a248dd46d08a63",
+    "title_cn": "Native Instruments Rounds：半模块化合成器插件",
+    "summary_cn": "带双振荡器和调制音序器的合成器插件，可在两个预设快照之间拖动滑块做音色渐变。",
+    "audience": "电子音乐制作人、声音设计师",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "nikitin-aarav/autodesk-cfd-2026": {
+    "desc_hash": "d5ea815d30bf3636b689f6906784a1a49a1cd0d141952cb6af7fc925864b050b",
+    "readme_hash": "74b40be0e2058eef782c25f6a79a5ba6e279b77b7a4d3cdfa3091474c9d7cc41",
+    "title_cn": "Autodesk Cfd 2026：流体仿真与后处理参考页",
+    "summary_cn": "Windows 上的流体仿真工具，可做不可压缩与可压缩流动计算，并在内置查看器里查看结果。",
+    "audience": "CFD 工程师、流体仿真人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "learning"
+    ],
+    "low_confidence": true,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "moonfastfree15/quest-toad-for-oracle-17": {
+    "desc_hash": "7800de660f28f8d60d081d8331e105764b312d0f6dc5cf497846c112b094bb8c",
+    "readme_hash": "15fb2d6077a6ec269aafbca3050f7654472f69385a255604543b9cebcfe9e61b",
+    "title_cn": "Quest Toad for Oracle 17：Windows 上的 Oracle 数据库开发与管理工具",
+    "summary_cn": "在 Windows 上连接 Oracle 数据库，浏览表结构、编写并运行 SQL、调试 PL/SQL，还能查看会话性能。",
+    "audience": "使用 Oracle 数据库的开发者和运维人员",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "manuel-app-4171/devious-machines-multiplier": {
+    "desc_hash": "cd675d2a272711724d9451fc205a5dbaa90816b1908df2117199ccdeb7433f84",
+    "readme_hash": "298fa2ba49bf1ef26f4c05a4ae698fa46b2ea762f05ff61e8a23b0f55e833ce8",
+    "title_cn": "Devious Machines Multiplier：包络驱动的动态处理音频插件",
+    "summary_cn": "在 Windows 音频宿主里加载，用可调包络、侧链输入和多频段触发来塑造声音的动态起伏。",
+    "audience": "做混音、母带和声音设计的音乐制作人",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "lisastepanov/east-west-silk-world": {
+    "desc_hash": "51eeecc4bc61689ca6c856a0c83839ecfd1482a2343395c3708e8571f52d84be",
+    "readme_hash": "6e24b9a285fd838665282db9fb62ad20fa40585ea5a5e83373eba57d39ec3c0b",
+    "title_cn": "East West Silk World：丝绸之路乐器采样库",
+    "summary_cn": "提供丝绸之路乐器的乐句循环和纹理采样，可混合多个麦克风位置，用于影视和游戏配乐。",
+    "audience": "影视与游戏配乐作曲者",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "kyleplus28/spitfire-audio-polaris": {
+    "desc_hash": "63f920459e3ed5989a6efd510cdc2890c4262cb63788cf431681a4e0aeb5965f",
+    "readme_hash": "5213e8d4081e9f5852f66005afb4ef9f5e9b0048c297ff1db76bf9e47da851d6",
+    "title_cn": "Spitfire Audio Polaris：管弦乐采样库",
+    "summary_cn": "包含弦乐合奏、铜管渐强和打击乐纹理等管弦乐音色，可在 Windows 上加载用于电影配乐。",
+    "audience": "电影配乐作曲者",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "V1ncent1998/native-instruments-replika-xt": {
+    "desc_hash": "ba7c25cecd530e9301d24393f57d3605de3f4d472e55165a33d4efd0523f17d7",
+    "readme_hash": "7e25850b0798cf2c02623c73471eea612e397e1ddb4c4dd6a6908fdb302d237d",
+    "title_cn": "Native Instruments Replika Xt：多模式延迟效果插件",
+    "summary_cn": "提供五种延迟模型，可对每个延迟抽头单独调制和滤波，用来给声音做回声与空间效果。",
+    "audience": "做混音和声音设计的音乐制作人",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Ssokol0v04/rob-papen-rp-amod": {
+    "desc_hash": "962b8a40cfea13e10fdfda3f4044b6606ced9a792c6376dcb919686e35b7493d",
+    "readme_hash": "4bed04a8c5063b57a27bb311f4bcd26efe7d773bd546e17e7241d13b27dd1670",
+    "title_cn": "Rob Papen Rp Amod：振幅调制合成器插件",
+    "summary_cn": "通过载波与调制振荡器做出有节奏的脉冲纹理和流动铺底音色，可随工程速度同步。",
+    "audience": "做声音设计和电子音乐的制作人",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Sototimur/native-instruments-vc-2a": {
+    "desc_hash": "9ffbd744be19ecbe5d30732af5a8243dceb9256d450bd54165e230089bed0c3a",
+    "readme_hash": "59f4072ce57009b98265925dea084235017f9a4173a00668c925cbb954452f2a",
+    "title_cn": "Native Instruments Vc 2a：光学压缩器插件",
+    "summary_cn": "模拟老式电子管限幅器的光学压缩特性，加载到人声或鼓组轨道上即可调节压缩量。",
+    "audience": "做混音和母带的音乐制作人",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "SandTech1994/impact-soundworks-pacific-ethereal": {
+    "desc_hash": "6e2885693051b44c7cdfcda9d9682c21efd396b9534c4086d41055453fc3b514",
+    "readme_hash": "621843ff248dd92aa3ec8411338b29275b1bd619746b61372c92726e2d934b0c",
+    "title_cn": "Impact Soundworks Pacific Ethereal：Kontakt 氛围铺底音色库",
+    "summary_cn": "在 Kontakt 中加载空灵铺底与纹理音色，叠加成电影感氛围，可用调制轮和键位切换控制。",
+    "audience": "影视与游戏配乐作曲者",
+    "difficulty": "需要懂技术",
+    "category": "media",
+    "secondary_categories": [],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "Ricardolab01/denise-audio-the-king": {
+    "desc_hash": "6fd791ac4813c08cf8b40b4c24284ba911034906c4d58b5fc83b2a9ee64f930a",
+    "readme_hash": "7de189b5c43331c033670803160f9a51925d9190be1e745e2c033f917d36c7c9",
+    "title_cn": "Denise Audio The King：动态均衡与饱和音频插件",
+    "summary_cn": "给混音和母带处理用的 Windows 音频插件，可对低中高频段分别做压缩、谐波饱和与中侧处理。",
+    "audience": "混音与母带工程师、音频制作爱好者",
+    "difficulty": "需要简单配置",
+    "category": "media",
+    "secondary_categories": [
+      "office-tools"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "MukeshHarris2/embarcadero-dbartisan-2024": {
+    "desc_hash": "30aa50afcab046a48bfe41c110724af7b77a8b8f1b63c11140ce486d581149d7",
+    "readme_hash": "7a0695e16f13c92b88f4590a7258f845a669d310cd02d3eafbef86ef9f683369",
+    "title_cn": "Embarcadero Dbartisan 2024：数据库管理 IDE",
+    "summary_cn": "Windows 上的数据库管理开发工具，可浏览表结构、编辑并运行 SQL，同时管理多个数据库连接。",
+    "audience": "数据库管理员、数据工程师",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "JuneYaooo/rea-video": {
+    "desc_hash": "4a1ddd08490289398df52fe960b41674d423bbec32489ab9feb88d1deadee5c8",
+    "readme_hash": "bc378844a767cf350278a68f024a17e2cf5c8e1063306c88729567bc24a94d40",
+    "title_cn": "rea-video：逐镜头逆向拆解视频",
+    "summary_cn": "借助 AI 智能体逐个镜头分析视频是实拍、AI 生成还是代码制作，并按 VIDEO.md 格式给出复刻思路。",
+    "audience": "短视频创作者、AI 视频研究者",
+    "difficulty": "需要懂技术",
+    "category": "ai-create",
+    "secondary_categories": [
+      "ai-coding",
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "tidain/YunX-Desktop": {
+    "desc_hash": "462222759534b093de8d2047ff0b6e75180825c0666421e2f3a0c7fbde7eaad6",
+    "readme_hash": "d59a62f6ef85b45e74fc2851da5b3bef0e36a329c0b94779275c116f908ab61a",
+    "title_cn": "云析桌面版：粘贴链接就能高速下载网盘和视频",
+    "summary_cn": "在 Windows 上粘贴网盘分享链接或视频链接，即可预览并高速下载，也支持磁力、BT 种子和 ed2k。",
+    "audience": "需要下载网盘文件、视频或 BT 资源的普通 Windows 用户",
+    "difficulty": "直接下载使用",
+    "category": "media",
+    "secondary_categories": [
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "thtbee/nectarlink": {
+    "desc_hash": "0fbb7ec1289985c734225e268cd544e269e66fd3ec165a77538bceaa3befdd1f",
+    "readme_hash": "41b5c1c8b2ab9cac3caa3a593a867ffc083c78804d5bdca4ce7258115a30270e",
+    "title_cn": "NectarLink：把安卓手机和电脑连成一个整体",
+    "summary_cn": "在电脑上查看手机通知、收发消息、同步剪贴板、传文件照片，还能镜像手机屏幕，数据本地加密不走云端。",
+    "audience": "想用电脑操作安卓手机的 Windows、Linux、Mac 用户",
+    "difficulty": "需要简单配置",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "storytold/effectcraft": {
+    "desc_hash": "eb737e5cd2bea9ce67edfec0f9c7f2827ee3b1df6f6b6aa81e6d76151bd088d5",
+    "readme_hash": "bdbf22f3faecedb8f9b043507b8f6b2b4a8f155a46e209b54400da177bf3bb18",
+    "title_cn": "EffectCraft：免费开源的动态图形与合成软件",
+    "summary_cn": "做动态图形和视觉特效的免费开源软件，支持图层、关键帧、特效、3D 相机和渲染队列，可在电脑或浏览器使用。",
+    "audience": "做视频特效、动态图形的创作者",
+    "difficulty": "需要简单配置",
+    "category": "ai-create",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "telekom-security/tpotce": {
+    "desc_hash": "6723491e2b6c37f3c1687ad62dc0e63f56e027d5ac007c539a2f7a5886c4b3f1",
+    "readme_hash": "6c77ab40529907551d7eb488b63d620008205270becc0178fa080f09d7dbe2c0",
+    "title_cn": "T-Pot：一体化多蜜罐安全平台",
+    "summary_cn": "把 20 多种蜜罐和攻击可视化仪表盘装在一台机器上，用来诱捕并观察网络攻击，需要独立服务器或虚拟机。",
+    "audience": "做网络安全研究、威胁情报的安全人员",
+    "difficulty": "需要懂技术",
+    "category": "privacy",
+    "secondary_categories": [
+      "selfhost"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "elysia395/dsh-wallpaper-engine": {
+    "desc_hash": "402b9090b48cc11ae9d95f32c06380cad6204ee4f4aba928eacdf09898018bec",
+    "readme_hash": "cd524da86312b5b3e743b777c298209caab8e1c20c1747c6dc7c2e058450a0de",
+    "title_cn": "DSH Wallpaper Engine：把本机壁纸搬进网页界面",
+    "summary_cn": "把 Wallpaper Engine 的动态壁纸显示在 DSH 网页界面里，支持粒子、音频反应、鼠标交互和自动轮播。",
+    "audience": "使用 DSH 网页界面、想换动态壁纸的用户",
+    "difficulty": "需要简单配置",
+    "category": "desktop",
+    "secondary_categories": [
+      "media"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "LewisOrton/tailremote": {
+    "desc_hash": "470970248bb70d97e0af1296c6426540d73038de2395ca5a9f5c1a1c29898843",
+    "readme_hash": "d16953ab7d85b8b6e0813844a2177840e3d129d09060d081ad6f44c310922105",
+    "title_cn": "TailRemote：体积很小的低延迟远程桌面",
+    "summary_cn": "在 macOS、Windows 或 Linux 上装一个很小的主机端，用浏览器就能远程看屏幕，走 Tailscale 或局域网直连。",
+    "audience": "需要远程控制自己电脑的普通用户和技术用户",
+    "difficulty": "需要简单配置",
+    "category": "productivity",
+    "secondary_categories": [
+      "privacy"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "openTrinity/mycontext": {
+    "desc_hash": "3c724590bfeb0a6a43bbd519175ac3e0deda64321246fd745d7247e67475bec4",
+    "readme_hash": "805c57768b79bdfb40086fcd8defe6e7ab07c45bdf33c1b43c86d2186695dd39",
+    "title_cn": "MyContext：本地优先的个人工作上下文层",
+    "summary_cn": "把聊天、文档、日历、会议等零散信息整理成私人上下文，供 AI 检索并帮你准备回复，发送前需你确认。",
+    "audience": "需要整理工作信息的职场人",
+    "difficulty": "需要懂技术",
+    "category": "notes",
+    "secondary_categories": [
+      "ai-chat",
+      "productivity"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
+  },
+  "lucasmarkes/hairline": {
+    "desc_hash": "5d2f50479bd1cd921f7e06bc78a98f20308f37b2ebc76f8a3f7a5707ac5e6799",
+    "readme_hash": "26d7d40ce9c34d24e8a21077a64f8e778d2922f441bad4377eecd87ea7496c8c",
+    "title_cn": "hairline：会响应鼠标的等距线条图形组件",
+    "summary_cn": "提供 33 个等距线条小图形，鼠标移上去会有动画，可直接用在 React 或普通网页里。",
+    "audience": "做网页的开发者",
+    "difficulty": "需要懂技术",
+    "category": "developer",
+    "secondary_categories": [
+      "desktop"
+    ],
+    "low_confidence": false,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "llm_success": true,
+    "updated_at": "2026-12-15T17:34:27+00:00"
   }
 }
