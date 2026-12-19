@@ -140,6 +140,13 @@ def normalize_project(item: dict[str, Any]) -> dict[str, Any] | None:
 
 
 def is_blocked(project: dict[str, Any], filters: dict[str, Any]) -> bool:
+    repo_name = str(project.get("name") or "").strip().lower()
+    blocked_names = {
+        str(value).strip().lower()
+        for value in (filters.get("exclude_repo_names") or [".github"])
+    }
+    if repo_name in blocked_names or repo_name == ".github":
+        return True
     text = f"{project['full_name']} {project['description']} {' '.join(project['topics'])}".lower()
     for keyword in filters.get("exclude_keywords") or []:
         value = str(keyword).strip().lower()

@@ -287,6 +287,7 @@ class SummaryClient:
             or model_name
             or DEFAULT_MODEL
         )
+        self.fallback_model = str(llm_config.get("fallback_model") or "").strip()
         self.base_url = (
             os.getenv("LLM_BASE_URL")
             or str(llm_config.get("base_url") or DEFAULT_BASE_URL)
@@ -323,23 +324,29 @@ class SummaryClient:
                 }
             )
 
-    def _post(self, messages: list[dict[str, str]]) -> dict[str, Any]:
-        if not self.tracker.budget_left:
-            raise BudgetExceeded("daily LLM call budget exhausted")
+    def _build_payload(self, model: str, messages: list[dict[str, str]]) -> dict[str, Any]:
         payload: dict[str, Any] = {
-            "model": self.model,
+            "model": model,
             "messages": messages,
             "temperature": 0,
             "max_tokens": self.max_output_tokens,
-            "response_format": {"type": "json_object"},
             "stream": False,
         }
+        # Only pass response_format for providers/models known to support json_object.
+        if self.provider == "deepseek" or model.startswith("openai/"):
+            payload["response_format"] = {"type": "json_object"}
         if self.provider == "deepseek":
             payload["thinking"] = {"type": "enabled" if self.thinking else "disabled"}
+        return payload
+
+    def _post(self, messages: list[dict[str, str]]) -> dict[str, Any]:
+        if not self.tracker.budget_left:
+            raise BudgetExceeded("daily LLM call budget exhausted")
         last_error = ""
         for attempt in range(self.max_retries):
             if not self.tracker.budget_left:
                 raise BudgetExceeded("daily LLM call budget exhausted")
+            payload = self._build_payload(self.model, messages)
             retry_after = 0.0
             try:
                 response = self.session.post(
@@ -357,9 +364,15 @@ class SummaryClient:
                     except ValueError:
                         retry_after = 0.0
                 elif response.status_code >= 400:
-                    raise LLMError(
-                        f"HTTP {response.status_code}: {response.text[:300]}"
-                    )
+                    err_msg = f"HTTP {response.status_code}: {response.text[:300]}"
+                    if self.fallback_model and self.model != self.fallback_model:
+                        print(
+                            f"[{self.provider}] model {self.model} failed ({err_msg}); "
+                            f"switching to fallback_model={self.fallback_model}"
+                        )
+                        self.model = self.fallback_model
+                        continue
+                    raise LLMError(err_msg)
                 else:
                     try:
                         data = response.json()

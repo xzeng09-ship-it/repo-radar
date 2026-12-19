@@ -18,6 +18,12 @@ exclude_keywords:
   - cheat
   - cheat-menu
   - game-hack
+  - aimbot
+  - modmenu
+  - uncensored
+
+exclude_repo_names:
+  - .github
 
 exclude_topics:
   - porn

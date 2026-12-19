@@ -49,6 +49,7 @@ llm:
   # Override with LLM_PROVIDER / LLM_BASE_URL / LLM_MODEL / LLM_API_KEY env if needed.
   provider: "github-models"
   base_url: "https://models.github.ai/inference"
+  fallback_model: "openai/gpt-4o-mini"
   thinking: false
   batch_size: 4
   readme_prompt_chars: 1200
