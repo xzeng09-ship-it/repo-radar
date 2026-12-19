@@ -1088,8 +1088,12 @@ def main() -> int:
     data_config = site_root.get("data") or {}
     github_config = site_root.get("github") or {}
     llm_config = site_root.get("llm") or {}
-    deepseek_model = site_root.get("DEEPSEEK_MODEL") or "deepseek-flash"
-    max_llm_calls = int(site_root.get("MAX_LLM_CALLS_PER_DAY") or 80)
+    llm_model = (
+        site_root.get("LLM_MODEL")
+        or site_root.get("DEEPSEEK_MODEL")
+        or "openai/gpt-4o-mini"
+    )
+    max_llm_calls = int(site_root.get("MAX_LLM_CALLS_PER_DAY") or 100)
     data_date = parse_date(args.date, datetime.now(UTC).date())
     now_local = datetime.now(BEIJING)
     limit = int(args.limit or data_config.get("max_candidates") or 500)
@@ -1149,7 +1153,7 @@ def main() -> int:
         github,
         data_config,
         mock=args.mock,
-        model_name=deepseek_model,
+        model_name=llm_model,
         max_calls=max_llm_calls,
     )
     tracker = client.tracker.as_dict()
@@ -1163,12 +1167,18 @@ def main() -> int:
         + f"failure_rate={tracker['failure_rate']:.2%}"
     )
     threshold = float(llm_config.get("failure_threshold") or 0.20)
+    abort_on_llm_failure = bool(llm_config.get("abort_on_llm_failure", False))
     if not args.mock and tracker["failed_projects"] and tracker["failure_rate"] > threshold:
+        if abort_on_llm_failure:
+            print(
+                f"[llm] failure_rate {tracker['failure_rate']:.1%} > {threshold:.0%}; "
+                "aborting before site write to keep the previous online version"
+            )
+            return 2
         print(
             f"[llm] failure_rate {tracker['failure_rate']:.1%} > {threshold:.0%}; "
-            "aborting before site write to keep the previous online version"
+            "graceful fallback enabled, continuing site write"
         )
-        return 2
     site_data = build_site_data(
         projects,
         categories,
@@ -1180,8 +1190,10 @@ def main() -> int:
         now_local,
     )
     if not args.mock and client.tracker.overview_failed:
-        print("[llm] overview fallback detected; aborting before site write")
-        return 2
+        if abort_on_llm_failure:
+            print("[llm] overview fallback detected; aborting before site write")
+            return 2
+        print("[llm] overview fallback detected; continuing with heuristic overview")
     write_site_files(site_data)
 
     print(

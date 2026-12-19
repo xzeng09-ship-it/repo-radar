@@ -18,8 +18,9 @@ from typing import Any
 import requests
 
 DIFFICULTIES = ("直接下载使用", "需要简单配置", "需要懂技术")
-DEEPSEEK_BASE = "https://api.deepseek.com"
-DEEPSEEK_DEFAULT_MODEL = "deepseek-flash"
+DEFAULT_PROVIDER = "github-models"
+DEFAULT_BASE_URL = "https://models.github.ai/inference"
+DEFAULT_MODEL = "openai/gpt-4o-mini"
 
 AUDIENCE = {
     "ai-chat": "想让 AI 帮自己处理日常事情的人",
@@ -276,20 +277,40 @@ class SummaryClient:
         self.config = llm_config
         self.categories = category_defs
         self.mock = mock
+        self.provider = (
+            os.getenv("LLM_PROVIDER")
+            or str(llm_config.get("provider") or DEFAULT_PROVIDER)
+        ).strip().lower()
         self.model = (
-            os.getenv("DEEPSEEK_MODEL")
+            os.getenv("LLM_MODEL")
+            or os.getenv("DEEPSEEK_MODEL")
             or model_name
-            or DEEPSEEK_DEFAULT_MODEL
+            or DEFAULT_MODEL
         )
-        self.base_url = str(llm_config.get("base_url") or DEEPSEEK_BASE).rstrip("/")
-        self.api_key = os.getenv("DEEPSEEK_API_KEY", "").strip()
+        self.base_url = (
+            os.getenv("LLM_BASE_URL")
+            or str(llm_config.get("base_url") or DEFAULT_BASE_URL)
+        ).rstrip("/")
+        if self.provider == "github-models":
+            self.api_key = (
+                os.getenv("LLM_API_KEY", "").strip()
+                or os.getenv("GITHUB_TOKEN", "").strip()
+            )
+        else:
+            self.api_key = (
+                os.getenv("LLM_API_KEY", "").strip()
+                or os.getenv("DEEPSEEK_API_KEY", "").strip()
+            )
         self.enabled = bool(self.api_key) and not mock
-        self.max_output_tokens = int(llm_config.get("max_output_tokens") or 4000)
+        self.max_output_tokens = int(llm_config.get("max_output_tokens") or 2500)
         self.thinking = bool(llm_config.get("thinking", False))
-        self.batch_size = max(1, int(llm_config.get("batch_size") or 8))
+        self.batch_size = max(1, int(llm_config.get("batch_size") or 4))
+        self.readme_prompt_chars = max(
+            400, int(llm_config.get("readme_prompt_chars") or 1200)
+        )
         self.request_timeout = int(llm_config.get("request_timeout") or 90)
         self.max_retries = max(1, int(llm_config.get("max_retries") or 5))
-        self.retry_base = float(llm_config.get("retry_base_seconds") or 2)
+        self.retry_base = float(llm_config.get("retry_base_seconds") or 3)
         self.request_interval = float(llm_config.get("request_interval_seconds") or 0)
         self.tracker = CostTracker(max_calls=max(1, int(max_calls)))
         self.limited_names: set[str] = set()
@@ -305,19 +326,21 @@ class SummaryClient:
     def _post(self, messages: list[dict[str, str]]) -> dict[str, Any]:
         if not self.tracker.budget_left:
             raise BudgetExceeded("daily LLM call budget exhausted")
-        payload = {
+        payload: dict[str, Any] = {
             "model": self.model,
             "messages": messages,
             "temperature": 0,
             "max_tokens": self.max_output_tokens,
             "response_format": {"type": "json_object"},
-            "thinking": {"type": "enabled" if self.thinking else "disabled"},
             "stream": False,
         }
+        if self.provider == "deepseek":
+            payload["thinking"] = {"type": "enabled" if self.thinking else "disabled"}
         last_error = ""
         for attempt in range(self.max_retries):
             if not self.tracker.budget_left:
                 raise BudgetExceeded("daily LLM call budget exhausted")
+            retry_after = 0.0
             try:
                 response = self.session.post(
                     f"{self.base_url}/chat/completions",
@@ -329,6 +352,10 @@ class SummaryClient:
             else:
                 if response.status_code in (429, 500, 502, 503, 504):
                     last_error = f"HTTP {response.status_code}: {response.text[:200]}"
+                    try:
+                        retry_after = float(response.headers.get("Retry-After") or 0)
+                    except ValueError:
+                        retry_after = 0.0
                 elif response.status_code >= 400:
                     raise LLMError(
                         f"HTTP {response.status_code}: {response.text[:300]}"
@@ -353,10 +380,10 @@ class SummaryClient:
                         return {"content": content, "usage": usage}
                     except (ValueError, KeyError, TypeError) as exc:
                         last_error = f"response parse: {exc}"
-            wait = min(30, self.retry_base * (2 ** attempt))
-            print(f"[deepseek] retry {attempt + 1}/{self.max_retries} in {wait:.1f}s: {last_error}")
+            wait = min(65.0, max(retry_after, self.retry_base * (2 ** attempt)))
+            print(f"[{self.provider}] retry {attempt + 1}/{self.max_retries} in {wait:.1f}s: {last_error}")
             time.sleep(wait)
-        raise LLMError(last_error or "DeepSeek request failed")
+        raise LLMError(last_error or f"{self.provider} request failed")
 
     def _json_call(self, user_prompt: str) -> Any:
         if not self.enabled:
@@ -398,7 +425,9 @@ class SummaryClient:
                     "full_name": project.get("full_name"),
                     "description": project.get("description", ""),
                     "topics": (project.get("topics") or [])[:20],
-                    "readme_excerpt": _clean_text(project.get("readme_excerpt", ""), 3000),
+                    "readme_excerpt": _clean_text(
+                        project.get("readme_excerpt", ""), self.readme_prompt_chars
+                    ),
                 }
             )
         return (
@@ -409,7 +438,7 @@ class SummaryClient:
             + "\n每个 item 必须包含：full_name、title_cn、summary_cn、audience、"
             "difficulty、category、secondary_categories、low_confidence。\n"
             "title_cn 格式为“项目名：一句话定位”；"
-            "summary_cn 用 1-2 句中文回答“普通人用它能做什么/解决什么问题”，"
+            "summary_cn 用 1-2 句地道自然的中文大白话回答“普通人用它能做什么/解决什么问题”，避免翻译腔，"
             "不超过 80 个汉字，禁止“强大的开源项目”这类空话；"
             "awesome/清单/教程合集必须明确说这是清单或合集，并说明里面大概有什么；"
             "信息不足时保守表述并把 low_confidence 设为 true。"
@@ -452,7 +481,7 @@ class SummaryClient:
             "secondary_categories": secondary,
             "low_confidence": bool(item.get("low_confidence", False)),
             "model": self.model,
-            "provider": "deepseek",
+            "provider": self.provider,
         }
 
     def summaries_for(
