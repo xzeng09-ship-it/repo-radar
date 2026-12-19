@@ -598,15 +598,18 @@ def load_summary_cache() -> dict[str, dict[str, Any]]:
     return payload if isinstance(payload, dict) else {}
 
 
+VALID_LLM_PROVIDERS = {"deepseek", "github-models", "openai"}
+
+
 def clean_summary_cache(cache: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    """Drop old provider/fallback entries so they cannot fossilize."""
+    """Drop old fallback entries so they cannot fossilize, while keeping valid LLM entries."""
     cleaned: dict[str, dict[str, Any]] = {}
     for full_name, entry in cache.items():
         if not isinstance(entry, dict):
             continue
-        if entry.get("provider") != "deepseek" or not entry.get("llm_success"):
+        if entry.get("provider") not in VALID_LLM_PROVIDERS or not entry.get("llm_success"):
             continue
-        if not str(entry.get("model") or "").startswith("deepseek"):
+        if not str(entry.get("model") or "").strip():
             continue
         cleaned[full_name] = entry
     removed = len(cache) - len(cleaned)
@@ -624,7 +627,7 @@ def write_summary_cache(cache: dict[str, dict[str, Any]]) -> None:
 
 def valid_cached(entry: dict[str, Any], category_ids: set[str]) -> bool:
     return bool(
-        entry.get("provider") == "deepseek"
+        entry.get("provider") in VALID_LLM_PROVIDERS
         and entry.get("llm_success")
         and entry.get("title_cn")
         and entry.get("summary_cn")
@@ -740,7 +743,7 @@ def enrich_projects(
         project.update(fields)
         if (
             not mock
-            and fields.get("provider") == "deepseek"
+            and fields.get("provider") in VALID_LLM_PROVIDERS
             and fields.get("model")
         ):
             cache[project["full_name"]] = {
